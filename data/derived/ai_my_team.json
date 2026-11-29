@@ -2,34 +2,6 @@
   "bench_by_position": {
     "QB": [
       {
-        "age": 31,
-        "depth_chart_order": 1,
-        "injury_status": null,
-        "market_position_rank": 23,
-        "market_rank": 89,
-        "market_value": 4258,
-        "name": "Baker Mayfield",
-        "performance": {
-          "air_yards_share": 0.0,
-          "basis": "current",
-          "basis_label": "2026",
-          "carries_per_game": 3.29,
-          "games": 7,
-          "last3_opportunities_per_game": 26.33,
-          "last3_ppg_715": 10.83,
-          "offense_snap_pct": 97.7,
-          "opportunities_per_game": 28.29,
-          "ppg_715": 11.58,
-          "target_share": 0.0,
-          "targets_per_game": 0.0,
-          "touches_per_game": 3.29
-        },
-        "player_id": "4892",
-        "position": "QB",
-        "starter": false,
-        "team": "TB"
-      },
-      {
         "age": 27,
         "depth_chart_order": 2,
         "injury_status": "IR",
@@ -56,6 +28,34 @@
         "position": "QB",
         "starter": false,
         "team": "MIA"
+      },
+      {
+        "age": 42,
+        "depth_chart_order": null,
+        "injury_status": null,
+        "market_position_rank": 37,
+        "market_rank": 174,
+        "market_value": 2702,
+        "name": "Aaron Rodgers",
+        "performance": {
+          "air_yards_share": 0.0,
+          "basis": "current",
+          "basis_label": "2026",
+          "carries_per_game": 1.9,
+          "games": 10,
+          "last3_opportunities_per_game": 35.0,
+          "last3_ppg_715": 13.97,
+          "offense_snap_pct": 97.0,
+          "opportunities_per_game": 38.0,
+          "ppg_715": 17.12,
+          "target_share": 0.0,
+          "targets_per_game": 0.0,
+          "touches_per_game": 1.9
+        },
+        "player_id": "96",
+        "position": "QB",
+        "starter": false,
+        "team": null
       },
       {
         "age": 24,
@@ -549,7 +549,7 @@
     "total_market_value": 100140,
     "weeks": 11
   },
-  "generated_at": "2026-11-29T18:50:47.860551+00:00",
+  "generated_at": "2026-11-29T20:29:08.832741+00:00",
   "lineup": [
     {
       "player": {
@@ -801,32 +801,32 @@
     },
     {
       "player": {
-        "age": 42,
-        "depth_chart_order": null,
+        "age": 31,
+        "depth_chart_order": 1,
         "injury_status": null,
-        "market_position_rank": 37,
-        "market_rank": 174,
-        "market_value": 2702,
-        "name": "Aaron Rodgers",
+        "market_position_rank": 23,
+        "market_rank": 89,
+        "market_value": 4258,
+        "name": "Baker Mayfield",
         "performance": {
           "air_yards_share": 0.0,
           "basis": "current",
           "basis_label": "2026",
-          "carries_per_game": 1.9,
-          "games": 10,
-          "last3_opportunities_per_game": 35.0,
-          "last3_ppg_715": 13.97,
-          "offense_snap_pct": 97.0,
-          "opportunities_per_game": 38.0,
-          "ppg_715": 17.12,
+          "carries_per_game": 3.29,
+          "games": 7,
+          "last3_opportunities_per_game": 26.33,
+          "last3_ppg_715": 10.83,
+          "offense_snap_pct": 97.7,
+          "opportunities_per_game": 28.29,
+          "ppg_715": 11.58,
           "target_share": 0.0,
           "targets_per_game": 0.0,
-          "touches_per_game": 1.9
+          "touches_per_game": 3.29
         },
-        "player_id": "96",
+        "player_id": "4892",
         "position": "QB",
         "starter": true,
-        "team": null
+        "team": "TB"
       },
       "slot": "SUPERFLEX"
     }
@@ -853,7 +853,7 @@
     "roster_id": 3,
     "roster_market_score": 64.7,
     "starter_market_score": 64.8,
-    "submitted_starter_market_value": 50762,
+    "submitted_starter_market_value": 52318,
     "team_name": "Beef Cylinder",
     "total_market_score": 69.7,
     "total_market_value": 100140
@@ -882,7 +882,7 @@
       "roster_id": 3,
       "roster_market_score": 64.7,
       "starter_market_score": 64.8,
-      "submitted_starter_market_value": 50762,
+      "submitted_starter_market_value": 52318,
       "team_name": "Beef Cylinder",
       "total_market_score": 69.7,
       "total_market_value": 100140
@@ -1186,7 +1186,148 @@
     "window": "Retool Needed",
     "young_player_share": 37.0
   },
-  "recent_changes": [],
+  "recent_changes": [
+    {
+      "detected_at": "2026-11-29T20:29:06.405776+00:00",
+      "manager": "abewav",
+      "new_starters": [
+        "11566",
+        "8138",
+        "13345",
+        "6794",
+        "7569",
+        "11646",
+        "10859",
+        "8228",
+        "4892"
+      ],
+      "old_starters": [
+        "11566",
+        "8138",
+        "13345",
+        "6794",
+        "7569",
+        "11646",
+        "10859",
+        "8228",
+        "96"
+      ],
+      "roster_id": 3,
+      "type": "starter_change"
+    },
+    {
+      "detected_at": "2026-11-29T20:29:06.405776+00:00",
+      "manager": "MayaHuskies",
+      "new_starters": [
+        "1166",
+        "12533",
+        "12504",
+        "10218",
+        "12492",
+        "12526",
+        "9480",
+        "10213",
+        "9758"
+      ],
+      "old_starters": [
+        "1166",
+        "12533",
+        "12504",
+        "10213",
+        "12492",
+        "12526",
+        "9480",
+        "10218",
+        "9758"
+      ],
+      "roster_id": 4,
+      "type": "starter_change"
+    },
+    {
+      "detected_at": "2026-11-29T20:29:06.405776+00:00",
+      "manager": "hoglundcory2",
+      "new_starters": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "old_starters": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13424",
+        "0"
+      ],
+      "roster_id": 8,
+      "type": "starter_change"
+    },
+    {
+      "detected_at": "2026-11-29T20:29:06.405776+00:00",
+      "manager": "Ebro51",
+      "new_starters": [
+        "9228",
+        "7594",
+        "9224",
+        "13298",
+        "6786",
+        "9502",
+        "9482",
+        "8155",
+        "11565"
+      ],
+      "old_starters": [
+        "9228",
+        "7594",
+        "9224",
+        "1479",
+        "6786",
+        "9502",
+        "9482",
+        "8155",
+        "11565"
+      ],
+      "roster_id": 10,
+      "type": "starter_change"
+    },
+    {
+      "detected_at": "2026-11-29T20:29:06.405776+00:00",
+      "manager": "Waldo23",
+      "new_starters": [
+        "7527",
+        "9509",
+        "11586",
+        "8112",
+        "8144",
+        "13293",
+        "4217",
+        "12481",
+        "12545"
+      ],
+      "old_starters": [
+        "7527",
+        "9509",
+        "11586",
+        "8112",
+        "8144",
+        "6801",
+        "4217",
+        "12481",
+        "12545"
+      ],
+      "roster_id": 11,
+      "type": "starter_change"
+    }
+  ],
   "record": {
     "fpts": 1365,
     "fpts_decimal": 30,
