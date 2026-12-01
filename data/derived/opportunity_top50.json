@@ -1,6 +1,6 @@
 {
   "context_methodology": "Time-decayed, source-weighted context. Narrative effects are capped at ±8%, combined workload context at ±12%, and availability remains a separate guardrail. Every adjustment retains its source and explanation.",
-  "generated_at": "2026-12-01T02:44:41.443894+00:00",
+  "generated_at": "2026-12-01T22:54:27.270252+00:00",
   "methodology": "Signal score, not dynasty market value. Uses confirmed league availability, NFL roster status, depth chart, age, league format, Sleeper 24h add/drop trends, recent 715 drops, and injury/IR-slot context. Phase 4.6 adds Dynasty Dealer market value plus nflverse offensive snap share, opportunities, 715-scoring production, and current usage trend. Prior-season performance is deliberately discounted until current-season data exists.",
   "players": [
     {
@@ -322,10 +322,10 @@
         "availability_probability": 0.85,
         "confidence": "medium",
         "net_direction": "negative",
-        "opportunity_score_adjustment": -4.0,
+        "opportunity_score_adjustment": -3.2,
         "player_id": "12773",
-        "research_mention_count": 5,
-        "signal_count": 7,
+        "research_mention_count": 3,
+        "signal_count": 5,
         "signals": [
           {
             "corroboration_count": 1,
@@ -346,7 +346,7 @@
             "ttl_days": 7,
             "type": "injury",
             "url": "\n                                                https://www.cbssports.com/nfl/news/chargers-poised-to-start-dj-uiagalelei-with-justin-herbert-ruled-out-for-week-12/\n                    ",
-            "weighted_score": -0.4041
+            "weighted_score": -0.3201
           },
           {
             "corroboration_count": 1,
@@ -357,7 +357,7 @@
             "origin": "sleeper",
             "player_id": "12773",
             "player_name": "DJ Uiagalelei",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-12773",
             "source": "Sleeper depth chart",
@@ -377,22 +377,22 @@
             "origin": "curated_report",
             "player_id": "12773",
             "player_name": "DJ Uiagalelei",
-            "published_at": "2026-11-24T16:55:22+00:00",
+            "published_at": "2026-11-27T22:13:55+00:00",
             "reliability": 0.45,
             "scored": false,
-            "signal_id": "5c0514d62e837cd58a20",
-            "source": "RotoBaller",
+            "signal_id": "719ee111695b2c7de0a2",
+            "source": "NFL.com",
             "source_type": "aggregator",
-            "summary": "Dj Uiagalelei or Ted Hurstiii: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller",
+            "summary": "Chargers' Justin Herbert (concussion) ruled out; DJ Uiagalelei to make first career start vs. Pats - NFL.com",
             "ttl_days": 7,
             "type": "news",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWpZZXpQa0ZDdmczYzBkc2t1R21laU5ENEVreE9FYlMyNzBsRUM3MXVfZHBaOWlZenpVMkszWmV1SDlLQV9WdE96d2dQalQ4VDhYLW84TUV1VG1USDE3dTVXTDhFdDRrRGxqNFZNR25scWlFT2FXNEZYRVoxRV94VFNOWnNPcUU2T1RoRGxKNE83VzhVdVhtWUVzc2hjMmI4ZVNfTDNnVXpPdw?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWNENEhNcU52VUc4ZFJyM1V0aFF3WHplVWoyZGlsbnpTb09md25aOUwzYmZfQmtoQWI4SnJBZnczZ01YYmlRaFRRaUI4TGhiZlVpUmtaUVhIMXJma0ZKU25MNjlZV0Z4OE9qTW5mRl9jTzZlajR1b1NKaloyVE1OcGN6Z0FacDNIaXloakxJTkE2M0VpX3NzNld1UnN6TUNCVmJmbXp1c2s?oc=5",
             "weighted_score": 0.0
           }
         ],
         "weekly_multiplier": 0.872
       },
-      "context_adjustment": -4.0,
+      "context_adjustment": -3.2,
       "depth": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
@@ -406,7 +406,7 @@
       "market_rank": 244,
       "market_value": 2197,
       "name": "DJ Uiagalelei",
-      "opportunity_score": 81.1,
+      "opportunity_score": 81.9,
       "performance": {
         "air_yards_share": 0.0,
         "basis": "current",
@@ -481,7 +481,7 @@
       "player_id": "12773",
       "position": "QB",
       "reasons": [
-        "Current context adjusts the opportunity score -4.0.",
+        "Current context adjusts the opportunity score -3.2.",
         "Dynasty Dealer market value 2,197 adds insulation/upside signal.",
         "current-season usage: 23.0 opportunities/game, 60% offensive snaps, 5.3 715 PPG.",
         "Currently on an NFL roster (LAC).",
@@ -1069,7 +1069,7 @@
         "Recently dropped by ryansorensen8; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 13.0,
+        "age_days": 13.9,
         "manager": "ryansorensen8"
       },
       "status": "Active",
@@ -1977,7 +1977,7 @@
             "origin": "measured_usage",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-7812",
             "source": "nflverse play-by-play",
@@ -1997,7 +1997,7 @@
             "origin": "sleeper",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-7812",
             "source": "Sleeper depth chart",
@@ -2342,7 +2342,7 @@
             "origin": "measured_usage",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2359",
             "source": "nflverse play-by-play",
@@ -2362,7 +2362,7 @@
             "origin": "sleeper",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2359",
             "source": "Sleeper depth chart",
@@ -2918,7 +2918,7 @@
             "origin": "sleeper",
             "player_id": "13282",
             "player_name": "Jack Endries",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-13282",
             "source": "Sleeper depth chart",
@@ -2938,7 +2938,7 @@
             "origin": "measured_usage",
             "player_id": "13282",
             "player_name": "Jack Endries",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-13282",
             "source": "nflverse play-by-play",
@@ -3949,7 +3949,7 @@
         "Recently dropped by ryansorensen8; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.8,
+        "age_days": 6.7,
         "manager": "ryansorensen8"
       },
       "status": "Active",
@@ -5184,7 +5184,7 @@
         "Recently dropped by nathanhoglund; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.9,
+        "age_days": 13.8,
         "manager": "nathanhoglund"
       },
       "status": "Active",
@@ -5498,7 +5498,7 @@
         "Recently dropped by NolanFarts; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.9,
+        "age_days": 13.7,
         "manager": "NolanFarts"
       },
       "status": "Active",
@@ -5676,7 +5676,7 @@
         "Unavailable/injured status is costly because this league has no IR slots."
       ],
       "recent_715_drop": {
-        "age_days": 6.0,
+        "age_days": 6.9,
         "manager": "nathanhoglund"
       },
       "status": "Inactive",
@@ -7246,7 +7246,7 @@
         "Recently dropped by nathanhoglund; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.9,
+        "age_days": 13.8,
         "manager": "nathanhoglund"
       },
       "status": "Active",
@@ -8372,7 +8372,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.82,
             "signal_id": "sleeper-injury-3161",
             "source": "Sleeper player status",
@@ -8392,7 +8392,7 @@
             "origin": "measured_usage",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3161",
             "source": "nflverse play-by-play",
@@ -8412,7 +8412,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-01T02:44:42.819331+00:00",
+            "published_at": "2026-12-01T22:54:28.625684+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3161",
             "source": "Sleeper depth chart",
@@ -10837,7 +10837,7 @@
         "Recently dropped by MayaHuskies; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 13.0,
+        "age_days": 13.9,
         "manager": "MayaHuskies"
       },
       "status": "Active",
