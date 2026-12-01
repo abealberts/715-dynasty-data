@@ -1,70 +1,67 @@
 {
-  "generated_at": "2026-11-30T08:45:27.007245+00:00",
+  "generated_at": "2026-12-01T02:44:27.243739+00:00",
   "methodology": "Every player on roster 3 receives exact-name targeted research. Only Priority opportunity players receive lighter targeted research. Explicit availability/workload reports may be scored; matched roster analysis without an actionable phrase is retained as unscored context and cannot change projections.",
-  "priority_opportunity_targets": 9,
-  "relevant_players": 36,
+  "priority_opportunity_targets": 13,
+  "relevant_players": 40,
   "roster_targets": 27,
-  "signals_retained": 361,
+  "signals_retained": 382,
   "sources": [
     {
-      "accepted": 1,
+      "accepted": 0,
       "id": "rotowire_nfl_rss",
       "items": 5,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 1
+      "unscored_mentions": 0
     },
     {
-      "accepted": 1,
+      "accepted": 0,
       "id": "pff_nfl_rss",
       "items": 25,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 1
+      "unscored_mentions": 0
     },
     {
-      "accepted": 2,
+      "error": "no element found: line 1, column 0",
       "id": "espn_nfl_rss",
-      "items": 28,
-      "scored": 1,
-      "status": "ok",
-      "target_errors": 0,
-      "unscored_mentions": 1
+      "items": 0,
+      "status": "error"
     },
     {
-      "accepted": 1,
+      "accepted": 3,
       "id": "cbs_nfl_rss",
       "items": 36,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 1
+      "unscored_mentions": 3
     },
     {
-      "accepted": 98,
+      "accepted": 99,
       "id": "google_news_roster",
-      "items": 1083,
+      "items": 1138,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 98
+      "unscored_mentions": 99
     },
     {
-      "accepted": 9,
+      "accepted": 13,
       "id": "google_news_priority_opportunities",
-      "items": 253,
+      "items": 399,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 9
+      "unscored_mentions": 13
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "id": "fantasypros_api",
       "items": 10,
-      "scored": 0,
+      "scored": 1,
       "status": "ok",
       "target_errors": 0,
       "unscored_mentions": 0
