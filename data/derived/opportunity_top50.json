@@ -1,6 +1,6 @@
 {
   "context_methodology": "Time-decayed, source-weighted context. Narrative effects are capped at ±8%, combined workload context at ±12%, and availability remains a separate guardrail. Every adjustment retains its source and explanation.",
-  "generated_at": "2026-12-05T20:26:59.803401+00:00",
+  "generated_at": "2026-12-06T01:48:06.924540+00:00",
   "methodology": "Signal score, not dynasty market value. Uses confirmed league availability, NFL roster status, depth chart, age, league format, Sleeper 24h add/drop trends, recent 715 drops, and injury/IR-slot context. Phase 4.6 adds Dynasty Dealer market value plus nflverse offensive snap share, opportunities, 715-scoring production, and current usage trend. Prior-season performance is deliberately discounted until current-season data exists.",
   "players": [
     {
@@ -301,7 +301,7 @@
         "Recently dropped by Amelse; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 2.8,
+        "age_days": 3.0,
         "manager": "Amelse"
       },
       "status": "Active",
@@ -333,7 +333,7 @@
             "origin": "measured_usage",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-7812",
             "source": "nflverse play-by-play",
@@ -353,7 +353,7 @@
             "origin": "sleeper",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-7812",
             "source": "Sleeper depth chart",
@@ -699,7 +699,7 @@
             "origin": "sleeper",
             "player_id": "8111",
             "player_name": "Cade Otton",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-8111",
             "source": "Sleeper depth chart",
@@ -719,7 +719,7 @@
             "origin": "measured_usage",
             "player_id": "8111",
             "player_name": "Cade Otton",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-8111",
             "source": "nflverse play-by-play",
@@ -1697,8 +1697,8 @@
         "net_direction": "positive",
         "opportunity_score_adjustment": 2.9,
         "player_id": "2359",
-        "research_mention_count": 0,
-        "signal_count": 2,
+        "research_mention_count": 1,
+        "signal_count": 3,
         "signals": [
           {
             "corroboration_count": 1,
@@ -1709,7 +1709,7 @@
             "origin": "measured_usage",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2359",
             "source": "nflverse play-by-play",
@@ -1729,7 +1729,7 @@
             "origin": "sleeper",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2359",
             "source": "Sleeper depth chart",
@@ -1739,6 +1739,27 @@
             "type": "depth_chart",
             "url": null,
             "weighted_score": 0.13
+          },
+          {
+            "corroboration_count": 1,
+            "direction": 0.0,
+            "event_date": null,
+            "impact": "context",
+            "magnitude": 0.0,
+            "origin": "curated_report",
+            "player_id": "2359",
+            "player_name": "Ameer Abdullah",
+            "published_at": "2026-11-29T18:50:15+00:00",
+            "reliability": 0.45,
+            "scored": false,
+            "signal_id": "2aa3f679224411a28e3b",
+            "source": "NFL.com",
+            "source_type": "aggregator",
+            "summary": "Ameer Abdullah's 26-yard run provides Jags with red-zone access against Titans - NFL.com",
+            "ttl_days": 7,
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWk3anR6bGdBeEpjSktDU2RCZEtNTGR2QnpQYUlSeUc1Z3FPbXZIdEhFY0FFQm9udkplYjl5VzNLYk1TOXFqZGFndmlsM0x1RU9zT0VVMjhUWXprZGVyd3pISGNManpRODI0QUxnNXB4MGRtRnJ6OUoxdHFoLVdGcm1IQUpPYXVWVDJKOTUwMERNY0RxZjhKbkFwWkNMei1DSFU4TmVRaGQ?oc=5",
+            "weighted_score": 0.0
           }
         ],
         "weekly_multiplier": 1.042
@@ -2217,7 +2238,7 @@
             "origin": "measured_usage",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3161",
             "source": "nflverse play-by-play",
@@ -2237,7 +2258,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3161",
             "source": "Sleeper depth chart",
@@ -3034,7 +3055,7 @@
         "Recently dropped by ryansorensen8; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 10.6,
+        "age_days": 10.8,
         "manager": "ryansorensen8"
       },
       "status": "Active",
@@ -4639,7 +4660,7 @@
         "Unavailable/injured status is costly because this league has no IR slots."
       ],
       "recent_715_drop": {
-        "age_days": 10.8,
+        "age_days": 11.0,
         "manager": "nathanhoglund"
       },
       "status": "Inactive",
@@ -5034,7 +5055,7 @@
         "Recently dropped by MayaHuskies; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 10.7,
+        "age_days": 10.9,
         "manager": "MayaHuskies"
       },
       "status": "Active",
@@ -6248,7 +6269,7 @@
         "Recently dropped by Amelse; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 2.8,
+        "age_days": 3.0,
         "manager": "Amelse"
       },
       "status": "Active",
@@ -10220,8 +10241,8 @@
         "net_direction": "neutral",
         "opportunity_score_adjustment": 1.8,
         "player_id": "13282",
-        "research_mention_count": 1,
-        "signal_count": 3,
+        "research_mention_count": 0,
+        "signal_count": 2,
         "signals": [
           {
             "corroboration_count": 1,
@@ -10232,7 +10253,7 @@
             "origin": "sleeper",
             "player_id": "13282",
             "player_name": "Jack Endries",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-13282",
             "source": "Sleeper depth chart",
@@ -10252,7 +10273,7 @@
             "origin": "measured_usage",
             "player_id": "13282",
             "player_name": "Jack Endries",
-            "published_at": "2026-12-05T20:27:00.823098+00:00",
+            "published_at": "2026-12-06T01:48:08.197546+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-13282",
             "source": "nflverse play-by-play",
@@ -10262,27 +10283,6 @@
             "type": "usage_trend",
             "url": "https://nflverse.com/",
             "weighted_score": 0.18
-          },
-          {
-            "corroboration_count": 1,
-            "direction": 0.0,
-            "event_date": null,
-            "impact": "context",
-            "magnitude": 0.0,
-            "origin": "curated_report",
-            "player_id": "13282",
-            "player_name": "Jack Endries",
-            "published_at": "2026-11-29T19:05:45+00:00",
-            "reliability": 0.45,
-            "scored": false,
-            "signal_id": "544dea2997eb5589aa68",
-            "source": "NFL.com",
-            "source_type": "aggregator",
-            "summary": "Joe Burrow locates a wide-open Jack Endries for 31-yard gain down the sideline - NFL.com",
-            "ttl_days": 7,
-            "type": "news",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeURyUjlseng0RFJURWNpb1BkcnhjSS11Y1ZDQTRIemoyaDZ6ZkJxWlJxYXM2Z1c4SUtyTzgyUkc3dlltSXpDd2JWSnZDdGROTWVUUmN1WnRxR1JpcFVDbkthZ040cGF6aDBYRUMwbnI2dFUtUHk5Q0FiaWpiZGNtREcyTmJyU1Q5UHVOSExyaVVQNk1IdzRHbUhqN3VoRUdYb1JRWTVVeFI?oc=5",
-            "weighted_score": 0.0
           }
         ],
         "weekly_multiplier": 0.992
