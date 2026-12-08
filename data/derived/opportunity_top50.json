@@ -1,6 +1,6 @@
 {
   "context_methodology": "Time-decayed, source-weighted context. Narrative effects are capped at ±8%, combined workload context at ±12%, and availability remains a separate guardrail. Every adjustment retains its source and explanation.",
-  "generated_at": "2026-12-08T02:22:36.911621+00:00",
+  "generated_at": "2026-12-08T15:43:39.234605+00:00",
   "methodology": "Signal score, not dynasty market value. Uses confirmed league availability, NFL roster status, depth chart, age, league format, Sleeper 24h add/drop trends, recent 715 drops, and injury/IR-slot context. Phase 4.6 adds Dynasty Dealer market value plus nflverse offensive snap share, opportunities, 715-scoring production, and current usage trend. Prior-season performance is deliberately discounted until current-season data exists.",
   "players": [
     {
@@ -25,7 +25,7 @@
             "origin": "measured_usage",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2307",
             "source": "nflverse play-by-play",
@@ -45,7 +45,7 @@
             "origin": "sleeper",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2307",
             "source": "Sleeper depth chart",
@@ -596,10 +596,10 @@
         "availability_probability": 0.85,
         "confidence": "medium",
         "net_direction": "negative",
-        "opportunity_score_adjustment": -5.3,
+        "opportunity_score_adjustment": -4.9,
         "player_id": "829",
-        "research_mention_count": 0,
-        "signal_count": 2,
+        "research_mention_count": 1,
+        "signal_count": 3,
         "signals": [
           {
             "corroboration_count": 1,
@@ -620,7 +620,7 @@
             "ttl_days": 7,
             "type": "injury",
             "url": "\n                                                https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/\n                    ",
-            "weighted_score": -0.5314
+            "weighted_score": -0.4869
           },
           {
             "corroboration_count": 1,
@@ -631,7 +631,7 @@
             "origin": "sleeper",
             "player_id": "829",
             "player_name": "Andy Dalton",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-829",
             "source": "Sleeper depth chart",
@@ -641,11 +641,32 @@
             "type": "depth_chart",
             "url": null,
             "weighted_score": 0.13
+          },
+          {
+            "corroboration_count": 1,
+            "direction": 0.0,
+            "event_date": null,
+            "impact": "context",
+            "magnitude": 0.0,
+            "origin": "curated_report",
+            "player_id": "829",
+            "player_name": "Andy Dalton",
+            "published_at": "2026-12-06T19:39:10+00:00",
+            "reliability": 0.45,
+            "scored": false,
+            "signal_id": "36f8830070aa962ab645",
+            "source": "NFL.com",
+            "source_type": "aggregator",
+            "summary": "Atlanta Falcons quarterback Andy Dalton’s 37-yard deep ball to tight end Kyle Pitts has a chaotic ending to it - NFL.com",
+            "ttl_days": 7,
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEpib0VqSWY2MXVPUnpkSV94S3JfZndESjhnbDhWekY3RVg3RGNMekdONVBrcXZFRU1DWDdzeXZpMV9aU2JwanlLNFVDbnAtenhRRUcxV1RWaENobDUyNjVTcEpFeHRDOEVFNVhEWWhlYW1BdU45c1ZHWEs3QVlzVXZxTjVqQlVvcWRHYXhCOHZoRk0?oc=5",
+            "weighted_score": 0.0
           }
         ],
         "weekly_multiplier": 0.861
       },
-      "context_adjustment": -5.3,
+      "context_adjustment": -4.9,
       "depth": 2,
       "depth_chart_order": 2,
       "depth_chart_position": "QB",
@@ -659,7 +680,7 @@
       "market_rank": 456,
       "market_value": 65,
       "name": "Andy Dalton",
-      "opportunity_score": 79.9,
+      "opportunity_score": 80.3,
       "performance": {
         "air_yards_share": 0.0,
         "basis": "current",
@@ -734,7 +755,7 @@
       "player_id": "829",
       "position": "QB",
       "reasons": [
-        "Current context adjusts the opportunity score -5.3.",
+        "Current context adjusts the opportunity score -4.9.",
         "current-season usage: 22.0 opportunities/game, 52% offensive snaps, 5.5 715 PPG.",
         "Currently on an NFL roster (ATL).",
         "Depth-chart No. 2: direct contingent path to usage.",
@@ -743,7 +764,7 @@
         "Recently dropped by Waldo23; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 1.4,
+        "age_days": 2.0,
         "manager": "Waldo23"
       },
       "status": "Active",
@@ -775,7 +796,7 @@
             "origin": "measured_usage",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2359",
             "source": "nflverse play-by-play",
@@ -795,7 +816,7 @@
             "origin": "sleeper",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2359",
             "source": "Sleeper depth chart",
@@ -1245,7 +1266,7 @@
             "origin": "measured_usage",
             "player_id": "13670",
             "player_name": "Harrison Wallace III",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-13670",
             "source": "nflverse play-by-play",
@@ -1265,7 +1286,7 @@
             "origin": "sleeper",
             "player_id": "13670",
             "player_name": "Harrison Wallace III",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-13670",
             "source": "Sleeper depth chart",
@@ -1691,7 +1712,7 @@
         "Recently dropped by Amelse; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.0,
+        "age_days": 5.6,
         "manager": "Amelse"
       },
       "status": "Active",
@@ -2029,7 +2050,7 @@
         "Recently dropped by ryansorensen8; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.8,
+        "age_days": 13.4,
         "manager": "ryansorensen8"
       },
       "status": "Active",
@@ -3667,7 +3688,7 @@
         "Unavailable/injured status is costly because this league has no IR slots."
       ],
       "recent_715_drop": {
-        "age_days": 13.0,
+        "age_days": 13.6,
         "manager": "nathanhoglund"
       },
       "status": "Inactive",
@@ -8728,7 +8749,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.82,
             "signal_id": "sleeper-injury-3161",
             "source": "Sleeper player status",
@@ -8748,7 +8769,7 @@
             "origin": "measured_usage",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3161",
             "source": "nflverse play-by-play",
@@ -8768,7 +8789,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-08T02:22:38.421766+00:00",
+            "published_at": "2026-12-08T15:43:40.771080+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3161",
             "source": "Sleeper depth chart",
@@ -9400,7 +9421,7 @@
         "Recently dropped by ryansorensen8; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 1.9,
+        "age_days": 2.4,
         "manager": "ryansorensen8"
       },
       "status": "Active",
@@ -11413,7 +11434,7 @@
         "Recently dropped by Amelse; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.0,
+        "age_days": 5.6,
         "manager": "Amelse"
       },
       "status": "Active",
