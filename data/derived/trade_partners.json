@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T08:54:56.482794+00:00",
+  "generated_at": "2026-12-10T22:36:27.755118+00:00",
   "market_attribution": "Values by Dynasty Dealer — https://www.dynastydealer.com/",
   "methodology": "Trade-partner fit combines roster-count complementarity with current Dynasty Dealer position-market strength. It identifies plausible counterparties, not fair trade packages.",
   "partners": {
     "1": [
       {
         "count_fit_score": 10.0,
-        "fit_score": 9.7,
+        "fit_score": 10.0,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
           "their_total_value": 76506
         },
-        "market_fit_score": 9.2,
+        "market_fit_score": 10.0,
         "pick_summary": {
           "by_round": {
             "1": 11,
@@ -42,10 +42,10 @@
         "reasons": [
           "Your RB market depth lines up with one of their weaker rooms.",
           "Their WR room is materially stronger by current dynasty market value.",
+          "Your TE market depth lines up with one of their weaker rooms.",
           "You have relative RB depth that matches one of their needs.",
           "They are deep at WR, where you are comparatively thin.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
+          "They hold meaningfully more 1st/2nd-round draft capital."
         ],
         "roster_id": 6,
         "team_name": null,
@@ -53,19 +53,19 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
@@ -77,8 +77,8 @@
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -118,36 +118,36 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       },
       {
-        "count_fit_score": 9.4,
-        "fit_score": 8.0,
+        "count_fit_score": 10.0,
+        "fit_score": 8.5,
         "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
           "their_market_rank": 5,
           "their_starter_value": 52129,
-          "their_total_value": 98815
+          "their_total_value": 96760
         },
         "market_fit_score": 5.2,
         "pick_summary": {
@@ -182,32 +182,27 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 2.25
           }
         ]
       },
       {
-        "count_fit_score": 2.9,
-        "fit_score": 5.2,
+        "count_fit_score": 4.6,
+        "fit_score": 6.3,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -236,7 +231,8 @@
         "reasons": [
           "Their WR room is materially stronger by current dynasty market value.",
           "Your TE market depth lines up with one of their weaker rooms.",
-          "They are deep at WR, where you are comparatively thin."
+          "They are deep at WR, where you are comparatively thin.",
+          "You have relative TE depth that matches one of their needs."
         ],
         "roster_id": 12,
         "team_name": "Henry given sunday",
@@ -244,32 +240,37 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 0.9,
-        "fit_score": 4.1,
+        "count_fit_score": 2.5,
+        "fit_score": 5.2,
         "manager": "Waldo23",
         "market": {
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -298,17 +299,79 @@
         "reasons": [
           "Their QB room is materially stronger by current dynasty market value.",
           "Their WR room is materially stronger by current dynasty market value.",
+          "You have relative TE depth that matches one of their needs.",
           "They hold meaningfully more 1st/2nd-round draft capital.",
           "They have multiple future first-round picks available as trade liquidity."
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.5,
+        "fit_score": 4.0,
+        "manager": "SORY9",
+        "market": {
+          "position_scores": {
+            "QB": 88.2,
+            "RB": 60.9,
+            "TE": 31.8,
+            "WR": 52.1
+          },
+          "their_market_rank": 6,
+          "their_starter_value": 52107,
+          "their_total_value": 96731
+        },
+        "market_fit_score": 9.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "4": 3,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 3,
+            "2029": 5
+          },
+          "early_picks": 3,
+          "firsts": 1,
+          "seconds": 2,
+          "total": 8
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "Your TE market depth lines up with one of their weaker rooms.",
+          "You have relative TE depth that matches one of their needs."
+        ],
+        "roster_id": 7,
+        "team_name": "TEAM MIKE ALSTOTT",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
           }
         ]
       },
@@ -320,8 +383,8 @@
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -358,14 +421,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -377,8 +440,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -414,56 +477,70 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
       },
       {
-        "count_fit_score": 0.0,
+        "count_fit_score": 2.5,
         "fit_score": 1.7,
-        "manager": "SORY9",
+        "manager": "abewav",
         "market": {
           "position_scores": {
-            "QB": 88.2,
-            "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "QB": 46.6,
+            "RB": 73.6,
+            "TE": 57.4,
+            "WR": 45.5
           },
-          "their_market_rank": 6,
-          "their_starter_value": 52107,
-          "their_total_value": 96731
+          "their_market_rank": 7,
+          "their_starter_value": 50059,
+          "their_total_value": 94426
         },
-        "market_fit_score": 5.2,
+        "market_fit_score": 0.0,
         "pick_summary": {
           "by_round": {
-            "1": 1,
-            "2": 2,
-            "3": 0,
-            "4": 3,
-            "5": 2
+            "1": 3,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 3
           },
           "by_year": {
-            "2026": 3,
+            "2026": 5,
+            "2027": 5,
+            "2028": 3,
             "2029": 5
           },
-          "early_picks": 3,
-          "firsts": 1,
-          "seconds": 2,
-          "total": 8
+          "early_picks": 7,
+          "firsts": 3,
+          "seconds": 4,
+          "total": 18
         },
         "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
+          "You have relative TE depth that matches one of their needs.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
         ],
-        "roster_id": 7,
-        "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "roster_id": 3,
+        "team_name": "Beef Cylinder",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
           }
         ]
       },
@@ -475,8 +552,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -510,70 +587,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.9,
-        "fit_score": 0.6,
-        "manager": "abewav",
-        "market": {
-          "position_scores": {
-            "QB": 46.6,
-            "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
-          },
-          "their_market_rank": 7,
-          "their_starter_value": 50059,
-          "their_total_value": 94426
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 3,
-            "2": 4,
-            "3": 4,
-            "4": 4,
-            "5": 3
-          },
-          "by_year": {
-            "2026": 5,
-            "2027": 5,
-            "2028": 3,
-            "2029": 5
-          },
-          "early_picks": 7,
-          "firsts": 3,
-          "seconds": 4,
-          "total": 18
-        },
-        "reasons": [
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 3,
-        "team_name": "Beef Cylinder",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 1.5
+            "strength": 1.0
           }
         ]
       },
@@ -585,8 +606,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -622,19 +643,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       }
@@ -642,72 +663,7 @@
     "10": [
       {
         "count_fit_score": 10.0,
-        "fit_score": 7.9,
-        "manager": "hoglundcory2",
-        "market": {
-          "position_scores": {
-            "QB": 64.5,
-            "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
-          },
-          "their_market_rank": 10,
-          "their_starter_value": 46785,
-          "their_total_value": 86022
-        },
-        "market_fit_score": 3.3,
-        "pick_summary": {
-          "by_round": {
-            "1": 7,
-            "2": 6,
-            "3": 4,
-            "4": 3,
-            "5": 5
-          },
-          "by_year": {
-            "2026": 5,
-            "2027": 7,
-            "2028": 7,
-            "2029": 6
-          },
-          "early_picks": 13,
-          "firsts": 7,
-          "seconds": 6,
-          "total": 25
-        },
-        "reasons": [
-          "Your WR market depth lines up with one of their weaker rooms.",
-          "They are deep at QB, where you are comparatively thin.",
-          "They are deep at RB, where you are comparatively thin.",
-          "You have relative WR depth that matches one of their needs.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 8,
-        "team_name": "I Chase Brown Kids",
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "WR",
-            "strength": 3.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "QB",
-            "strength": 2.08
-          },
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 1.5
-          }
-        ]
-      },
-      {
-        "count_fit_score": 8.4,
-        "fit_score": 7.0,
+        "fit_score": 8.1,
         "manager": "austinamelse",
         "market": {
           "position_scores": {
@@ -752,32 +708,96 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 3.8,
-        "fit_score": 3.9,
+        "count_fit_score": 9.4,
+        "fit_score": 7.5,
+        "manager": "hoglundcory2",
+        "market": {
+          "position_scores": {
+            "QB": 64.5,
+            "RB": 53.4,
+            "TE": 56.7,
+            "WR": 26.7
+          },
+          "their_market_rank": 10,
+          "their_starter_value": 46785,
+          "their_total_value": 86022
+        },
+        "market_fit_score": 3.4,
+        "pick_summary": {
+          "by_round": {
+            "1": 7,
+            "2": 6,
+            "3": 4,
+            "4": 3,
+            "5": 5
+          },
+          "by_year": {
+            "2026": 5,
+            "2027": 7,
+            "2028": 7,
+            "2029": 6
+          },
+          "early_picks": 13,
+          "firsts": 7,
+          "seconds": 6,
+          "total": 25
+        },
+        "reasons": [
+          "Your WR market depth lines up with one of their weaker rooms.",
+          "They are deep at RB, where you are comparatively thin.",
+          "You have relative WR depth that matches one of their needs.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 8,
+        "team_name": "I Chase Brown Kids",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "WR",
+            "strength": 3.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "QB",
+            "strength": 2.0
+          },
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
+          }
+        ]
+      },
+      {
+        "count_fit_score": 4.0,
+        "fit_score": 4.0,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -813,19 +833,24 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
@@ -837,8 +862,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -875,68 +900,81 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
       {
-        "count_fit_score": 4.0,
-        "fit_score": 2.7,
-        "manager": "ryansorensen8",
+        "count_fit_score": 0.9,
+        "fit_score": 1.9,
+        "manager": "Amelse",
         "market": {
           "position_scores": {
-            "QB": 71.2,
-            "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "QB": 52.9,
+            "RB": 0.0,
+            "TE": 29.6,
+            "WR": 67.1
           },
-          "their_market_rank": 4,
-          "their_starter_value": 56664,
-          "their_total_value": 103663
+          "their_market_rank": 11,
+          "their_starter_value": 40590,
+          "their_total_value": 76506
         },
-        "market_fit_score": 0.0,
+        "market_fit_score": 4.0,
         "pick_summary": {
           "by_round": {
-            "1": 0,
-            "2": 0,
-            "3": 3,
-            "4": 1,
-            "5": 0
+            "1": 11,
+            "2": 10,
+            "3": 13,
+            "4": 13,
+            "5": 18
           },
           "by_year": {
-            "2028": 2,
-            "2029": 2
+            "2026": 14,
+            "2027": 16,
+            "2028": 23,
+            "2029": 12
           },
-          "early_picks": 0,
-          "firsts": 0,
-          "seconds": 0,
-          "total": 4
+          "early_picks": 21,
+          "firsts": 11,
+          "seconds": 10,
+          "total": 65
         },
         "reasons": [
-          "They are deep at QB, where you are comparatively thin.",
-          "You have relative WR depth that matches one of their needs."
+          "Your TE market depth lines up with one of their weaker rooms.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
         ],
-        "roster_id": 9,
-        "team_name": "Matt Prater",
+        "roster_id": 6,
+        "team_name": null,
         "their_needs": [
           {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
+            "label": "thin",
+            "position": "RB",
+            "strength": 3.42
+          },
+          {
+            "label": "thin",
+            "position": "QB",
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
+            "label": "deep",
+            "position": "WR",
+            "strength": 4.25
           }
         ]
       },
@@ -948,8 +986,8 @@
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -986,82 +1024,32 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       },
       {
-        "count_fit_score": 2.7,
-        "fit_score": 1.8,
-        "manager": "Waldo23",
-        "market": {
-          "position_scores": {
-            "QB": 100.0,
-            "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
-          },
-          "their_market_rank": 2,
-          "their_starter_value": 55741,
-          "their_total_value": 109669
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 2,
-            "2": 3,
-            "3": 1,
-            "4": 4,
-            "5": 5
-          },
-          "by_year": {
-            "2026": 5,
-            "2027": 3,
-            "2028": 2,
-            "2029": 5
-          },
-          "early_picks": 5,
-          "firsts": 2,
-          "seconds": 3,
-          "total": 15
-        },
-        "reasons": [
-          "They are deep at QB, where you are comparatively thin.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 11,
-        "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.6,
-        "fit_score": 1.8,
+        "count_fit_score": 2.5,
+        "fit_score": 1.7,
         "manager": "nathanhoglund",
         "market": {
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -1098,33 +1086,33 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 2.3,
-        "fit_score": 1.6,
+        "count_fit_score": 0.0,
+        "fit_score": 1.3,
         "manager": "SORY9",
         "market": {
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
           "their_total_value": 96731
         },
-        "market_fit_score": 0.0,
+        "market_fit_score": 4.0,
         "pick_summary": {
           "by_round": {
             "1": 1,
@@ -1143,29 +1131,36 @@
           "total": 8
         },
         "reasons": [
-          "They are deep at QB, where you are comparatively thin."
+          "Your TE market depth lines up with one of their weaker rooms.",
+          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 1.7,
-        "fit_score": 1.2,
+        "count_fit_score": 1.5,
+        "fit_score": 1.0,
         "manager": "NolanFarts",
         "market": {
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -1200,84 +1195,194 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
       },
       {
-        "count_fit_score": 0.9,
-        "fit_score": 0.6,
-        "manager": "Amelse",
+        "count_fit_score": 1.5,
+        "fit_score": 1.0,
+        "manager": "ryansorensen8",
         "market": {
           "position_scores": {
-            "QB": 52.9,
-            "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "QB": 71.2,
+            "RB": 83.7,
+            "TE": 39.5,
+            "WR": 59.8
           },
-          "their_market_rank": 11,
-          "their_starter_value": 40590,
-          "their_total_value": 76506
+          "their_market_rank": 4,
+          "their_starter_value": 56664,
+          "their_total_value": 103663
         },
         "market_fit_score": 0.0,
         "pick_summary": {
           "by_round": {
-            "1": 11,
-            "2": 10,
-            "3": 13,
-            "4": 13,
-            "5": 18
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 1,
+            "5": 0
           },
           "by_year": {
-            "2026": 14,
-            "2027": 16,
-            "2028": 23,
-            "2029": 12
+            "2028": 2,
+            "2029": 2
           },
-          "early_picks": 21,
-          "firsts": 11,
-          "seconds": 10,
-          "total": 65
+          "early_picks": 0,
+          "firsts": 0,
+          "seconds": 0,
+          "total": 4
         },
         "reasons": [
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
+          "You have relative WR depth that matches one of their needs."
         ],
-        "roster_id": 6,
-        "team_name": null,
+        "roster_id": 9,
+        "team_name": "Matt Prater",
         "their_needs": [
           {
-            "label": "thin",
-            "position": "RB",
-            "strength": 3.5
-          },
-          {
             "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "position": "WR",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 0.3,
+        "fit_score": 0.2,
+        "manager": "Waldo23",
+        "market": {
+          "position_scores": {
+            "QB": 100.0,
+            "RB": 58.9,
+            "TE": 50.1,
+            "WR": 88.3
+          },
+          "their_market_rank": 2,
+          "their_starter_value": 55741,
+          "their_total_value": 109669
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 2,
+            "2": 3,
+            "3": 1,
+            "4": 4,
+            "5": 5
+          },
+          "by_year": {
+            "2026": 5,
+            "2027": 3,
+            "2028": 2,
+            "2029": 5
+          },
+          "early_picks": 5,
+          "firsts": 2,
+          "seconds": 3,
+          "total": 15
+        },
+        "reasons": [
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 11,
+        "team_name": "All Hype No Hamstrings",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
           }
         ]
       }
     ],
     "11": [
       {
-        "count_fit_score": 3.1,
-        "fit_score": 3.4,
+        "count_fit_score": 2.2,
+        "fit_score": 4.1,
+        "manager": "austinamelse",
+        "market": {
+          "position_scores": {
+            "QB": 0.0,
+            "RB": 100.0,
+            "TE": 100.0,
+            "WR": 0.0
+          },
+          "their_market_rank": 8,
+          "their_starter_value": 48060,
+          "their_total_value": 89461
+        },
+        "market_fit_score": 8.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 2,
+            "2": 1,
+            "3": 0,
+            "4": 2,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 1,
+            "2027": 3,
+            "2028": 2,
+            "2029": 1
+          },
+          "early_picks": 3,
+          "firsts": 2,
+          "seconds": 1,
+          "total": 7
+        },
+        "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
+          "Your WR market depth lines up with one of their weaker rooms.",
+          "They are deep at TE, where you are comparatively thin.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 1,
+        "team_name": null,
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "WR",
+            "strength": 4.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 2.58
+          },
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.0,
+        "fit_score": 3.3,
         "manager": "MayaHuskies",
         "market": {
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -1315,94 +1420,90 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.3,
-        "fit_score": 2.8,
-        "manager": "austinamelse",
-        "market": {
-          "position_scores": {
-            "QB": 0.0,
-            "RB": 100.0,
-            "TE": 100.0,
-            "WR": 0.0
-          },
-          "their_market_rank": 8,
-          "their_starter_value": 48060,
-          "their_total_value": 89461
-        },
-        "market_fit_score": 8.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 2,
-            "2": 1,
-            "3": 0,
-            "4": 2,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 1,
-            "2027": 3,
-            "2028": 2,
-            "2029": 1
-          },
-          "early_picks": 3,
-          "firsts": 2,
-          "seconds": 1,
-          "total": 7
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "Your WR market depth lines up with one of their weaker rooms.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 1,
-        "team_name": null,
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "WR",
-            "strength": 4.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 2.5
-          },
-          {
-            "label": "deep",
-            "position": "TE",
-            "strength": 1.33
+            "strength": 3.25
           }
         ]
       },
       {
         "count_fit_score": 2.8,
-        "fit_score": 1.9,
+        "fit_score": 3.2,
+        "manager": "nathanhoglund",
+        "market": {
+          "position_scores": {
+            "QB": 6.8,
+            "RB": 33.4,
+            "TE": 43.4,
+            "WR": 47.9
+          },
+          "their_market_rank": 12,
+          "their_starter_value": 38711,
+          "their_total_value": 75160
+        },
+        "market_fit_score": 4.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 11,
+            "2": 5,
+            "3": 7,
+            "4": 4,
+            "5": 6
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 11,
+            "2028": 9,
+            "2029": 7
+          },
+          "early_picks": 16,
+          "firsts": 11,
+          "seconds": 5,
+          "total": 33
+        },
+        "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
+          "They are deep at TE, where you are comparatively thin.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 5,
+        "team_name": "Michael Trigg Sucks Ass",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.0,
+        "fit_score": 2.0,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -1439,81 +1540,19 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.8,
-        "fit_score": 1.9,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
-          },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
-        },
-        "reasons": [
-          "You have relative QB depth that matches one of their needs.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
-        "their_needs": [
           {
             "label": "thin",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 4.25
           }
         ]
       },
@@ -1525,8 +1564,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -1563,89 +1602,32 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
       {
-        "count_fit_score": 0.9,
-        "fit_score": 1.9,
-        "manager": "nathanhoglund",
-        "market": {
-          "position_scores": {
-            "QB": 6.8,
-            "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
-          },
-          "their_market_rank": 12,
-          "their_starter_value": 38711,
-          "their_total_value": 75160
-        },
-        "market_fit_score": 4.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 11,
-            "2": 5,
-            "3": 7,
-            "4": 4,
-            "5": 6
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 11,
-            "2028": 9,
-            "2029": 7
-          },
-          "early_picks": 16,
-          "firsts": 11,
-          "seconds": 5,
-          "total": 33
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 5,
-        "team_name": "Michael Trigg Sucks Ass",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "TE",
-            "strength": 1.33
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.2,
-        "fit_score": 1.5,
+        "count_fit_score": 2.0,
+        "fit_score": 1.4,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -1680,19 +1662,24 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
@@ -1704,8 +1691,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -1741,10 +1728,66 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
+      },
+      {
+        "count_fit_score": 0.9,
+        "fit_score": 0.6,
+        "manager": "Ebro51",
+        "market": {
+          "position_scores": {
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
+          },
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
+          },
+          "early_picks": 8,
+          "firsts": 4,
+          "seconds": 4,
+          "total": 14
+        },
+        "reasons": [
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 2.25
+          }
+        ]
       },
       {
         "count_fit_score": 0.9,
@@ -1754,8 +1797,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -1791,14 +1834,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -1810,8 +1858,8 @@
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -1840,12 +1888,18 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -1857,8 +1911,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -1891,29 +1945,29 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       }
     ],
     "12": [
       {
-        "count_fit_score": 8.1,
-        "fit_score": 6.8,
+        "count_fit_score": 8.4,
+        "fit_score": 7.0,
         "manager": "hoglundcory2",
         "market": {
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -1952,25 +2006,25 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
       {
-        "count_fit_score": 2.7,
-        "fit_score": 4.8,
+        "count_fit_score": 4.7,
+        "fit_score": 6.1,
         "manager": "austinamelse",
         "market": {
           "position_scores": {
@@ -2007,6 +2061,7 @@
           "Your WR market depth lines up with one of their weaker rooms.",
           "Their TE room is materially stronger by current dynasty market value.",
           "You have relative WR depth that matches one of their needs.",
+          "They are deep at TE, where you are comparatively thin.",
           "They have multiple future first-round picks available as trade liquidity."
         ],
         "roster_id": 1,
@@ -2015,36 +2070,36 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 4.0,
+        "count_fit_score": 4.1,
         "fit_score": 4.4,
         "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
           "their_market_rank": 5,
           "their_starter_value": 52129,
-          "their_total_value": 98815
+          "their_total_value": 96760
         },
         "market_fit_score": 5.2,
         "pick_summary": {
@@ -2078,32 +2133,27 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 2.25
           }
         ]
       },
       {
-        "count_fit_score": 4.0,
-        "fit_score": 4.0,
+        "count_fit_score": 4.1,
+        "fit_score": 4.1,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -2141,86 +2191,32 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
       {
-        "count_fit_score": 4.4,
-        "fit_score": 3.0,
-        "manager": "ryansorensen8",
-        "market": {
-          "position_scores": {
-            "QB": 71.2,
-            "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
-          },
-          "their_market_rank": 4,
-          "their_starter_value": 56664,
-          "their_total_value": 103663
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 0,
-            "3": 3,
-            "4": 1,
-            "5": 0
-          },
-          "by_year": {
-            "2028": 2,
-            "2029": 2
-          },
-          "early_picks": 0,
-          "firsts": 0,
-          "seconds": 0,
-          "total": 4
-        },
-        "reasons": [
-          "They are deep at QB, where you are comparatively thin.",
-          "You have relative WR depth that matches one of their needs."
-        ],
-        "roster_id": 9,
-        "team_name": "Matt Prater",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.6,
-        "fit_score": 2.9,
+        "count_fit_score": 4.3,
+        "fit_score": 4.0,
         "manager": "nathanhoglund",
         "market": {
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -2249,6 +2245,7 @@
         "reasons": [
           "Your RB market depth lines up with one of their weaker rooms.",
           "You have relative WR depth that matches one of their needs.",
+          "They are deep at TE, where you are comparatively thin.",
           "They hold meaningfully more 1st/2nd-round draft capital.",
           "They have multiple future first-round picks available as trade liquidity."
         ],
@@ -2258,27 +2255,27 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 1.7,
-        "fit_score": 2.8,
+        "count_fit_score": 1.5,
+        "fit_score": 2.7,
         "manager": "NolanFarts",
         "market": {
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -2314,21 +2311,75 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
       },
       {
-        "count_fit_score": 3.7,
-        "fit_score": 2.5,
+        "count_fit_score": 4.0,
+        "fit_score": 2.7,
+        "manager": "ryansorensen8",
+        "market": {
+          "position_scores": {
+            "QB": 71.2,
+            "RB": 83.7,
+            "TE": 39.5,
+            "WR": 59.8
+          },
+          "their_market_rank": 4,
+          "their_starter_value": 56664,
+          "their_total_value": 103663
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 1,
+            "5": 0
+          },
+          "by_year": {
+            "2028": 2,
+            "2029": 2
+          },
+          "early_picks": 0,
+          "firsts": 0,
+          "seconds": 0,
+          "total": 4
+        },
+        "reasons": [
+          "They are deep at QB, where you are comparatively thin.",
+          "You have relative WR depth that matches one of their needs."
+        ],
+        "roster_id": 9,
+        "team_name": "Matt Prater",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.5,
+        "fit_score": 2.4,
         "manager": "Waldo23",
         "market": {
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -2361,25 +2412,31 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 2.7,
-        "fit_score": 1.8,
+        "count_fit_score": 2.5,
+        "fit_score": 1.7,
         "manager": "SORY9",
         "market": {
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -2408,25 +2465,31 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 2.6,
-        "fit_score": 1.8,
+        "count_fit_score": 2.5,
+        "fit_score": 1.7,
         "manager": "abewav",
         "market": {
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -2463,14 +2526,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -2482,8 +2550,8 @@
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -2519,40 +2587,40 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       }
     ],
     "2": [
       {
-        "count_fit_score": 3.0,
-        "fit_score": 3.3,
+        "count_fit_score": 2.8,
+        "fit_score": 4.5,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
           "their_total_value": 76506
         },
-        "market_fit_score": 4.0,
+        "market_fit_score": 8.0,
         "pick_summary": {
           "by_round": {
             "1": 11,
@@ -2574,6 +2642,7 @@
         },
         "reasons": [
           "Your RB market depth lines up with one of their weaker rooms.",
+          "Your TE market depth lines up with one of their weaker rooms.",
           "They are deep at WR, where you are comparatively thin.",
           "They hold meaningfully more 1st/2nd-round draft capital.",
           "They have multiple future first-round picks available as trade liquidity."
@@ -2584,32 +2653,87 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
       {
-        "count_fit_score": 3.0,
-        "fit_score": 3.3,
+        "count_fit_score": 0.6,
+        "fit_score": 3.4,
+        "manager": "SORY9",
+        "market": {
+          "position_scores": {
+            "QB": 88.2,
+            "RB": 60.9,
+            "TE": 31.8,
+            "WR": 52.1
+          },
+          "their_market_rank": 6,
+          "their_starter_value": 52107,
+          "their_total_value": 96731
+        },
+        "market_fit_score": 9.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "4": 3,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 3,
+            "2029": 5
+          },
+          "early_picks": 3,
+          "firsts": 1,
+          "seconds": 2,
+          "total": 8
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "Your TE market depth lines up with one of their weaker rooms.",
+          "They hold meaningfully more 1st/2nd-round draft capital."
+        ],
+        "roster_id": 7,
+        "team_name": "TEAM MIKE ALSTOTT",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 2.8,
+        "fit_score": 3.2,
         "manager": "MayaHuskies",
         "market": {
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -2647,32 +2771,32 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       },
       {
-        "count_fit_score": 2.7,
-        "fit_score": 3.1,
+        "count_fit_score": 2.5,
+        "fit_score": 3.0,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -2709,19 +2833,24 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
@@ -2733,8 +2862,8 @@
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -2767,77 +2896,35 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
-        "their_surpluses": [
+        "their_needs": [
           {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
-        ]
-      },
-      {
-        "count_fit_score": 0.6,
-        "fit_score": 2.1,
-        "manager": "SORY9",
-        "market": {
-          "position_scores": {
-            "QB": 88.2,
-            "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
-          },
-          "their_market_rank": 6,
-          "their_starter_value": 52107,
-          "their_total_value": 96731
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 1,
-            "2": 2,
-            "3": 0,
-            "4": 3,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 3,
-            "2029": 5
-          },
-          "early_picks": 3,
-          "firsts": 1,
-          "seconds": 2,
-          "total": 8
-        },
-        "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "They hold meaningfully more 1st/2nd-round draft capital."
         ],
-        "roster_id": 7,
-        "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 3.0,
-        "fit_score": 2.0,
+        "count_fit_score": 2.8,
+        "fit_score": 1.9,
         "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
           "their_market_rank": 5,
           "their_starter_value": 52129,
-          "their_total_value": 98815
+          "their_total_value": 96760
         },
         "market_fit_score": 0.0,
         "pick_summary": {
@@ -2870,19 +2957,14 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 2.25
           }
         ]
       },
@@ -2932,19 +3014,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -2956,8 +3038,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -2994,19 +3076,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -3018,8 +3100,8 @@
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -3056,14 +3138,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -3075,8 +3157,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -3110,14 +3192,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -3129,8 +3211,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -3166,14 +3248,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       }
@@ -3187,8 +3274,8 @@
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -3227,19 +3314,19 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
@@ -3249,14 +3336,14 @@
         "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
           "their_market_rank": 5,
           "their_starter_value": 52129,
-          "their_total_value": 98815
+          "their_total_value": 96760
         },
         "market_fit_score": 0.0,
         "pick_summary": {
@@ -3289,32 +3376,85 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 2.25
           }
         ]
       },
       {
-        "count_fit_score": 3.0,
-        "fit_score": 2.0,
+        "count_fit_score": 2.8,
+        "fit_score": 2.9,
+        "manager": "nathanhoglund",
+        "market": {
+          "position_scores": {
+            "QB": 6.8,
+            "RB": 33.4,
+            "TE": 43.4,
+            "WR": 47.9
+          },
+          "their_market_rank": 12,
+          "their_starter_value": 38711,
+          "their_total_value": 75160
+        },
+        "market_fit_score": 3.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 11,
+            "2": 5,
+            "3": 7,
+            "4": 4,
+            "5": 6
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 11,
+            "2028": 9,
+            "2029": 7
+          },
+          "early_picks": 16,
+          "firsts": 11,
+          "seconds": 5,
+          "total": 33
+        },
+        "reasons": [
+          "Your RB market depth lines up with one of their weaker rooms.",
+          "They are deep at TE, where you are comparatively thin.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 5,
+        "team_name": "Michael Trigg Sucks Ass",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 2.8,
+        "fit_score": 1.9,
         "manager": "MayaHuskies",
         "market": {
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -3351,89 +3491,93 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
-          {
-            "label": "thin",
-            "position": "TE",
-            "strength": 1.67
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.9,
-        "fit_score": 1.6,
-        "manager": "nathanhoglund",
-        "market": {
-          "position_scores": {
-            "QB": 6.8,
-            "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
-          },
-          "their_market_rank": 12,
-          "their_starter_value": 38711,
-          "their_total_value": 75160
-        },
-        "market_fit_score": 3.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 11,
-            "2": 5,
-            "3": 7,
-            "4": 4,
-            "5": 6
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 11,
-            "2028": 9,
-            "2029": 7
-          },
-          "early_picks": 16,
-          "firsts": 11,
-          "seconds": 5,
-          "total": 33
-        },
-        "reasons": [
-          "Your RB market depth lines up with one of their weaker rooms.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 5,
-        "team_name": "Michael Trigg Sucks Ass",
-        "their_needs": [
           {
             "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
-            "position": "TE",
-            "strength": 1.33
+            "position": "WR",
+            "strength": 3.25
           }
         ]
       },
       {
-        "count_fit_score": 2.1,
-        "fit_score": 1.4,
+        "count_fit_score": 2.2,
+        "fit_score": 1.5,
+        "manager": "austinamelse",
+        "market": {
+          "position_scores": {
+            "QB": 0.0,
+            "RB": 100.0,
+            "TE": 100.0,
+            "WR": 0.0
+          },
+          "their_market_rank": 8,
+          "their_starter_value": 48060,
+          "their_total_value": 89461
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 2,
+            "2": 1,
+            "3": 0,
+            "4": 2,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 1,
+            "2027": 3,
+            "2028": 2,
+            "2029": 1
+          },
+          "early_picks": 3,
+          "firsts": 2,
+          "seconds": 1,
+          "total": 7
+        },
+        "reasons": [
+          "They are deep at TE, where you are comparatively thin.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 1,
+        "team_name": null,
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "WR",
+            "strength": 4.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 2.58
+          },
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.9,
+        "fit_score": 1.3,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -3468,19 +3612,24 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
@@ -3492,8 +3641,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -3529,19 +3678,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -3553,8 +3702,8 @@
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -3585,72 +3734,18 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.3,
-        "fit_score": 0.2,
-        "manager": "austinamelse",
-        "market": {
-          "position_scores": {
-            "QB": 0.0,
-            "RB": 100.0,
-            "TE": 100.0,
-            "WR": 0.0
-          },
-          "their_market_rank": 8,
-          "their_starter_value": 48060,
-          "their_total_value": 89461
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 2,
-            "2": 1,
-            "3": 0,
-            "4": 2,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 1,
-            "2027": 3,
-            "2028": 2,
-            "2029": 1
-          },
-          "early_picks": 3,
-          "firsts": 2,
-          "seconds": 1,
-          "total": 7
-        },
-        "reasons": [
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 1,
-        "team_name": null,
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "WR",
-            "strength": 4.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 2.5
-          },
-          {
-            "label": "deep",
-            "position": "TE",
-            "strength": 1.33
+            "strength": 1.0
           }
         ]
       },
@@ -3662,8 +3757,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -3698,7 +3793,7 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
@@ -3711,8 +3806,8 @@
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -3741,12 +3836,18 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -3758,8 +3859,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -3792,22 +3893,22 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       }
     ],
     "4": [
       {
-        "count_fit_score": 10.0,
-        "fit_score": 9.7,
+        "count_fit_score": 8.7,
+        "fit_score": 8.9,
         "manager": "austinamelse",
         "market": {
           "position_scores": {
@@ -3853,19 +3954,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -3877,8 +3978,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -3916,32 +4017,32 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
       {
-        "count_fit_score": 4.4,
-        "fit_score": 4.6,
+        "count_fit_score": 4.0,
+        "fit_score": 4.4,
         "manager": "ryansorensen8",
         "market": {
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -3976,27 +4077,27 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 3.1,
-        "fit_score": 4.0,
+        "count_fit_score": 2.9,
+        "fit_score": 3.9,
         "manager": "Waldo23",
         "market": {
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -4029,25 +4130,135 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 5.3,
-        "fit_score": 3.6,
+        "count_fit_score": 2.5,
+        "fit_score": 3.4,
+        "manager": "SORY9",
+        "market": {
+          "position_scores": {
+            "QB": 88.2,
+            "RB": 60.9,
+            "TE": 31.8,
+            "WR": 52.1
+          },
+          "their_market_rank": 6,
+          "their_starter_value": 52107,
+          "their_total_value": 96731
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "4": 3,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 3,
+            "2029": 5
+          },
+          "early_picks": 3,
+          "firsts": 1,
+          "seconds": 2,
+          "total": 8
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "They are deep at QB, where you are comparatively thin."
+        ],
+        "roster_id": 7,
+        "team_name": "TEAM MIKE ALSTOTT",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.5,
+        "fit_score": 2.7,
+        "manager": "NolanFarts",
+        "market": {
+          "position_scores": {
+            "QB": 21.3,
+            "RB": 75.2,
+            "TE": 92.1,
+            "WR": 85.4
+          },
+          "their_market_rank": 1,
+          "their_starter_value": 61902,
+          "their_total_value": 104995
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 3,
+            "5": 3
+          },
+          "by_year": {
+            "2026": 2,
+            "2027": 1,
+            "2028": 1,
+            "2029": 3
+          },
+          "early_picks": 1,
+          "firsts": 0,
+          "seconds": 1,
+          "total": 7
+        },
+        "reasons": [
+          "Their TE room is materially stronger by current dynasty market value.",
+          "You have relative WR depth that matches one of their needs."
+        ],
+        "roster_id": 2,
+        "team_name": "Puka Nachewa",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": []
+      },
+      {
+        "count_fit_score": 3.7,
+        "fit_score": 2.5,
         "manager": "nathanhoglund",
         "market": {
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -4084,114 +4295,16 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
-      },
-      {
-        "count_fit_score": 2.7,
-        "fit_score": 3.5,
-        "manager": "SORY9",
-        "market": {
-          "position_scores": {
-            "QB": 88.2,
-            "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
-          },
-          "their_market_rank": 6,
-          "their_starter_value": 52107,
-          "their_total_value": 96731
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 1,
-            "2": 2,
-            "3": 0,
-            "4": 3,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 3,
-            "2029": 5
-          },
-          "early_picks": 3,
-          "firsts": 1,
-          "seconds": 2,
-          "total": 8
-        },
-        "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "They are deep at QB, where you are comparatively thin."
-        ],
-        "roster_id": 7,
-        "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 1.7,
-        "fit_score": 2.8,
-        "manager": "NolanFarts",
-        "market": {
-          "position_scores": {
-            "QB": 21.3,
-            "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
-          },
-          "their_market_rank": 1,
-          "their_starter_value": 61902,
-          "their_total_value": 104995
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 1,
-            "3": 0,
-            "4": 3,
-            "5": 3
-          },
-          "by_year": {
-            "2026": 2,
-            "2027": 1,
-            "2028": 1,
-            "2029": 3
-          },
-          "early_picks": 1,
-          "firsts": 0,
-          "seconds": 1,
-          "total": 7
-        },
-        "reasons": [
-          "Their TE room is materially stronger by current dynasty market value.",
-          "You have relative WR depth that matches one of their needs."
-        ],
-        "roster_id": 2,
-        "team_name": "Puka Nachewa",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": []
       },
       {
         "count_fit_score": 0.3,
@@ -4199,14 +4312,14 @@
         "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
           "their_market_rank": 5,
           "their_starter_value": 52129,
-          "their_total_value": 98815
+          "their_total_value": 96760
         },
         "market_fit_score": 5.2,
         "pick_summary": {
@@ -4238,32 +4351,27 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 2.25
           }
         ]
       },
       {
-        "count_fit_score": 2.0,
-        "fit_score": 1.4,
+        "count_fit_score": 1.9,
+        "fit_score": 1.3,
         "manager": "abewav",
         "market": {
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -4299,14 +4407,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -4318,8 +4431,8 @@
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -4355,19 +4468,19 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
@@ -4379,8 +4492,8 @@
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -4415,34 +4528,334 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       }
     ],
     "5": [
       {
-        "count_fit_score": 5.1,
+        "count_fit_score": 3.4,
+        "fit_score": 4.0,
+        "manager": "Butler2142",
+        "market": {
+          "position_scores": {
+            "QB": 61.2,
+            "RB": 77.9,
+            "TE": 0.0,
+            "WR": 100.0
+          },
+          "their_market_rank": 3,
+          "their_starter_value": 56349,
+          "their_total_value": 107545
+        },
+        "market_fit_score": 4.4,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 3,
+            "3": 4,
+            "4": 4,
+            "5": 4
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 2,
+            "2028": 3,
+            "2029": 4
+          },
+          "early_picks": 3,
+          "firsts": 0,
+          "seconds": 3,
+          "total": 15
+        },
+        "reasons": [
+          "Their RB room is materially stronger by current dynasty market value.",
+          "They are deep at WR, where you are comparatively thin.",
+          "You have relative TE depth that matches one of their needs."
+        ],
+        "roster_id": 12,
+        "team_name": "Henry given sunday",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "QB",
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
+          },
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 0.0,
         "fit_score": 3.5,
+        "manager": "ryansorensen8",
+        "market": {
+          "position_scores": {
+            "QB": 71.2,
+            "RB": 83.7,
+            "TE": 39.5,
+            "WR": 59.8
+          },
+          "their_market_rank": 4,
+          "their_starter_value": 56664,
+          "their_total_value": 103663
+        },
+        "market_fit_score": 10.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 1,
+            "5": 0
+          },
+          "by_year": {
+            "2028": 2,
+            "2029": 2
+          },
+          "early_picks": 0,
+          "firsts": 0,
+          "seconds": 0,
+          "total": 4
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "Their RB room is materially stronger by current dynasty market value.",
+          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
+        ],
+        "roster_id": 9,
+        "team_name": "Matt Prater",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.9,
+        "fit_score": 3.2,
+        "manager": "Waldo23",
+        "market": {
+          "position_scores": {
+            "QB": 100.0,
+            "RB": 58.9,
+            "TE": 50.1,
+            "WR": 88.3
+          },
+          "their_market_rank": 2,
+          "their_starter_value": 55741,
+          "their_total_value": 109669
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 2,
+            "2": 3,
+            "3": 1,
+            "4": 4,
+            "5": 5
+          },
+          "by_year": {
+            "2026": 5,
+            "2027": 3,
+            "2028": 2,
+            "2029": 5
+          },
+          "early_picks": 5,
+          "firsts": 2,
+          "seconds": 3,
+          "total": 15
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "You have relative TE depth that matches one of their needs.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 11,
+        "team_name": "All Hype No Hamstrings",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.5,
+        "fit_score": 2.9,
+        "manager": "SORY9",
+        "market": {
+          "position_scores": {
+            "QB": 88.2,
+            "RB": 60.9,
+            "TE": 31.8,
+            "WR": 52.1
+          },
+          "their_market_rank": 6,
+          "their_starter_value": 52107,
+          "their_total_value": 96731
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "4": 3,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 3,
+            "2029": 5
+          },
+          "early_picks": 3,
+          "firsts": 1,
+          "seconds": 2,
+          "total": 8
+        },
+        "reasons": [
+          "Their QB room is materially stronger by current dynasty market value.",
+          "You have relative TE depth that matches one of their needs."
+        ],
+        "roster_id": 7,
+        "team_name": "TEAM MIKE ALSTOTT",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.9,
+        "fit_score": 2.8,
+        "manager": "abewav",
+        "market": {
+          "position_scores": {
+            "QB": 46.6,
+            "RB": 73.6,
+            "TE": 57.4,
+            "WR": 45.5
+          },
+          "their_market_rank": 7,
+          "their_starter_value": 50059,
+          "their_total_value": 94426
+        },
+        "market_fit_score": 4.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 3,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 3
+          },
+          "by_year": {
+            "2026": 5,
+            "2027": 5,
+            "2028": 3,
+            "2029": 5
+          },
+          "early_picks": 7,
+          "firsts": 3,
+          "seconds": 4,
+          "total": 18
+        },
+        "reasons": [
+          "Their RB room is materially stronger by current dynasty market value.",
+          "You have relative TE depth that matches one of their needs.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 3,
+        "team_name": "Beef Cylinder",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.7,
+        "fit_score": 2.5,
         "manager": "MayaHuskies",
         "market": {
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -4479,198 +4892,32 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
-          {
-            "label": "thin",
-            "position": "TE",
-            "strength": 1.67
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.0,
-        "fit_score": 3.5,
-        "manager": "ryansorensen8",
-        "market": {
-          "position_scores": {
-            "QB": 71.2,
-            "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
-          },
-          "their_market_rank": 4,
-          "their_starter_value": 56664,
-          "their_total_value": 103663
-        },
-        "market_fit_score": 10.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 0,
-            "3": 3,
-            "4": 1,
-            "5": 0
-          },
-          "by_year": {
-            "2028": 2,
-            "2029": 2
-          },
-          "early_picks": 0,
-          "firsts": 0,
-          "seconds": 0,
-          "total": 4
-        },
-        "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "Their RB room is materially stronger by current dynasty market value.",
-          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
-        ],
-        "roster_id": 9,
-        "team_name": "Matt Prater",
-        "their_needs": [
           {
             "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.1,
-        "fit_score": 3.1,
-        "manager": "Butler2142",
-        "market": {
-          "position_scores": {
-            "QB": 61.2,
-            "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
-          },
-          "their_market_rank": 3,
-          "their_starter_value": 56349,
-          "their_total_value": 107545
-        },
-        "market_fit_score": 4.4,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 3,
-            "3": 4,
-            "4": 4,
-            "5": 4
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 2,
-            "2028": 3,
-            "2029": 4
-          },
-          "early_picks": 3,
-          "firsts": 0,
-          "seconds": 3,
-          "total": 15
-        },
-        "reasons": [
-          "Their RB room is materially stronger by current dynasty market value.",
-          "They are deep at WR, where you are comparatively thin."
-        ],
-        "roster_id": 12,
-        "team_name": "Henry given sunday",
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "QB",
-            "strength": 1.92
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "above avg",
             "position": "WR",
-            "strength": 1.17
+            "strength": 3.25
           }
         ]
       },
       {
-        "count_fit_score": 0.3,
-        "fit_score": 2.1,
-        "manager": "Waldo23",
-        "market": {
-          "position_scores": {
-            "QB": 100.0,
-            "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
-          },
-          "their_market_rank": 2,
-          "their_starter_value": 55741,
-          "their_total_value": 109669
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 2,
-            "2": 3,
-            "3": 1,
-            "4": 4,
-            "5": 5
-          },
-          "by_year": {
-            "2026": 5,
-            "2027": 3,
-            "2028": 2,
-            "2029": 5
-          },
-          "early_picks": 5,
-          "firsts": 2,
-          "seconds": 3,
-          "total": 15
-        },
-        "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 11,
-        "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 3.0,
-        "fit_score": 2.0,
+        "count_fit_score": 2.8,
+        "fit_score": 1.9,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -4707,128 +4954,19 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.4,
-        "fit_score": 1.9,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
-          },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
-        },
-        "reasons": [
-          "They are deep at WR, where you are comparatively thin.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
-        "their_needs": [
           {
             "label": "thin",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.0,
-        "fit_score": 1.9,
-        "manager": "SORY9",
-        "market": {
-          "position_scores": {
-            "QB": 88.2,
-            "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
-          },
-          "their_market_rank": 6,
-          "their_starter_value": 52107,
-          "their_total_value": 96731
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 1,
-            "2": 2,
-            "3": 0,
-            "4": 3,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 3,
-            "2029": 5
-          },
-          "early_picks": 3,
-          "firsts": 1,
-          "seconds": 2,
-          "total": 8
-        },
-        "reasons": [
-          "Their QB room is materially stronger by current dynasty market value.",
-          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
-        ],
-        "roster_id": 7,
-        "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
+            "strength": 4.25
           }
         ]
       },
@@ -4877,75 +5015,75 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 0.3,
+        "count_fit_score": 2.2,
         "fit_score": 1.7,
-        "manager": "abewav",
+        "manager": "Ebro51",
         "market": {
           "position_scores": {
-            "QB": 46.6,
-            "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
           },
-          "their_market_rank": 7,
-          "their_starter_value": 50059,
-          "their_total_value": 94426
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
         },
-        "market_fit_score": 4.0,
+        "market_fit_score": 0.0,
         "pick_summary": {
           "by_round": {
-            "1": 3,
+            "1": 4,
             "2": 4,
             "3": 4,
-            "4": 4,
-            "5": 3
+            "4": 2,
+            "5": 0
           },
           "by_year": {
-            "2026": 5,
-            "2027": 5,
-            "2028": 3,
-            "2029": 5
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
           },
-          "early_picks": 7,
-          "firsts": 3,
+          "early_picks": 8,
+          "firsts": 4,
           "seconds": 4,
-          "total": 18
+          "total": 14
         },
         "reasons": [
-          "Their RB room is materially stronger by current dynasty market value.",
+          "They are deep at WR, where you are comparatively thin.",
           "They have multiple future first-round picks available as trade liquidity."
         ],
-        "roster_id": 3,
-        "team_name": "Beef Cylinder",
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
         "their_needs": [
           {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
-            "position": "RB",
-            "strength": 1.5
+            "position": "WR",
+            "strength": 2.25
           }
         ]
       },
@@ -4957,8 +5095,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -4994,7 +5132,7 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
@@ -5007,8 +5145,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -5043,19 +5181,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       }
@@ -5063,7 +5201,7 @@
     "6": [
       {
         "count_fit_score": 10.0,
-        "fit_score": 9.7,
+        "fit_score": 10.0,
         "manager": "austinamelse",
         "market": {
           "position_scores": {
@@ -5076,7 +5214,7 @@
           "their_starter_value": 48060,
           "their_total_value": 89461
         },
-        "market_fit_score": 9.2,
+        "market_fit_score": 10.0,
         "pick_summary": {
           "by_round": {
             "1": 2,
@@ -5099,6 +5237,7 @@
         "reasons": [
           "Their RB room is materially stronger by current dynasty market value.",
           "Your WR market depth lines up with one of their weaker rooms.",
+          "Their TE room is materially stronger by current dynasty market value.",
           "They are deep at RB, where you are comparatively thin.",
           "You have relative WR depth that matches one of their needs.",
           "They have multiple future first-round picks available as trade liquidity."
@@ -5109,19 +5248,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -5133,14 +5272,14 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
           "their_total_value": 86022
         },
-        "market_fit_score": 3.1,
+        "market_fit_score": 3.2,
         "pick_summary": {
           "by_round": {
             "1": 7,
@@ -5173,19 +5312,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -5197,8 +5336,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -5236,82 +5375,32 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
       {
         "count_fit_score": 4.0,
         "fit_score": 4.6,
-        "manager": "ryansorensen8",
-        "market": {
-          "position_scores": {
-            "QB": 71.2,
-            "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
-          },
-          "their_market_rank": 4,
-          "their_starter_value": 56664,
-          "their_total_value": 103663
-        },
-        "market_fit_score": 5.2,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 0,
-            "3": 3,
-            "4": 1,
-            "5": 0
-          },
-          "by_year": {
-            "2028": 2,
-            "2029": 2
-          },
-          "early_picks": 0,
-          "firsts": 0,
-          "seconds": 0,
-          "total": 4
-        },
-        "reasons": [
-          "Their RB room is materially stronger by current dynasty market value.",
-          "They are deep at QB, where you are comparatively thin.",
-          "You have relative WR depth that matches one of their needs."
-        ],
-        "roster_id": 9,
-        "team_name": "Matt Prater",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "above avg",
-            "position": "QB",
-            "strength": 1.08
-          }
-        ]
-      },
-      {
-        "count_fit_score": 3.8,
-        "fit_score": 4.5,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -5347,38 +5436,98 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
       {
-        "count_fit_score": 1.7,
-        "fit_score": 3.1,
+        "count_fit_score": 4.0,
+        "fit_score": 4.6,
+        "manager": "ryansorensen8",
+        "market": {
+          "position_scores": {
+            "QB": 71.2,
+            "RB": 83.7,
+            "TE": 39.5,
+            "WR": 59.8
+          },
+          "their_market_rank": 4,
+          "their_starter_value": 56664,
+          "their_total_value": 103663
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 1,
+            "5": 0
+          },
+          "by_year": {
+            "2028": 2,
+            "2029": 2
+          },
+          "early_picks": 0,
+          "firsts": 0,
+          "seconds": 0,
+          "total": 4
+        },
+        "reasons": [
+          "Their RB room is materially stronger by current dynasty market value.",
+          "They are deep at QB, where you are comparatively thin.",
+          "You have relative WR depth that matches one of their needs."
+        ],
+        "roster_id": 9,
+        "team_name": "Matt Prater",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "above avg",
+            "position": "QB",
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "count_fit_score": 1.5,
+        "fit_score": 4.5,
         "manager": "NolanFarts",
         "market": {
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
           "their_total_value": 104995
         },
-        "market_fit_score": 5.2,
+        "market_fit_score": 10.0,
         "pick_summary": {
           "by_round": {
             "1": 0,
@@ -5400,6 +5549,7 @@
         },
         "reasons": [
           "Their RB room is materially stronger by current dynasty market value.",
+          "Their TE room is materially stronger by current dynasty market value.",
           "You have relative WR depth that matches one of their needs."
         ],
         "roster_id": 2,
@@ -5408,21 +5558,21 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
       },
       {
-        "count_fit_score": 2.7,
-        "fit_score": 2.1,
+        "count_fit_score": 2.9,
+        "fit_score": 2.2,
         "manager": "Waldo23",
         "market": {
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -5454,25 +5604,87 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 2.3,
-        "fit_score": 1.8,
+        "count_fit_score": 0.3,
+        "fit_score": 2.1,
+        "manager": "Ebro51",
+        "market": {
+          "position_scores": {
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
+          },
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
+          },
+          "early_picks": 8,
+          "firsts": 4,
+          "seconds": 4,
+          "total": 14
+        },
+        "reasons": [
+          "Their TE room is materially stronger by current dynasty market value.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 2.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 2.5,
+        "fit_score": 2.0,
         "manager": "SORY9",
         "market": {
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -5501,25 +5713,31 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
       {
-        "count_fit_score": 2.0,
-        "fit_score": 1.4,
+        "count_fit_score": 1.9,
+        "fit_score": 1.3,
         "manager": "nathanhoglund",
         "market": {
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -5555,74 +5773,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.3,
-        "fit_score": 0.5,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
-          },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
-        },
-        "reasons": [
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 2.17
+            "strength": 1.25
           }
         ]
       },
@@ -5634,8 +5792,8 @@
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -5670,34 +5828,97 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       }
     ],
     "7": [
       {
-        "count_fit_score": 3.1,
-        "fit_score": 3.4,
+        "count_fit_score": 2.2,
+        "fit_score": 4.4,
+        "manager": "austinamelse",
+        "market": {
+          "position_scores": {
+            "QB": 0.0,
+            "RB": 100.0,
+            "TE": 100.0,
+            "WR": 0.0
+          },
+          "their_market_rank": 8,
+          "their_starter_value": 48060,
+          "their_total_value": 89461
+        },
+        "market_fit_score": 9.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 2,
+            "2": 1,
+            "3": 0,
+            "4": 2,
+            "5": 2
+          },
+          "by_year": {
+            "2026": 1,
+            "2027": 3,
+            "2028": 2,
+            "2029": 1
+          },
+          "early_picks": 3,
+          "firsts": 2,
+          "seconds": 1,
+          "total": 7
+        },
+        "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
+          "Their TE room is materially stronger by current dynasty market value.",
+          "They are deep at TE, where you are comparatively thin.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 1,
+        "team_name": null,
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "WR",
+            "strength": 4.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 2.58
+          },
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.0,
+        "fit_score": 3.3,
         "manager": "MayaHuskies",
         "market": {
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -5735,32 +5956,198 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       },
       {
         "count_fit_score": 2.8,
-        "fit_score": 1.9,
+        "fit_score": 3.2,
+        "manager": "nathanhoglund",
+        "market": {
+          "position_scores": {
+            "QB": 6.8,
+            "RB": 33.4,
+            "TE": 43.4,
+            "WR": 47.9
+          },
+          "their_market_rank": 12,
+          "their_starter_value": 38711,
+          "their_total_value": 75160
+        },
+        "market_fit_score": 4.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 11,
+            "2": 5,
+            "3": 7,
+            "4": 4,
+            "5": 6
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 11,
+            "2028": 9,
+            "2029": 7
+          },
+          "early_picks": 16,
+          "firsts": 11,
+          "seconds": 5,
+          "total": 33
+        },
+        "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
+          "They are deep at TE, where you are comparatively thin.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 5,
+        "team_name": "Michael Trigg Sucks Ass",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "TE",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 0.0,
+        "fit_score": 2.9,
+        "manager": "NolanFarts",
+        "market": {
+          "position_scores": {
+            "QB": 21.3,
+            "RB": 75.2,
+            "TE": 92.1,
+            "WR": 85.4
+          },
+          "their_market_rank": 1,
+          "their_starter_value": 61902,
+          "their_total_value": 104995
+        },
+        "market_fit_score": 9.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 3,
+            "5": 3
+          },
+          "by_year": {
+            "2026": 2,
+            "2027": 1,
+            "2028": 1,
+            "2029": 3
+          },
+          "early_picks": 1,
+          "firsts": 0,
+          "seconds": 1,
+          "total": 7
+        },
+        "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
+          "Their TE room is materially stronger by current dynasty market value.",
+          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
+        ],
+        "roster_id": 2,
+        "team_name": "Puka Nachewa",
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "WR",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": []
+      },
+      {
+        "count_fit_score": 0.9,
+        "fit_score": 2.3,
+        "manager": "Ebro51",
+        "market": {
+          "position_scores": {
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
+          },
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
+        },
+        "market_fit_score": 5.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
+          },
+          "early_picks": 8,
+          "firsts": 4,
+          "seconds": 4,
+          "total": 14
+        },
+        "reasons": [
+          "Their TE room is materially stronger by current dynasty market value.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 2.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 3.0,
+        "fit_score": 2.0,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -5797,151 +6184,32 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.8,
-        "fit_score": 1.9,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
-          },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
-        },
-        "reasons": [
-          "You have relative QB depth that matches one of their needs.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
-        "their_needs": [
           {
             "label": "thin",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 4.25
           }
         ]
       },
       {
-        "count_fit_score": 0.9,
-        "fit_score": 1.9,
-        "manager": "nathanhoglund",
-        "market": {
-          "position_scores": {
-            "QB": 6.8,
-            "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
-          },
-          "their_market_rank": 12,
-          "their_starter_value": 38711,
-          "their_total_value": 75160
-        },
-        "market_fit_score": 4.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 11,
-            "2": 5,
-            "3": 7,
-            "4": 4,
-            "5": 6
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 11,
-            "2028": 9,
-            "2029": 7
-          },
-          "early_picks": 16,
-          "firsts": 11,
-          "seconds": 5,
-          "total": 33
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 5,
-        "team_name": "Michael Trigg Sucks Ass",
-        "their_needs": [
-          {
-            "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "TE",
-            "strength": 1.33
-          }
-        ]
-      },
-      {
-        "count_fit_score": 2.2,
-        "fit_score": 1.5,
+        "count_fit_score": 2.0,
+        "fit_score": 1.4,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -5976,132 +6244,26 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 1.5
+            "strength": 2.0
           },
-          {
-            "label": "above avg",
-            "position": "WR",
-            "strength": 1.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.3,
-        "fit_score": 1.5,
-        "manager": "austinamelse",
-        "market": {
-          "position_scores": {
-            "QB": 0.0,
-            "RB": 100.0,
-            "TE": 100.0,
-            "WR": 0.0
-          },
-          "their_market_rank": 8,
-          "their_starter_value": 48060,
-          "their_total_value": 89461
-        },
-        "market_fit_score": 4.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 2,
-            "2": 1,
-            "3": 0,
-            "4": 2,
-            "5": 2
-          },
-          "by_year": {
-            "2026": 1,
-            "2027": 3,
-            "2028": 2,
-            "2029": 1
-          },
-          "early_picks": 3,
-          "firsts": 2,
-          "seconds": 1,
-          "total": 7
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 1,
-        "team_name": null,
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "WR",
-            "strength": 4.83
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 2.5
-          },
-          {
-            "label": "deep",
-            "position": "TE",
-            "strength": 1.33
-          }
-        ]
-      },
-      {
-        "count_fit_score": 0.0,
-        "fit_score": 1.3,
-        "manager": "NolanFarts",
-        "market": {
-          "position_scores": {
-            "QB": 21.3,
-            "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
-          },
-          "their_market_rank": 1,
-          "their_starter_value": 61902,
-          "their_total_value": 104995
-        },
-        "market_fit_score": 4.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 0,
-            "2": 1,
-            "3": 0,
-            "4": 3,
-            "5": 3
-          },
-          "by_year": {
-            "2026": 2,
-            "2027": 1,
-            "2028": 1,
-            "2029": 3
-          },
-          "early_picks": 1,
-          "firsts": 0,
-          "seconds": 1,
-          "total": 7
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "No obvious roster-construction mismatch; a deal would be driven more by player preference than team need."
-        ],
-        "roster_id": 2,
-        "team_name": "Puka Nachewa",
-        "their_needs": [
           {
             "label": "below avg",
-            "position": "WR",
-            "strength": 0.83
+            "position": "TE",
+            "strength": 0.75
           }
         ],
-        "their_surpluses": []
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
+          },
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 1.25
+          }
+        ]
       },
       {
         "count_fit_score": 0.9,
@@ -6111,8 +6273,8 @@
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -6144,12 +6306,18 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -6161,8 +6329,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -6198,14 +6366,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -6217,8 +6390,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -6254,19 +6427,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -6278,8 +6451,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -6312,14 +6485,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       }
@@ -6333,8 +6506,8 @@
           "position_scores": {
             "QB": 9.3,
             "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
+            "TE": 5.3,
+            "WR": 93.6
           },
           "their_market_rank": 9,
           "their_starter_value": 46526,
@@ -6373,102 +6546,38 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
           },
           {
-            "label": "thin",
+            "label": "below avg",
             "position": "TE",
-            "strength": 1.67
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 3.25
           }
         ]
       },
       {
         "count_fit_score": 10.0,
         "fit_score": 8.1,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 4.1,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
-          },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
-        },
-        "reasons": [
-          "Their WR room is materially stronger by current dynasty market value.",
-          "You have relative QB depth that matches one of their needs.",
-          "You have relative RB depth that matches one of their needs.",
-          "They are deep at WR, where you are comparatively thin.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 2.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 10.0,
-        "fit_score": 8.0,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
           "their_total_value": 76506
         },
-        "market_fit_score": 3.9,
+        "market_fit_score": 4.0,
         "pick_summary": {
           "by_round": {
             "1": 11,
@@ -6502,32 +6611,90 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
       {
-        "count_fit_score": 6.8,
-        "fit_score": 6.5,
+        "count_fit_score": 9.1,
+        "fit_score": 7.5,
+        "manager": "Ebro51",
+        "market": {
+          "position_scores": {
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
+          },
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
+        },
+        "market_fit_score": 4.2,
+        "pick_summary": {
+          "by_round": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
+          },
+          "early_picks": 8,
+          "firsts": 4,
+          "seconds": 4,
+          "total": 14
+        },
+        "reasons": [
+          "Their WR room is materially stronger by current dynasty market value.",
+          "You have relative RB depth that matches one of their needs.",
+          "They are deep at WR, where you are comparatively thin.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 2.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 7.1,
+        "fit_score": 6.7,
         "manager": "Butler2142",
         "market": {
           "position_scores": {
             "QB": 61.2,
             "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "TE": 0.0,
+            "WR": 100.0
           },
           "their_market_rank": 3,
           "their_starter_value": 56349,
@@ -6564,19 +6731,24 @@
           {
             "label": "thin",
             "position": "QB",
-            "strength": 1.92
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           },
           {
-            "label": "above avg",
+            "label": "deep",
             "position": "WR",
-            "strength": 1.17
+            "strength": 1.25
           }
         ]
       },
@@ -6588,8 +6760,8 @@
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -6621,12 +6793,18 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -6638,8 +6816,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -6675,7 +6853,7 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
@@ -6688,8 +6866,8 @@
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -6725,14 +6903,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -6744,8 +6922,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -6780,14 +6958,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -6835,19 +7018,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -6859,8 +7042,8 @@
           "position_scores": {
             "QB": 71.2,
             "RB": 83.7,
-            "TE": 49.4,
-            "WR": 58.5
+            "TE": 39.5,
+            "WR": 59.8
           },
           "their_market_rank": 4,
           "their_starter_value": 56664,
@@ -6893,14 +7076,14 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -6912,8 +7095,8 @@
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -6942,91 +7125,33 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       }
     ],
     "9": [
       {
-        "count_fit_score": 5.2,
-        "fit_score": 4.8,
-        "manager": "MayaHuskies",
-        "market": {
-          "position_scores": {
-            "QB": 9.3,
-            "RB": 46.1,
-            "TE": 0.0,
-            "WR": 100.0
-          },
-          "their_market_rank": 9,
-          "their_starter_value": 46526,
-          "their_total_value": 88277
-        },
-        "market_fit_score": 4.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 7,
-            "2": 9,
-            "3": 8,
-            "4": 5,
-            "5": 0
-          },
-          "by_year": {
-            "2026": 7,
-            "2027": 9,
-            "2028": 6,
-            "2029": 7
-          },
-          "early_picks": 16,
-          "firsts": 7,
-          "seconds": 9,
-          "total": 29
-        },
-        "reasons": [
-          "Your QB market depth lines up with one of their weaker rooms.",
-          "You have relative QB depth that matches one of their needs.",
-          "They are deep at WR, where you are comparatively thin.",
-          "They hold meaningfully more 1st/2nd-round draft capital.",
-          "They have multiple future first-round picks available as trade liquidity."
-        ],
-        "roster_id": 4,
-        "team_name": null,
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "QB",
-            "strength": 1.92
-          },
-          {
-            "label": "thin",
-            "position": "TE",
-            "strength": 1.67
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "WR",
-            "strength": 4.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 4.9,
+        "count_fit_score": 4.8,
         "fit_score": 4.6,
         "manager": "Amelse",
         "market": {
           "position_scores": {
             "QB": 52.9,
             "RB": 0.0,
-            "TE": 41.1,
-            "WR": 65.6
+            "TE": 29.6,
+            "WR": 67.1
           },
           "their_market_rank": 11,
           "their_starter_value": 40590,
@@ -7065,144 +7190,83 @@
           {
             "label": "thin",
             "position": "RB",
-            "strength": 3.5
+            "strength": 3.42
           },
           {
-            "label": "below avg",
+            "label": "thin",
             "position": "QB",
-            "strength": 0.92
+            "strength": 1.0
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 4.17
+            "strength": 4.25
           }
         ]
       },
       {
         "count_fit_score": 4.8,
-        "fit_score": 3.3,
-        "manager": "Butler2142",
+        "fit_score": 4.6,
+        "manager": "MayaHuskies",
         "market": {
           "position_scores": {
-            "QB": 61.2,
-            "RB": 77.9,
-            "TE": 16.3,
-            "WR": 97.8
+            "QB": 9.3,
+            "RB": 46.1,
+            "TE": 5.3,
+            "WR": 93.6
           },
-          "their_market_rank": 3,
-          "their_starter_value": 56349,
-          "their_total_value": 107545
+          "their_market_rank": 9,
+          "their_starter_value": 46526,
+          "their_total_value": 88277
         },
-        "market_fit_score": 0.0,
+        "market_fit_score": 4.0,
         "pick_summary": {
           "by_round": {
-            "1": 0,
-            "2": 3,
-            "3": 4,
-            "4": 4,
-            "5": 4
-          },
-          "by_year": {
-            "2026": 6,
-            "2027": 2,
-            "2028": 3,
-            "2029": 4
-          },
-          "early_picks": 3,
-          "firsts": 0,
-          "seconds": 3,
-          "total": 15
-        },
-        "reasons": [
-          "You have relative QB depth that matches one of their needs.",
-          "They are deep at WR, where you are comparatively thin.",
-          "They hold meaningfully more 1st/2nd-round draft capital."
-        ],
-        "roster_id": 12,
-        "team_name": "Henry given sunday",
-        "their_needs": [
-          {
-            "label": "thin",
-            "position": "QB",
-            "strength": 1.92
-          }
-        ],
-        "their_surpluses": [
-          {
-            "label": "deep",
-            "position": "RB",
-            "strength": 1.5
-          },
-          {
-            "label": "above avg",
-            "position": "WR",
-            "strength": 1.17
-          }
-        ]
-      },
-      {
-        "count_fit_score": 4.9,
-        "fit_score": 3.3,
-        "manager": "Ebro51",
-        "market": {
-          "position_scores": {
-            "QB": 51.4,
-            "RB": 54.9,
-            "TE": 88.0,
-            "WR": 68.0
-          },
-          "their_market_rank": 5,
-          "their_starter_value": 52129,
-          "their_total_value": 98815
-        },
-        "market_fit_score": 0.0,
-        "pick_summary": {
-          "by_round": {
-            "1": 4,
-            "2": 4,
-            "3": 4,
-            "4": 2,
+            "1": 7,
+            "2": 9,
+            "3": 8,
+            "4": 5,
             "5": 0
           },
           "by_year": {
-            "2026": 6,
-            "2027": 3,
-            "2028": 2,
-            "2029": 3
+            "2026": 7,
+            "2027": 9,
+            "2028": 6,
+            "2029": 7
           },
-          "early_picks": 8,
-          "firsts": 4,
-          "seconds": 4,
-          "total": 14
+          "early_picks": 16,
+          "firsts": 7,
+          "seconds": 9,
+          "total": 29
         },
         "reasons": [
+          "Your QB market depth lines up with one of their weaker rooms.",
           "You have relative QB depth that matches one of their needs.",
           "They are deep at WR, where you are comparatively thin.",
           "They hold meaningfully more 1st/2nd-round draft capital.",
           "They have multiple future first-round picks available as trade liquidity."
         ],
-        "roster_id": 10,
-        "team_name": "Shit heads we ride. ",
+        "roster_id": 4,
+        "team_name": null,
         "their_needs": [
           {
             "label": "thin",
-            "position": "RB",
-            "strength": 1.5
+            "position": "QB",
+            "strength": 2.0
           },
           {
             "label": "below avg",
-            "position": "QB",
-            "strength": 0.92
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "WR",
-            "strength": 2.17
+            "strength": 3.25
           }
         ]
       },
@@ -7214,8 +7278,8 @@
           "position_scores": {
             "QB": 6.8,
             "RB": 33.4,
-            "TE": 52.6,
-            "WR": 46.9
+            "TE": 43.4,
+            "WR": 47.9
           },
           "their_market_rank": 12,
           "their_starter_value": 38711,
@@ -7253,14 +7317,138 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 4.5,
+        "fit_score": 3.1,
+        "manager": "Butler2142",
+        "market": {
+          "position_scores": {
+            "QB": 61.2,
+            "RB": 77.9,
+            "TE": 0.0,
+            "WR": 100.0
+          },
+          "their_market_rank": 3,
+          "their_starter_value": 56349,
+          "their_total_value": 107545
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 0,
+            "2": 3,
+            "3": 4,
+            "4": 4,
+            "5": 4
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 2,
+            "2028": 3,
+            "2029": 4
+          },
+          "early_picks": 3,
+          "firsts": 0,
+          "seconds": 3,
+          "total": 15
+        },
+        "reasons": [
+          "You have relative QB depth that matches one of their needs.",
+          "They are deep at WR, where you are comparatively thin.",
+          "They hold meaningfully more 1st/2nd-round draft capital."
+        ],
+        "roster_id": 12,
+        "team_name": "Henry given sunday",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "QB",
+            "strength": 2.0
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "RB",
+            "strength": 1.58
+          },
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 1.25
+          }
+        ]
+      },
+      {
+        "count_fit_score": 2.8,
+        "fit_score": 1.9,
+        "manager": "Ebro51",
+        "market": {
+          "position_scores": {
+            "QB": 51.8,
+            "RB": 47.9,
+            "TE": 85.7,
+            "WR": 69.5
+          },
+          "their_market_rank": 5,
+          "their_starter_value": 52129,
+          "their_total_value": 96760
+        },
+        "market_fit_score": 0.0,
+        "pick_summary": {
+          "by_round": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 0
+          },
+          "by_year": {
+            "2026": 6,
+            "2027": 3,
+            "2028": 2,
+            "2029": 3
+          },
+          "early_picks": 8,
+          "firsts": 4,
+          "seconds": 4,
+          "total": 14
+        },
+        "reasons": [
+          "They are deep at WR, where you are comparatively thin.",
+          "They hold meaningfully more 1st/2nd-round draft capital.",
+          "They have multiple future first-round picks available as trade liquidity."
+        ],
+        "roster_id": 10,
+        "team_name": "Shit heads we ride. ",
+        "their_needs": [
+          {
+            "label": "thin",
+            "position": "RB",
+            "strength": 2.42
+          }
+        ],
+        "their_surpluses": [
+          {
+            "label": "deep",
+            "position": "WR",
+            "strength": 2.25
           }
         ]
       },
@@ -7310,19 +7498,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 4.83
+            "strength": 4.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 2.5
+            "strength": 2.58
           },
           {
             "label": "deep",
             "position": "TE",
-            "strength": 1.33
+            "strength": 1.25
           }
         ]
       },
@@ -7334,8 +7522,8 @@
           "position_scores": {
             "QB": 21.3,
             "RB": 75.2,
-            "TE": 93.4,
-            "WR": 83.5
+            "TE": 92.1,
+            "WR": 85.4
           },
           "their_market_rank": 1,
           "their_starter_value": 61902,
@@ -7371,7 +7559,7 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
           }
         ],
         "their_surpluses": []
@@ -7384,8 +7572,8 @@
           "position_scores": {
             "QB": 100.0,
             "RB": 58.9,
-            "TE": 58.2,
-            "WR": 86.4
+            "TE": 50.1,
+            "WR": 88.3
           },
           "their_market_rank": 2,
           "their_starter_value": 55741,
@@ -7417,12 +7605,18 @@
         ],
         "roster_id": 11,
         "team_name": "All Hype No Hamstrings",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       },
@@ -7434,8 +7628,8 @@
           "position_scores": {
             "QB": 46.6,
             "RB": 73.6,
-            "TE": 64.3,
-            "WR": 44.5
+            "TE": 57.4,
+            "WR": 45.5
           },
           "their_market_rank": 7,
           "their_starter_value": 50059,
@@ -7471,14 +7665,19 @@
           {
             "label": "below avg",
             "position": "WR",
-            "strength": 0.83
+            "strength": 0.75
+          },
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -7490,8 +7689,8 @@
           "position_scores": {
             "QB": 64.5,
             "RB": 53.4,
-            "TE": 63.8,
-            "WR": 26.1
+            "TE": 56.7,
+            "WR": 26.7
           },
           "their_market_rank": 10,
           "their_starter_value": 46785,
@@ -7527,19 +7726,19 @@
           {
             "label": "thin",
             "position": "WR",
-            "strength": 3.83
+            "strength": 3.75
           }
         ],
         "their_surpluses": [
           {
             "label": "deep",
             "position": "QB",
-            "strength": 2.08
+            "strength": 2.0
           },
           {
             "label": "deep",
             "position": "RB",
-            "strength": 1.5
+            "strength": 1.58
           }
         ]
       },
@@ -7551,8 +7750,8 @@
           "position_scores": {
             "QB": 88.2,
             "RB": 60.9,
-            "TE": 42.9,
-            "WR": 51.0
+            "TE": 31.8,
+            "WR": 52.1
           },
           "their_market_rank": 6,
           "their_starter_value": 52107,
@@ -7581,12 +7780,18 @@
         ],
         "roster_id": 7,
         "team_name": "TEAM MIKE ALSTOTT",
-        "their_needs": [],
+        "their_needs": [
+          {
+            "label": "below avg",
+            "position": "TE",
+            "strength": 0.75
+          }
+        ],
         "their_surpluses": [
           {
             "label": "above avg",
             "position": "QB",
-            "strength": 1.08
+            "strength": 1.0
           }
         ]
       }
