@@ -124,13 +124,13 @@
     "actionable_context_reports": 2,
     "coach_beat_reporter_players": 0,
     "context_signal_players": 27,
-    "curated_context_reports": 194,
+    "curated_context_reports": 210,
     "current_season_performance_samples": 26,
     "market_values": 27,
     "news_players": 27,
     "objective_context_signals": 42,
     "performance_samples": 26,
-    "research_mentions": 192,
+    "research_mentions": 208,
     "research_status": "available",
     "roster_players": 27
   },
@@ -147,11 +147,11 @@
     "performance_basis": [
       "2026"
     ],
-    "player_context_generated_at": "2026-12-17T05:48:30.989102+00:00",
-    "research_generated_at": "2026-12-17T05:48:30.989102+00:00",
-    "sleeper_data_checked_at": "2026-12-17T05:48:31.300364+00:00"
+    "player_context_generated_at": "2026-12-17T06:13:46.507954+00:00",
+    "research_generated_at": "2026-12-17T06:13:46.507954+00:00",
+    "sleeper_data_checked_at": "2026-12-17T06:13:46.816186+00:00"
   },
-  "generated_at": "2026-12-17T05:48:31.926037+00:00",
+  "generated_at": "2026-12-17T06:13:47.427106+00:00",
   "lineup": {
     "actionable_projected_advantage": 0,
     "changes": [
@@ -789,8 +789,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "negative",
-                "research_mention_count": 9,
-                "signal_count": 11,
+                "research_mention_count": 10,
+                "signal_count": 12,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -801,7 +801,7 @@
                     "origin": "measured_usage",
                     "player_id": "11566",
                     "player_name": "Jayden Daniels",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11566",
                     "source": "nflverse play-by-play",
@@ -821,7 +821,7 @@
                     "origin": "sleeper",
                     "player_id": "11566",
                     "player_name": "Jayden Daniels",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11566",
                     "source": "Sleeper depth chart",
@@ -851,6 +851,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "11566",
+                    "player_name": "Jayden Daniels",
+                    "published_at": "2026-12-13T14:03:02+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "0cf4967062dd8d562830",
+                    "source": "Yahoo Sports",
+                    "source_type": "aggregator",
+                    "summary": "Is Jayden Daniels playing? Commanders QB's Week 14 inury update, status - Yahoo Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1I4NlFYOVdybkhyQWRET2lUc0dNTm1NRGFYaDdkUzRjU01qNDlCYXgxV01UeC1TLV9lbmxpMlM2ZnlEZUViVnNwT2xReDJtNU9rdndBRnBnTW5EaXQwLVd1S0xYMF9fT3VjcVIycnpXVFNHLTRpMkg0dDFkeTRKWG5sb3dOY1ZnM1o0M2pnaFJPNUFZ?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -1087,6 +1108,15 @@
                 },
                 {
                   "event_date": null,
+                  "published_at": "2026-12-13T14:03:02+00:00",
+                  "signal_type": "news",
+                  "source": "Yahoo Sports",
+                  "text": "Is Jayden Daniels playing? Commanders QB's Week 14 inury update, status - Yahoo Sports",
+                  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1I4NlFYOVdybkhyQWRET2lUc0dNTm1NRGFYaDdkUzRjU01qNDlCYXgxV01UeC1TLV9lbmxpMlM2ZnlEZUViVnNwT2xReDJtNU9rdndBRnBnTW5EaXQwLVd1S0xYMF9fT3VjcVIycnpXVFNHLTRpMkg0dDFkeTRKWG5sb3dOY1ZnM1o0M2pnaFJPNUFZ?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-10T22:32:03+00:00",
                   "signal_type": "news",
                   "source": "Yahoo Sports",
@@ -1237,7 +1267,7 @@
                     "origin": "measured_usage",
                     "player_id": "4892",
                     "player_name": "Baker Mayfield",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-4892",
                     "source": "nflverse play-by-play",
@@ -1257,7 +1287,7 @@
                     "origin": "sleeper",
                     "player_id": "4892",
                     "player_name": "Baker Mayfield",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-4892",
                     "source": "Sleeper depth chart",
@@ -1640,7 +1670,7 @@
                     "origin": "measured_usage",
                     "player_id": "12524",
                     "player_name": "Shedeur Sanders",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-12524",
                     "source": "nflverse play-by-play",
@@ -1660,7 +1690,7 @@
                     "origin": "sleeper",
                     "player_id": "12524",
                     "player_name": "Shedeur Sanders",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12524",
                     "source": "Sleeper depth chart",
@@ -2175,8 +2205,8 @@
                 "availability_probability": 0.0,
                 "confidence": "medium",
                 "net_direction": "negative",
-                "research_mention_count": 5,
-                "signal_count": 7,
+                "research_mention_count": 6,
+                "signal_count": 8,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -2187,7 +2217,7 @@
                     "origin": "sleeper",
                     "player_id": "8161",
                     "player_name": "Malik Willis",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-8161",
                     "source": "Sleeper player status",
@@ -2207,7 +2237,7 @@
                     "origin": "sleeper",
                     "player_id": "8161",
                     "player_name": "Malik Willis",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8161",
                     "source": "Sleeper depth chart",
@@ -2237,6 +2267,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG5STU40S1ZfSlR6eVBEbmU3ZFp5QlNMYWRQRllmOWQ1OGlzRzQ1c2tKVzRzNV9OVnlMbjZ5S3YtVGVVa2Mzc2tfUC1aYzNEWjVNa1RkNU5kRkd3SWxSOGxHVE1KdHBWdTZfUnRLZTRoWmxwbzVfUEJ6bDJVM1YyeVRtdTQ3YkxfTGVVM0kzODU1dlpp?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "8161",
+                    "player_name": "Malik Willis",
+                    "published_at": "2026-12-12T21:20:35+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "1dbd778a3ae2fae4b765",
+                    "source": "Sun Sentinel",
+                    "source_type": "aggregator",
+                    "summary": "Dolphins opt against Malik Willis activation; Kyle McCord to start vs. Bears - Sun Sentinel",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX045QUFpb1JKc0pPUWhHOHNEaDdYa2FPNWxfWEp6SmU3bm5EMWgzemNoR1ZWZUVaMTFfbnJXdjZSTTM3dkswWXVaRzVGZ2czdVAzSm5XNmMtS3lqWUdKRkxwb0FuLWFjZU9yZTVoQnJhZWFuZkhQTF9nc2I4SUdrbWJDZHBrUVFJN2NubXROVElRQnpuR0VQVFZPX0x1dFV2TGJoRDhQYlFMRVhRZkxyeGQtSHA0dw?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -2381,7 +2432,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Malik Willis as IR.",
@@ -2395,6 +2446,15 @@
                   "source": "Yahoo Sports",
                   "text": "NFL insider reveals Dolphins' starting QB for Week 14 between Malik Willis, Kyle McCord - Yahoo Sports",
                   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG5STU40S1ZfSlR6eVBEbmU3ZFp5QlNMYWRQRllmOWQ1OGlzRzQ1c2tKVzRzNV9OVnlMbjZ5S3YtVGVVa2Mzc2tfUC1aYzNEWjVNa1RkNU5kRkd3SWxSOGxHVE1KdHBWdTZfUnRLZTRoWmxwbzVfUEJ6bDJVM1YyeVRtdTQ3YkxfTGVVM0kzODU1dlpp?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-12T21:20:35+00:00",
+                  "signal_type": "news",
+                  "source": "Sun Sentinel",
+                  "text": "Dolphins opt against Malik Willis activation; Kyle McCord to start vs. Bears - Sun Sentinel",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX045QUFpb1JKc0pPUWhHOHNEaDdYa2FPNWxfWEp6SmU3bm5EMWgzemNoR1ZWZUVaMTFfbnJXdjZSTTM3dkswWXVaRzVGZ2czdVAzSm5XNmMtS3lqWUdKRkxwb0FuLWFjZU9yZTVoQnJhZWFuZkhQTF9nc2I4SUdrbWJDZHBrUVFJN2NubXROVElRQnpuR0VQVFZPX0x1dFV2TGJoRDhQYlFMRVhRZkxyeGQtSHA0dw?oc=5",
                   "weighted_score": 0.0
                 },
                 {
@@ -2512,7 +2572,7 @@
                     "origin": "sleeper",
                     "player_id": "13306",
                     "player_name": "Taylen Green",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13306",
                     "source": "Sleeper depth chart",
@@ -2756,7 +2816,7 @@
                     "origin": "sleeper",
                     "player_id": "8138",
                     "player_name": "James Cook III",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8138",
                     "source": "Sleeper depth chart",
@@ -3101,8 +3161,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "positive",
-                "research_mention_count": 6,
-                "signal_count": 8,
+                "research_mention_count": 7,
+                "signal_count": 9,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -3113,7 +3173,7 @@
                     "origin": "measured_usage",
                     "player_id": "13345",
                     "player_name": "Jonah Coleman",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-13345",
                     "source": "nflverse play-by-play",
@@ -3133,7 +3193,7 @@
                     "origin": "sleeper",
                     "player_id": "13345",
                     "player_name": "Jonah Coleman",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13345",
                     "source": "Sleeper depth chart",
@@ -3143,6 +3203,27 @@
                     "type": "depth_chart",
                     "url": null,
                     "weighted_score": 0.26
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "13345",
+                    "player_name": "Jonah Coleman",
+                    "published_at": "2026-12-11T17:01:04+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "0e4e735c1d02823e550a",
+                    "source": "Yahoo Sports",
+                    "source_type": "aggregator",
+                    "summary": "Former UW star Jonah Coleman emerging as premier RB of 2026 class - Yahoo Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWU1Wkl5NGtocy1HRmQzZHNRN0MzWkcydDJNcHJMZVJZRXEtTUcwVkJxcm0xZ1dVSHNxdFNtNWJ3U3paZkN5UVM0OGhyRmp0djdEWENFWGFsd3pJMG1DV1RPdC1LWHRKRGtYaDFDTUFlQXJUWVNqSkhvWXg5bm9tSC1MWXBBX0Z2?oc=5",
+                    "weighted_score": 0.0
                   },
                   {
                     "corroboration_count": 1,
@@ -3327,6 +3408,15 @@
               "news": [
                 {
                   "event_date": null,
+                  "published_at": "2026-12-11T17:01:04+00:00",
+                  "signal_type": "news",
+                  "source": "Yahoo Sports",
+                  "text": "Former UW star Jonah Coleman emerging as premier RB of 2026 class - Yahoo Sports",
+                  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWU1Wkl5NGtocy1HRmQzZHNRN0MzWkcydDJNcHJMZVJZRXEtTUcwVkJxcm0xZ1dVSHNxdFNtNWJ3U3paZkN5UVM0OGhyRmp0djdEWENFWGFsd3pJMG1DV1RPdC1LWHRKRGtYaDFDTUFlQXJUWVNqSkhvWXg5bm9tSC1MWXBBX0Z2?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-11T12:00:44+00:00",
                   "signal_type": "news",
                   "source": "The New York Times",
@@ -3446,8 +3536,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "positive",
-                "research_mention_count": 8,
-                "signal_count": 10,
+                "research_mention_count": 9,
+                "signal_count": 11,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -3458,7 +3548,7 @@
                     "origin": "sleeper",
                     "player_id": "8228",
                     "player_name": "Jaylen Warren",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8228",
                     "source": "Sleeper depth chart",
@@ -3478,7 +3568,7 @@
                     "origin": "measured_usage",
                     "player_id": "8228",
                     "player_name": "Jaylen Warren",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-8228",
                     "source": "nflverse play-by-play",
@@ -3613,6 +3703,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50RU1NQTI2Z0I5dEdsRzkxQmM2M0NXNWRUMlVSTk5ZUXhRV1MxSTVlSG9GUGpFWWs5RU1EcUloNWZZUGI5MDY1R3RqenBmUmlqOGpiemgwcEFNNWZqWksxTWJfMDF5TmJBV2JIY3RMbGRnWWdQNjJjbg?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "8228",
+                    "player_name": "Jaylen Warren",
+                    "published_at": "2026-12-12T17:46:57+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "b8a391ffe2da479a273c",
+                    "source": "RotoBaller",
+                    "source_type": "aggregator",
+                    "summary": "Jaylen Warren Week 14 Outlook for Fantasy Football (2026) - RotoBaller",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUVHY1lLdHduTFIwdDBOWVpBY2FNNXVjbUc4OUc4MWFLZ3BWQXVXTi1OeUhrMUxKRURKRDVnaFBEZFRmcDNnelZpc0dtWWdKbFNlaENmS2FEbzJoUjFsYk5LNURlclB2dnVmZS04cHl4aEVoMHlCM3ZQbHZfUlBTTnFEdnI2aGRYeEhBUlM3ODVnRlJh?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -3768,6 +3879,15 @@
                 },
                 {
                   "event_date": null,
+                  "published_at": "2026-12-12T17:46:57+00:00",
+                  "signal_type": "news",
+                  "source": "RotoBaller",
+                  "text": "Jaylen Warren Week 14 Outlook for Fantasy Football (2026) - RotoBaller",
+                  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUVHY1lLdHduTFIwdDBOWVpBY2FNNXVjbUc4OUc4MWFLZ3BWQXVXTi1OeUhrMUxKRURKRDVnaFBEZFRmcDNnelZpc0dtWWdKbFNlaENmS2FEbzJoUjFsYk5LNURlclB2dnVmZS04cHl4aEVoMHlCM3ZQbHZfUlBTTnFEdnI2aGRYeEhBUlM3ODVnRlJh?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-14T19:15:15+00:00",
                   "signal_type": "news",
                   "source": "Yahoo Sports",
@@ -3843,8 +3963,8 @@
                 "availability_probability": 1.0,
                 "confidence": "medium",
                 "net_direction": "positive",
-                "research_mention_count": 4,
-                "signal_count": 5,
+                "research_mention_count": 7,
+                "signal_count": 8,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -3855,7 +3975,7 @@
                     "origin": "sleeper",
                     "player_id": "12474",
                     "player_name": "Woody Marks",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12474",
                     "source": "Sleeper depth chart",
@@ -3865,6 +3985,27 @@
                     "type": "depth_chart",
                     "url": null,
                     "weighted_score": 0.26
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "12474",
+                    "player_name": "Woody Marks",
+                    "published_at": "2026-12-13T21:59:00+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "31ffa121830b25bca73a",
+                    "source": "NBC Sports",
+                    "source_type": "aggregator",
+                    "summary": "Committeetown: Woody Marks timeshares vs. WAS - NBC Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG5ncWVFcnc0cGtkTUN3VFNVdTA3Ny0yWUpjeHdQTk82VVp1QUJNZWpTSzB6bkh4amFUUFpsNXJRcmpxcjhpaGkwMTdNeWV0Nm9NcXdyU1drWXRBU2JzbTJJOVZ5SzVlQTc3d2Z3cjVkdU5lQ0pJdE9SS0R5QVptTHcxY3p0QU1OdFJPX0lDUnpLREZJaG91aG8yOGRqR1pNN3hYX3doZGJzQXBtVlE?oc=5",
+                    "weighted_score": 0.0
                   },
                   {
                     "corroboration_count": 1,
@@ -3885,6 +4026,48 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5La18tRXUxdUNJM2h5eWdFTzdMMk1uYURKQ1dEeF9ZQ0Q3ZGxpblBDT0I5UzVzdVVqZFFBSTh2VXF2ZzNjTlYweFBBcEV3RTRwOUFVUGVLSVNPWkllYzBwSnZSLV9qN3Nyd2ktVjVQb3lieW8tYmc?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "12474",
+                    "player_name": "Woody Marks",
+                    "published_at": "2026-12-16T00:30:51+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "86dfb33437aaa71ca7f5",
+                    "source": "BVM Sports",
+                    "source_type": "aggregator",
+                    "summary": "Mississippi State NFL Week 14: Woody Marks Leads Texans - BVM Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnhPYkJCWm9wYnhZczRKeEd5Z1ZCU0dYRGtzT1I3d3BUMndZRWtKdUpoTWI1ek1GbWIwS1RSMG1fSE5CZHRIM2pBMzZZOThwUHJybTdhUDlnM3Q1NGRiWWNQRVVzNnlESEJMcHZvcEViLXlTOEw1RlN0SnB2ZDM0V0JCREgyUl9qRmV6QjNxYk8wQQ?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "12474",
+                    "player_name": "Woody Marks",
+                    "published_at": "2026-12-10T18:46:54+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "9c57fad203dbd709848d",
+                    "source": "Yahoo Sports",
+                    "source_type": "aggregator",
+                    "summary": "Travis Etienne, Woody Marks, And More Must-Start Fantasy Football Running Backs For Week 14 - Yahoo Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUpleEJsdklDNDQ2RV9EeU5xVmNkWkxRSWxSeHRPZmpWZmItTElwVnRvck1lNDJrYmpFZDZTTTVMR28yMmFnYUNzMzdPSkpDaG85RXVJbFZQcjBlUzFLV2Vlb2lNVTlOTnhjVk9IUVY0YTFMaGt6MEdfTXZQYUxybk81eEsxMUE0SWM5WWREN2lWQQ?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -4007,11 +4190,38 @@
               "news": [
                 {
                   "event_date": null,
+                  "published_at": "2026-12-13T21:59:00+00:00",
+                  "signal_type": "news",
+                  "source": "NBC Sports",
+                  "text": "Committeetown: Woody Marks timeshares vs. WAS - NBC Sports",
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG5ncWVFcnc0cGtkTUN3VFNVdTA3Ny0yWUpjeHdQTk82VVp1QUJNZWpTSzB6bkh4amFUUFpsNXJRcmpxcjhpaGkwMTdNeWV0Nm9NcXdyU1drWXRBU2JzbTJJOVZ5SzVlQTc3d2Z3cjVkdU5lQ0pJdE9SS0R5QVptTHcxY3p0QU1OdFJPX0lDUnpLREZJaG91aG8yOGRqR1pNN3hYX3doZGJzQXBtVlE?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-10T22:54:58+00:00",
                   "signal_type": "news",
                   "source": "FantasyPros",
                   "text": "Woody Marks Fantasy Football News, Rankings, Projections | Houston Texans - FantasyPros",
                   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5La18tRXUxdUNJM2h5eWdFTzdMMk1uYURKQ1dEeF9ZQ0Q3ZGxpblBDT0I5UzVzdVVqZFFBSTh2VXF2ZzNjTlYweFBBcEV3RTRwOUFVUGVLSVNPWkllYzBwSnZSLV9qN3Nyd2ktVjVQb3lieW8tYmc?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-16T00:30:51+00:00",
+                  "signal_type": "news",
+                  "source": "BVM Sports",
+                  "text": "Mississippi State NFL Week 14: Woody Marks Leads Texans - BVM Sports",
+                  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnhPYkJCWm9wYnhZczRKeEd5Z1ZCU0dYRGtzT1I3d3BUMndZRWtKdUpoTWI1ek1GbWIwS1RSMG1fSE5CZHRIM2pBMzZZOThwUHJybTdhUDlnM3Q1NGRiWWNQRVVzNnlESEJMcHZvcEViLXlTOEw1RlN0SnB2ZDM0V0JCREgyUl9qRmV6QjNxYk8wQQ?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-10T18:46:54+00:00",
+                  "signal_type": "news",
+                  "source": "Yahoo Sports",
+                  "text": "Travis Etienne, Woody Marks, And More Must-Start Fantasy Football Running Backs For Week 14 - Yahoo Sports",
+                  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUpleEJsdklDNDQ2RV9EeU5xVmNkWkxRSWxSeHRPZmpWZmItTElwVnRvck1lNDJrYmpFZDZTTTVMR28yMmFnYUNzMzdPSkpDaG85RXVJbFZQcjBlUzFLV2Vlb2lNVTlOTnhjVk9IUVY0YTFMaGt6MEdfTXZQYUxybk81eEsxMUE0SWM5WWREN2lWQQ?oc=5",
                   "weighted_score": 0.0
                 },
                 {
@@ -4118,7 +4328,7 @@
                     "origin": "measured_usage",
                     "player_id": "7021",
                     "player_name": "Rico Dowdle",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-7021",
                     "source": "nflverse play-by-play",
@@ -4138,7 +4348,7 @@
                     "origin": "sleeper",
                     "player_id": "7021",
                     "player_name": "Rico Dowdle",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7021",
                     "source": "Sleeper depth chart",
@@ -4635,7 +4845,7 @@
                     "origin": "sleeper",
                     "player_id": "8205",
                     "player_name": "Isiah Pacheco",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8205",
                     "source": "Sleeper depth chart",
@@ -4665,7 +4875,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "https://www.rotowire.com//football/player/sione-vaki-17760",
-                    "weighted_score": -0.0893
+                    "weighted_score": -0.0876
                   },
                   {
                     "corroboration_count": 1,
@@ -4834,7 +5044,7 @@
                   "source": "RotoWire NFL Player News / Tim Twentyman of the team's official site",
                   "text": "Sione Vaki: Could be No. 1 RB in Week 14",
                   "url": "https://www.rotowire.com//football/player/sione-vaki-17760",
-                  "weighted_score": -0.0893
+                  "weighted_score": -0.0876
                 },
                 {
                   "event_date": null,
@@ -4942,8 +5152,8 @@
                 "availability_probability": 0.85,
                 "confidence": "high",
                 "net_direction": "negative",
-                "research_mention_count": 8,
-                "signal_count": 11,
+                "research_mention_count": 10,
+                "signal_count": 13,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -4964,7 +5174,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "https://www.pff.com/news/fantasy-football-usage-production-report/",
-                    "weighted_score": -0.4468
+                    "weighted_score": -0.4451
                   },
                   {
                     "corroboration_count": 1,
@@ -4975,7 +5185,7 @@
                     "origin": "sleeper",
                     "player_id": "11655",
                     "player_name": "Tyrone Tracy Jr.",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11655",
                     "source": "Sleeper depth chart",
@@ -4995,7 +5205,7 @@
                     "origin": "measured_usage",
                     "player_id": "11655",
                     "player_name": "Tyrone Tracy Jr.",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11655",
                     "source": "nflverse play-by-play",
@@ -5046,6 +5256,48 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUlwTHdxc2VpWlZCYUNLRTh1dmNOa0g0bi16a0dtZ001djNYTGlOcFpuMEphaGtEOTh4b2wxMVdDSmtsaHA1ZXFmd2plNzhmT1dERlJzbFFqMzZoTl80dXU2TnBlU3dnTjZCa01ycXZvUjYzal9BSVVDRFNveUpnWldybGYxY01iZl9nVw?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "11655",
+                    "player_name": "Tyrone Tracy Jr.",
+                    "published_at": "2026-12-13T21:48:43+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "3086e1a34dd63d29bcf6",
+                    "source": "Seattle Seahawks",
+                    "source_type": "aggregator",
+                    "summary": "Mike Morris Stops Tyrone Tracy Jr. In The Backfield For TFL - Seattle Seahawks",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTlheDlDbWx2bEVpNjNMS3V3bWN4YVhvaUNxbXN5OHlhWmh3TUhONURpZk51M2NoRmM1Tjh2Z0FBQ2VJTEdrcV9FTjkydFEyb01jQVFqZUlSdTgycmttRmFwYTFrS0d3MEo5dUV1bURHMkF1MW5XMVB6UjcxWGFiZkRwZ0ZZcmlQekhzUkZHMWI4Ql83U3FvTW8wRDEwVmFsbzVlU2lMV2ZqRmhxdlRKLWRB?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "11655",
+                    "player_name": "Tyrone Tracy Jr.",
+                    "published_at": "2026-12-14T07:24:57+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "344e06bf8c127e2200f0",
+                    "source": "Fantasy Footballers Podcast",
+                    "source_type": "aggregator",
+                    "summary": "Tyrone Tracy Jr. Active in Week 14 - Fantasy Footballers Podcast",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUZlcEJhcTllV1EzWTJjMjBKTzZXZVlOWUdpeHBvdFJtWjNpeWE2YUhKRFNzemU0NURKVnZNQjZ5am41TEo5Nk9aY1VLeEw3UWQ4ZGY3N3RBSFJoSFhCNlVtUktKWmNuWnlWOE5mWldIMFF1a2RHekxzNlNmUHpydFduQ1pvWkdjRDVZSA?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -5236,7 +5488,7 @@
                   "source": "Nathan Jahnke",
                   "text": "Fantasy Football Usage & Production Report",
                   "url": "https://www.pff.com/news/fantasy-football-usage-production-report/",
-                  "weighted_score": -0.4468
+                  "weighted_score": -0.4451
                 },
                 {
                   "event_date": null,
@@ -5254,6 +5506,24 @@
                   "source": "Yahoo Sports",
                   "text": "Tyrone Tracy Jr. remains limited at practice - Yahoo Sports",
                   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUlwTHdxc2VpWlZCYUNLRTh1dmNOa0g0bi16a0dtZ001djNYTGlOcFpuMEphaGtEOTh4b2wxMVdDSmtsaHA1ZXFmd2plNzhmT1dERlJzbFFqMzZoTl80dXU2TnBlU3dnTjZCa01ycXZvUjYzal9BSVVDRFNveUpnWldybGYxY01iZl9nVw?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-13T21:48:43+00:00",
+                  "signal_type": "news",
+                  "source": "Seattle Seahawks",
+                  "text": "Mike Morris Stops Tyrone Tracy Jr. In The Backfield For TFL - Seattle Seahawks",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTlheDlDbWx2bEVpNjNMS3V3bWN4YVhvaUNxbXN5OHlhWmh3TUhONURpZk51M2NoRmM1Tjh2Z0FBQ2VJTEdrcV9FTjkydFEyb01jQVFqZUlSdTgycmttRmFwYTFrS0d3MEo5dUV1bURHMkF1MW5XMVB6UjcxWGFiZkRwZ0ZZcmlQekhzUkZHMWI4Ql83U3FvTW8wRDEwVmFsbzVlU2lMV2ZqRmhxdlRKLWRB?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-14T07:24:57+00:00",
+                  "signal_type": "news",
+                  "source": "Fantasy Footballers Podcast",
+                  "text": "Tyrone Tracy Jr. Active in Week 14 - Fantasy Footballers Podcast",
+                  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUZlcEJhcTllV1EzWTJjMjBKTzZXZVlOWUdpeHBvdFJtWjNpeWE2YUhKRFNzemU0NURKVnZNQjZ5am41TEo5Nk9aY1VLeEw3UWQ4ZGY3N3RBSFJoSFhCNlVtUktKWmNuWnlWOE5mWldIMFF1a2RHekxzNlNmUHpydFduQ1pvWkdjRDVZSA?oc=5",
                   "weighted_score": 0.0
                 },
                 {
@@ -5370,8 +5640,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "negative",
-                "research_mention_count": 7,
-                "signal_count": 9,
+                "research_mention_count": 8,
+                "signal_count": 10,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -5382,7 +5652,7 @@
                     "origin": "sleeper",
                     "player_id": "11581",
                     "player_name": "MarShawn Lloyd",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11581",
                     "source": "Sleeper depth chart",
@@ -5402,7 +5672,7 @@
                     "origin": "measured_usage",
                     "player_id": "11581",
                     "player_name": "MarShawn Lloyd",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11581",
                     "source": "nflverse play-by-play",
@@ -5412,6 +5682,27 @@
                     "type": "usage_trend",
                     "url": "https://nflverse.com/",
                     "weighted_score": -0.3573
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "11581",
+                    "player_name": "MarShawn Lloyd",
+                    "published_at": "2026-12-10T18:59:20+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "018f2fbc15ccfb6de6b2",
+                    "source": "RotoBaller",
+                    "source_type": "aggregator",
+                    "summary": "Case Keenum or MarShawn Lloyd: Who Should I Start in Week 14? Fantasy Football - RotoBaller",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkU3c1hBUGNYUlZZUllQWkZfM2pJNDdtRXJMdWJYT2xBU1N3VVdFUWxhZTg1NWdITmdnb0ZscC1uUTVjS0Y5dEplUjJWQ2Zpa3Q0bDBGLWtIdnVXV25SRmptQ3N4U0Zjc1hkQW9JQzEwWVpBVlQzX2piN1hVTjhoVUhPeXNBZzZkajlEMG1tTnVhZEo5YzFKQUUwUHk0WlBDQ2tfcm43M0pDWi01UVFmdkV5OA?oc=5",
+                    "weighted_score": 0.0
                   },
                   {
                     "corroboration_count": 1,
@@ -5617,6 +5908,15 @@
               "news": [
                 {
                   "event_date": null,
+                  "published_at": "2026-12-10T18:59:20+00:00",
+                  "signal_type": "news",
+                  "source": "RotoBaller",
+                  "text": "Case Keenum or MarShawn Lloyd: Who Should I Start in Week 14? Fantasy Football - RotoBaller",
+                  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkU3c1hBUGNYUlZZUllQWkZfM2pJNDdtRXJMdWJYT2xBU1N3VVdFUWxhZTg1NWdITmdnb0ZscC1uUTVjS0Y5dEplUjJWQ2Zpa3Q0bDBGLWtIdnVXV25SRmptQ3N4U0Zjc1hkQW9JQzEwWVpBVlQzX2piN1hVTjhoVUhPeXNBZzZkajlEMG1tTnVhZEo5YzFKQUUwUHk0WlBDQ2tfcm43M0pDWi01UVFmdkV5OA?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-13T23:57:41+00:00",
                   "signal_type": "news",
                   "source": "FantasyPros",
@@ -5752,7 +6052,7 @@
                     "origin": "sleeper",
                     "player_id": "6039",
                     "player_name": "Ty Johnson",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-6039",
                     "source": "Sleeper depth chart",
@@ -5877,7 +6177,7 @@
                     "origin": "curated_report",
                     "player_id": "6039",
                     "player_name": "Ty Johnson",
-                    "published_at": "2026-12-15T23:57:36+00:00",
+                    "published_at": "2026-12-15T06:25:34+00:00",
                     "reliability": 0.45,
                     "scored": false,
                     "signal_id": "fe80b79ee3c1b1b0d95a",
@@ -5991,7 +6291,7 @@
                 },
                 {
                   "event_date": null,
-                  "published_at": "2026-12-15T23:57:36+00:00",
+                  "published_at": "2026-12-15T06:25:34+00:00",
                   "signal_type": "news",
                   "source": "Fantasy Footballers Podcast",
                   "text": "Ty Johnson Just one carry, one target in Week 14 win - Fantasy Footballers Podcast",
@@ -6083,7 +6383,7 @@
                     "origin": "sleeper",
                     "player_id": "7569",
                     "player_name": "Nico Collins",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7569",
                     "source": "Sleeper depth chart",
@@ -6427,8 +6727,8 @@
                 "availability_probability": 0.85,
                 "confidence": "high",
                 "net_direction": "negative",
-                "research_mention_count": 7,
-                "signal_count": 10,
+                "research_mention_count": 8,
+                "signal_count": 11,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -6439,7 +6739,7 @@
                     "origin": "measured_usage",
                     "player_id": "13346",
                     "player_name": "Denzel Boston",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-13346",
                     "source": "nflverse play-by-play",
@@ -6459,7 +6759,7 @@
                     "origin": "sleeper",
                     "player_id": "13346",
                     "player_name": "Denzel Boston",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-13346",
                     "source": "Sleeper player status",
@@ -6479,7 +6779,7 @@
                     "origin": "sleeper",
                     "player_id": "13346",
                     "player_name": "Denzel Boston",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13346",
                     "source": "Sleeper depth chart",
@@ -6509,6 +6809,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmxDN0lPdnpUMHZoSXNWUXdCbkIyNkxLRnJNeV9ZMnJlRjE0M0ZId2Q3aGV4RkZweHZHX2NrZ0VkN09PWkxOX29NcXE4UFhCbVdtSlgxcnZ0cFRDWnJTN1ZWNHJObHpBdUgzWkQtWGszeDlIV1RnM1ZDOUI4TG9OaF85aGZ3VDA0SG1SSmxPQ3V5S0lnblJpSg?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "13346",
+                    "player_name": "Denzel Boston",
+                    "published_at": "2026-12-15T09:00:00+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "482fc94ab995e84a776b",
+                    "source": "FantasyLife",
+                    "source_type": "aggregator",
+                    "summary": "Players to Drop in Fantasy Football Ahead of Week 15: Denzel Boston and More - FantasyLife",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0ZfTFBtVmFMb08wVEZrU2N6M2xzRy1YN2FHazMyTzQ5VVJqSG1fYW1LRllUcEZsYnBKdG4xc2tnY2kxS0R4SC1TN0pnclhlV0JSQlRxVVJNOFhwUWowb0k1UkFCWnBnYTkzbS01bnVJZzd2YmtJMlZnVUhhV3ZYMU5uLXo3SVdmeW1BMG9PU1BzaVVyWm5sWEQtcDZWUQ?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -6695,7 +7016,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Denzel Boston as Questionable.",
@@ -6709,6 +7030,15 @@
                   "source": "ESPN",
                   "text": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons - ESPN",
                   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmxDN0lPdnpUMHZoSXNWUXdCbkIyNkxLRnJNeV9ZMnJlRjE0M0ZId2Q3aGV4RkZweHZHX2NrZ0VkN09PWkxOX29NcXE4UFhCbVdtSlgxcnZ0cFRDWnJTN1ZWNHJObHpBdUgzWkQtWGszeDlIV1RnM1ZDOUI4TG9OaF85aGZ3VDA0SG1SSmxPQ3V5S0lnblJpSg?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-15T09:00:00+00:00",
+                  "signal_type": "news",
+                  "source": "FantasyLife",
+                  "text": "Players to Drop in Fantasy Football Ahead of Week 15: Denzel Boston and More - FantasyLife",
+                  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0ZfTFBtVmFMb08wVEZrU2N6M2xzRy1YN2FHazMyTzQ5VVJqSG1fYW1LRllUcEZsYnBKdG4xc2tnY2kxS0R4SC1TN0pnclhlV0JSQlRxVVJNOFhwUWowb0k1UkFCWnBnYTkzbS01bnVJZzd2YmtJMlZnVUhhV3ZYMU5uLXo3SVdmeW1BMG9PU1BzaVVyWm5sWEQtcDZWUQ?oc=5",
                   "weighted_score": 0.0
                 },
                 {
@@ -6826,8 +7156,8 @@
                 "availability_probability": 1.0,
                 "confidence": "medium",
                 "net_direction": "positive",
-                "research_mention_count": 6,
-                "signal_count": 7,
+                "research_mention_count": 7,
+                "signal_count": 8,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -6838,7 +7168,7 @@
                     "origin": "sleeper",
                     "player_id": "7526",
                     "player_name": "Jaylen Waddle",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7526",
                     "source": "Sleeper depth chart",
@@ -6910,6 +7240,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHhHQzZQeUh2RVJqanhvS3I5Z2VaWEtkeDdiZzdFdFN3TTloUE1FclhEeG41U0xJX041NGs1OXY2YlFTOTJTdGFIanp6NDNpRUpDNEJzbDQzMjhObkxic3ZRRVRwSmJ3TjZjeTN3cVNPWGJfRHJ6MHVjWEQ5Rm8zUUIwU2RIQ3ZBRE5yb1FlY3VyVXoteXo3M0UxRGpYTWFTTUY2SDNoendGMDB3MUZyeA?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "7526",
+                    "player_name": "Jaylen Waddle",
+                    "published_at": "2026-12-14T00:23:00+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "62696fe79de6dd6def6a",
+                    "source": "Yahoo Sports",
+                    "source_type": "aggregator",
+                    "summary": "Jaylen Waddle has solid outing in Week 14 - Yahoo Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdFBDamFBM0xmTGRaeS1qMFJLZTJjeWFVdURxdnctNG5BRy1FaXVzdnlFZFZqZ1JFbXMtaURaWW1VN0VBUUVnUkJ4RVFUUDl4WlNBUThoeHlUd3ZEUHhUQXQ5Q3Fkb0l6NVlKUUFRa1gwWXpnTTRuQ1ZHMXdUSVNxZTVoSDZtbTZSenE2Sw?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -7059,6 +7410,15 @@
                 },
                 {
                   "event_date": null,
+                  "published_at": "2026-12-14T00:23:00+00:00",
+                  "signal_type": "news",
+                  "source": "Yahoo Sports",
+                  "text": "Jaylen Waddle has solid outing in Week 14 - Yahoo Sports",
+                  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdFBDamFBM0xmTGRaeS1qMFJLZTJjeWFVdURxdnctNG5BRy1FaXVzdnlFZFZqZ1JFbXMtaURaWW1VN0VBUUVnUkJ4RVFUUDl4WlNBUThoeHlUd3ZEUHhUQXQ5Q3Fkb0l6NVlKUUFRa1gwWXpnTTRuQ1ZHMXdUSVNxZTVoSDZtbTZSenE2Sw?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-12T14:55:12+00:00",
                   "signal_type": "news",
                   "source": "RotoBaller",
@@ -7157,7 +7517,7 @@
                     "origin": "sleeper",
                     "player_id": "11646",
                     "player_name": "Jalen Coker",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11646",
                     "source": "Sleeper depth chart",
@@ -7618,8 +7978,8 @@
                 "availability_probability": 0.0,
                 "confidence": "medium",
                 "net_direction": "negative",
-                "research_mention_count": 4,
-                "signal_count": 6,
+                "research_mention_count": 5,
+                "signal_count": 7,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -7630,7 +7990,7 @@
                     "origin": "sleeper",
                     "player_id": "5927",
                     "player_name": "Terry McLaurin",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-5927",
                     "source": "Sleeper player status",
@@ -7650,7 +8010,7 @@
                     "origin": "sleeper",
                     "player_id": "5927",
                     "player_name": "Terry McLaurin",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-5927",
                     "source": "Sleeper depth chart",
@@ -7744,6 +8104,27 @@
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOS1PcUpXRmZ6ZWY4RGE1S2FoTnlKTHdrN2NhMXlmZlBabmc0OXRoNlllSjkxZm1aWnpndDNTWUlEVEt0UTk4SU5mZzRwZEFlZDhWZm8zN0JRUS1XLVdKNVg2MmlESWNpVVREc2UwcFNPcGlPUmJiYk5PTmtYTld0VDZmVEtuc01RcHRUNi04b01xMXk5UVlpZ0pJS25INy1CdGhMcDVUR1ppLW1CX3FUZWxXLThheFFrVDBpUDRwVHNVNmM5UUdfUQ?oc=5",
                     "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "5927",
+                    "player_name": "Terry McLaurin",
+                    "published_at": "2026-12-12T12:02:37+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "f153c469e1a663a31778",
+                    "source": "RotoBaller",
+                    "source_type": "aggregator",
+                    "summary": "Rhamondre Stevenson or Terry Mclaurin: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEs3OGtMN2YxVFpYNU9EVzJLN0k5a3J3ejRZVmMwOF9JOFpNeWkwRzU3d3luSS13WFFqNVV0dmEzM0NzWG9raF9XbGlGR3F0YzhhUnhYcWdDSzg0LTJ6dVVDWmhsYVg4RGlXWFZpaGx6cjZnVVA2MlFQenhWX245b3FwUHJvaW00bXhmTm9Ta1lGUm8wRjd5THlacEJJdm00Q3IwUjI0YWNxX0d3bk51TVIzWnpGVDBQanFXUnpR?oc=5",
+                    "weighted_score": 0.0
                   }
                 ],
                 "weekly_multiplier": 0.0
@@ -7803,7 +8184,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Terry McLaurin as IR.",
@@ -7844,6 +8225,15 @@
                   "source": "RotoBaller",
                   "text": "DeMario Douglas or Tank Bigsby or Terry Mclaurin: Who Should I Start in Week 14? Fantasy Football - RotoBaller",
                   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOS1PcUpXRmZ6ZWY4RGE1S2FoTnlKTHdrN2NhMXlmZlBabmc0OXRoNlllSjkxZm1aWnpndDNTWUlEVEt0UTk4SU5mZzRwZEFlZDhWZm8zN0JRUS1XLVdKNVg2MmlESWNpVVREc2UwcFNPcGlPUmJiYk5PTmtYTld0VDZmVEtuc01RcHRUNi04b01xMXk5UVlpZ0pJS25INy1CdGhMcDVUR1ppLW1CX3FUZWxXLThheFFrVDBpUDRwVHNVNmM5UUdfUQ?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-12T12:02:37+00:00",
+                  "signal_type": "news",
+                  "source": "RotoBaller",
+                  "text": "Rhamondre Stevenson or Terry Mclaurin: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEs3OGtMN2YxVFpYNU9EVzJLN0k5a3J3ejRZVmMwOF9JOFpNeWkwRzU3d3luSS13WFFqNVV0dmEzM0NzWG9raF9XbGlGR3F0YzhhUnhYcWdDSzg0LTJ6dVVDWmhsYVg4RGlXWFZpaGx6cjZnVVA2MlFQenhWX245b3FwUHJvaW00bXhmTm9Ta1lGUm8wRjd5THlacEJJdm00Q3IwUjI0YWNxX0d3bk51TVIzWnpGVDBQanFXUnpR?oc=5",
                   "weighted_score": 0.0
                 }
               ],
@@ -7907,8 +8297,8 @@
                 "availability_probability": 0.0,
                 "confidence": "medium",
                 "net_direction": "negative",
-                "research_mention_count": 5,
-                "signal_count": 7,
+                "research_mention_count": 6,
+                "signal_count": 8,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -7919,7 +8309,7 @@
                     "origin": "sleeper",
                     "player_id": "10222",
                     "player_name": "Jayden Reed",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-10222",
                     "source": "Sleeper player status",
@@ -7939,7 +8329,7 @@
                     "origin": "sleeper",
                     "player_id": "10222",
                     "player_name": "Jayden Reed",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10222",
                     "source": "Sleeper depth chart",
@@ -7949,6 +8339,27 @@
                     "type": "depth_chart",
                     "url": null,
                     "weighted_score": -0.39
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "10222",
+                    "player_name": "Jayden Reed",
+                    "published_at": "2026-12-11T16:00:00+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "04b423d4008e4e4a1126",
+                    "source": "Athlon Sports",
+                    "source_type": "aggregator",
+                    "summary": "Jayden Reed helped Sargento donate $20,000 to Green Bay's Paul's Pantry this week; the program has raised more than $2 million for Wisconsin hunger relief since 2003 - Athlon Sports",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUxaVldfcno3V19hQ2gtdUdiSXV6QThqbTM4ZHdweDZhNEFtVUxZdmpsVnVDY2JTdlZialJiUTVxekdKcVluQVp6UkNLZE9LRm84TFc4bHBWVGtSLXhzZExUTkxKUVU4UnR2a25Qek9hWGNYbmMxTTlxZlFYQ2ZkZFhRS2lhVHIwR2RlaDZqY1RrVThtUUpRWnQ2S3RVS29YN2RyaQ?oc=5",
+                    "weighted_score": 0.0
                   },
                   {
                     "corroboration_count": 1,
@@ -8113,12 +8524,21 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Jayden Reed as IR.",
                   "url": null,
                   "weighted_score": -0.82
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-11T16:00:00+00:00",
+                  "signal_type": "news",
+                  "source": "Athlon Sports",
+                  "text": "Jayden Reed helped Sargento donate $20,000 to Green Bay's Paul's Pantry this week; the program has raised more than $2 million for Wisconsin hunger relief since 2003 - Athlon Sports",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUxaVldfcno3V19hQ2gtdUdiSXV6QThqbTM4ZHdweDZhNEFtVUxZdmpsVnVDY2JTdlZialJiUTVxekdKcVluQVp6UkNLZE9LRm84TFc4bHBWVGtSLXhzZExUTkxKUVU4UnR2a25Qek9hWGNYbmMxTTlxZlFYQ2ZkZFhRS2lhVHIwR2RlaDZqY1RrVThtUUpRWnQ2S3RVS29YN2RyaQ?oc=5",
+                  "weighted_score": 0.0
                 },
                 {
                   "event_date": null,
@@ -8226,8 +8646,8 @@
                 "availability_probability": 0.85,
                 "confidence": "medium",
                 "net_direction": "negative",
-                "research_mention_count": 5,
-                "signal_count": 7,
+                "research_mention_count": 6,
+                "signal_count": 8,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -8238,7 +8658,7 @@
                     "origin": "sleeper",
                     "player_id": "7571",
                     "player_name": "Rashod Bateman",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7571",
                     "source": "Sleeper depth chart",
@@ -8258,7 +8678,7 @@
                     "origin": "sleeper",
                     "player_id": "7571",
                     "player_name": "Rashod Bateman",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-7571",
                     "source": "Sleeper player status",
@@ -8309,6 +8729,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUJaVTlMYXlVMktmbTY4ZDRiLXZzVFliS3BxX1pKQW1qVThIWUFJWUFSTDZRTVJNb0Q1cTV0bXZUZnJETHJFUVh3eEZWZUxBdDV2YlNnWHBub0NDbmpRWmlpS2IwVXM4Wk1lM1htVktpNnRocWwzUEZaRV9sR3dGREdlQ0JJcVRnLTdidDNB?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "7571",
+                    "player_name": "Rashod Bateman",
+                    "published_at": "2026-12-17T00:54:03+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "3a9ecedefce348fc1b42",
+                    "source": "FantasyPros",
+                    "source_type": "aggregator",
+                    "summary": "Rashod Bateman (illness) officially a full participant Wednesday",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://www.fantasypros.com/nfl/news/627108/rashod-bateman-illness-officially-full-participant-wednesday.php",
                     "weighted_score": 0.0
                   },
                   {
@@ -8432,7 +8873,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Rashod Bateman as Questionable.",
@@ -8455,6 +8896,15 @@
                   "source": "Yahoo Sports",
                   "text": "Rashod Bateman might be able to return in Week 15 - Yahoo Sports",
                   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUJaVTlMYXlVMktmbTY4ZDRiLXZzVFliS3BxX1pKQW1qVThIWUFJWUFSTDZRTVJNb0Q1cTV0bXZUZnJETHJFUVh3eEZWZUxBdDV2YlNnWHBub0NDbmpRWmlpS2IwVXM4Wk1lM1htVktpNnRocWwzUEZaRV9sR3dGREdlQ0JJcVRnLTdidDNB?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-17T00:54:03+00:00",
+                  "signal_type": "news",
+                  "source": "FantasyPros",
+                  "text": "Rashod Bateman (illness) officially a full participant Wednesday",
+                  "url": "https://www.fantasypros.com/nfl/news/627108/rashod-bateman-illness-officially-full-participant-wednesday.php",
                   "weighted_score": 0.0
                 },
                 {
@@ -8556,7 +9006,7 @@
                     "origin": "sleeper",
                     "player_id": "5045",
                     "player_name": "Courtland Sutton",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-5045",
                     "source": "Sleeper depth chart",
@@ -8934,7 +9384,7 @@
                     "origin": "sleeper",
                     "player_id": "10226",
                     "player_name": "Andrei Iosivas",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10226",
                     "source": "Sleeper depth chart",
@@ -9253,7 +9703,7 @@
                     "origin": "sleeper",
                     "player_id": "12520",
                     "player_name": "Xavier Restrepo",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12520",
                     "source": "Sleeper depth chart",
@@ -9574,8 +10024,8 @@
                 "availability_probability": 1.0,
                 "confidence": "medium",
                 "net_direction": "positive",
-                "research_mention_count": 10,
-                "signal_count": 11,
+                "research_mention_count": 11,
+                "signal_count": 12,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -9586,7 +10036,7 @@
                     "origin": "sleeper",
                     "player_id": "12506",
                     "player_name": "Harold Fannin Jr.",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12506",
                     "source": "Sleeper depth chart",
@@ -9700,6 +10150,27 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXpqVE40MmRqOE5kYXJvT3g0QWFqRVlwVDVPdG93OFM0ZUYydGdWQkxmME40N2pvcnQ3NDhCQV9fNnpMRTZwNjJCSTQtRWtVX0RNRmpzcFR4ak1JaHZLWnp5Y2pzc1NuZDdja3FBWGt1VEhFN3J2QmxJZjBiUjFfUFBoMHhlRnN5ZkE?oc=5",
+                    "weighted_score": 0.0
+                  },
+                  {
+                    "corroboration_count": 1,
+                    "direction": 0.0,
+                    "event_date": null,
+                    "impact": "context",
+                    "magnitude": 0.0,
+                    "origin": "curated_report",
+                    "player_id": "12506",
+                    "player_name": "Harold Fannin Jr.",
+                    "published_at": "2026-12-16T10:00:00+00:00",
+                    "reliability": 0.45,
+                    "scored": false,
+                    "signal_id": "45538e4b009972f43b98",
+                    "source": "Dawg Pound Daily",
+                    "source_type": "aggregator",
+                    "summary": "Harold Fannin Jr.’s development into a top TE is highlighted by one big improvement - Dawg Pound Daily",
+                    "ttl_days": 7,
+                    "type": "news",
+                    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNC1INEpwNU1icE1SNTQ3dUJtOWU1MDhBaGFRNEZRSGFEVWNYcGdKYnNFSnVGQUhrMUVtQm1hSnltcWhuZnd3TVcyRlFWNXVVR0xZZVphYkJCODVZTVZRMnVLbFlXTkJyeEs2WE9MSGxROGlOZ0F4S2lhejlvRnFmT00tSUtTWmFkSzhPeHlsc1ZzbGc5OGxxZXlSQ0VuVjhRb1ZHSEwzRXVXQ3BxZGdNMVZvLURqUDU3WWQwcVBPSQ?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -9909,6 +10380,15 @@
                 },
                 {
                   "event_date": null,
+                  "published_at": "2026-12-16T10:00:00+00:00",
+                  "signal_type": "news",
+                  "source": "Dawg Pound Daily",
+                  "text": "Harold Fannin Jr.’s development into a top TE is highlighted by one big improvement - Dawg Pound Daily",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNC1INEpwNU1icE1SNTQ3dUJtOWU1MDhBaGFRNEZRSGFEVWNYcGdKYnNFSnVGQUhrMUVtQm1hSnltcWhuZnd3TVcyRlFWNXVVR0xZZVphYkJCODVZTVZRMnVLbFlXTkJyeEs2WE9MSGxROGlOZ0F4S2lhejlvRnFmT00tSUtTWmFkSzhPeHlsc1ZzbGc5OGxxZXlSQ0VuVjhRb1ZHSEwzRXVXQ3BxZGdNMVZvLURqUDU3WWQwcVBPSQ?oc=5",
+                  "weighted_score": 0.0
+                },
+                {
+                  "event_date": null,
                   "published_at": "2026-12-15T01:26:00+00:00",
                   "signal_type": "news",
                   "source": "A to Z Sports",
@@ -10025,7 +10505,7 @@
                     "origin": "sleeper",
                     "player_id": "10859",
                     "player_name": "Sam LaPorta",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10859",
                     "source": "Sleeper depth chart",
@@ -10470,7 +10950,7 @@
                     "origin": "sleeper",
                     "player_id": "12521",
                     "player_name": "Elijah Arroyo",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-12521",
                     "source": "Sleeper player status",
@@ -10490,7 +10970,7 @@
                     "origin": "sleeper",
                     "player_id": "12521",
                     "player_name": "Elijah Arroyo",
-                    "published_at": "2026-12-17T05:48:30.989102+00:00",
+                    "published_at": "2026-12-17T06:13:46.507954+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12521",
                     "source": "Sleeper depth chart",
@@ -10685,7 +11165,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-17T05:48:30.989102+00:00",
+                  "published_at": "2026-12-17T06:13:46.507954+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Elijah Arroyo as IR.",
@@ -10810,7 +11290,7 @@
   ],
   "sources": [
     {
-      "checked_at": "2026-12-17T05:48:31.300364+00:00",
+      "checked_at": "2026-12-17T06:13:46.816186+00:00",
       "name": "Sleeper",
       "status": "ok",
       "type": "authoritative_roster_data",
@@ -10834,14 +11314,14 @@
       "url": "https://nflverse.com/"
     },
     {
-      "checked_at": "2026-12-17T05:48:30.989102+00:00",
+      "checked_at": "2026-12-17T06:13:46.507954+00:00",
       "name": "Player context signals",
       "status": "available",
       "type": "availability_depth_usage_and_reporting",
       "url": null
     },
     {
-      "checked_at": "2026-12-17T05:48:30.989102+00:00",
+      "checked_at": "2026-12-17T06:13:46.507954+00:00",
       "name": "Roster research",
       "status": "available",
       "type": "news_matchup_coach_reporting",
