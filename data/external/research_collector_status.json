@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T23:43:06.960634+00:00",
+  "generated_at": "2026-12-21T05:56:43.564273+00:00",
   "methodology": "Every player on roster 3 receives exact-name targeted research. Only Priority opportunity players receive lighter targeted research. Explicit availability/workload reports may be scored; matched roster analysis without an actionable phrase is retained as unscored context and cannot change projections.",
-  "priority_opportunity_targets": 7,
-  "relevant_players": 34,
+  "priority_opportunity_targets": 6,
+  "relevant_players": 33,
   "roster_targets": 27,
-  "signals_retained": 364,
+  "signals_retained": 379,
   "sources": [
     {
-      "accepted": 1,
+      "accepted": 0,
       "id": "rotowire_nfl_rss",
       "items": 5,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 1
+      "unscored_mentions": 0
     },
     {
       "accepted": 1,
@@ -31,40 +31,40 @@
       "status": "error"
     },
     {
-      "accepted": 3,
+      "accepted": 2,
       "id": "cbs_nfl_rss",
       "items": 36,
-      "scored": 1,
+      "scored": 0,
       "status": "ok",
       "target_errors": 0,
       "unscored_mentions": 2
     },
     {
-      "accepted": 107,
+      "accepted": 104,
       "id": "google_news_roster",
-      "items": 1481,
+      "items": 1380,
       "scored": 0,
       "status": "ok",
-      "target_errors": 0,
-      "unscored_mentions": 107
+      "target_errors": 1,
+      "unscored_mentions": 104
     },
     {
-      "accepted": 7,
+      "accepted": 6,
       "id": "google_news_priority_opportunities",
-      "items": 249,
+      "items": 220,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 7
+      "unscored_mentions": 6
     },
     {
-      "accepted": 0,
+      "accepted": 2,
       "id": "fantasypros_api",
       "items": 10,
       "scored": 0,
       "status": "ok",
       "target_errors": 0,
-      "unscored_mentions": 0
+      "unscored_mentions": 2
     }
   ]
 }
