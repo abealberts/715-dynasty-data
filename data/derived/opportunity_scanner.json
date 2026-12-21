@@ -1,6 +1,6 @@
 {
   "context_methodology": "Time-decayed, source-weighted context. Narrative effects are capped at ±8%, combined workload context at ±12%, and availability remains a separate guardrail. Every adjustment retains its source and explanation.",
-  "generated_at": "2026-12-21T15:11:29.337001+00:00",
+  "generated_at": "2026-12-21T18:00:16.979061+00:00",
   "market_attribution": "Values by Dynasty Dealer — https://www.dynastydealer.com/",
   "methodology": "Signal score, not dynasty market value. Uses confirmed league availability, NFL roster status, depth chart, age, league format, Sleeper 24h add/drop trends, recent 715 drops, and injury/IR-slot context. Phase 4.6 adds Dynasty Dealer market value plus nflverse offensive snap share, opportunities, 715-scoring production, and current usage trend. Prior-season performance is deliberately discounted until current-season data exists.",
   "performance_attribution": "NFL performance data via nflverse — https://nflverse.com/",
@@ -520,10 +520,10 @@
         "availability_probability": 0.85,
         "confidence": "medium",
         "net_direction": "negative",
-        "opportunity_score_adjustment": -0.2,
+        "opportunity_score_adjustment": -0.1,
         "player_id": "8172",
-        "research_mention_count": 2,
-        "signal_count": 4,
+        "research_mention_count": 3,
+        "signal_count": 5,
         "signals": [
           {
             "corroboration_count": 1,
@@ -534,7 +534,7 @@
             "origin": "sleeper",
             "player_id": "8172",
             "player_name": "Greg Dulcich",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-8172",
             "source": "Sleeper depth chart",
@@ -564,7 +564,7 @@
             "ttl_days": 4,
             "type": "practice",
             "url": "https://www.fantasypros.com/nfl/news/627389/greg-dulcich-ankle-listed-limited-thursday.php",
-            "weighted_score": -0.0172
+            "weighted_score": -0.012
           },
           {
             "corroboration_count": 1,
@@ -590,7 +590,7 @@
         ],
         "weekly_multiplier": 0.872
       },
-      "context_adjustment": -0.2,
+      "context_adjustment": -0.1,
       "depth": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
@@ -604,7 +604,7 @@
       "market_rank": 260,
       "market_value": 2051,
       "name": "Greg Dulcich",
-      "opportunity_score": 73.8,
+      "opportunity_score": 73.9,
       "performance": {
         "air_yards_share": 10.4,
         "basis": "current",
@@ -932,7 +932,7 @@
       "player_id": "8172",
       "position": "TE",
       "reasons": [
-        "Current context adjusts the opportunity score -0.2.",
+        "Current context adjusts the opportunity score -0.1.",
         "Dynasty Dealer market value 2,051 adds insulation/upside signal.",
         "current-season usage: 4.3 opportunities/game, 64% offensive snaps, 6.6 715 PPG.",
         "Currently on an NFL roster (MIA).",
@@ -940,7 +940,7 @@
         "Recently dropped by nathanhoglund; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.5,
+        "age_days": 5.6,
         "manager": "nathanhoglund"
       },
       "status": "Active",
@@ -1861,7 +1861,7 @@
         "Recently dropped by Waldo23; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.5,
+        "age_days": 12.6,
         "manager": "Waldo23"
       },
       "status": "Active",
@@ -1893,7 +1893,7 @@
             "origin": "measured_usage",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2307",
             "source": "nflverse play-by-play",
@@ -1913,7 +1913,7 @@
             "origin": "sleeper",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2307",
             "source": "Sleeper depth chart",
@@ -2977,7 +2977,7 @@
             "origin": "measured_usage",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3161",
             "source": "nflverse play-by-play",
@@ -2997,7 +2997,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3161",
             "source": "Sleeper depth chart",
@@ -4285,7 +4285,7 @@
             "origin": "sleeper",
             "player_id": "4066",
             "player_name": "Evan Engram",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-4066",
             "source": "Sleeper depth chart",
@@ -4305,7 +4305,7 @@
             "origin": "measured_usage",
             "player_id": "4066",
             "player_name": "Evan Engram",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-4066",
             "source": "nflverse play-by-play",
@@ -5731,7 +5731,7 @@
             "origin": "measured_usage",
             "player_id": "9479",
             "player_name": "Darnell Washington",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-9479",
             "source": "nflverse play-by-play",
@@ -5751,7 +5751,7 @@
             "origin": "sleeper",
             "player_id": "9479",
             "player_name": "Darnell Washington",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-9479",
             "source": "Sleeper depth chart",
@@ -7332,7 +7332,7 @@
             "origin": "measured_usage",
             "player_id": "9757",
             "player_name": "Kendre Miller",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-9757",
             "source": "nflverse play-by-play",
@@ -7560,7 +7560,7 @@
         "Recently dropped by Ebro51; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 11.8,
+        "age_days": 11.9,
         "manager": "Ebro51"
       },
       "status": "Active",
@@ -9127,7 +9127,7 @@
         "Recently dropped by NolanFarts; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 12.3,
+        "age_days": 12.4,
         "manager": "NolanFarts"
       },
       "status": "Active",
@@ -9812,7 +9812,7 @@
             "origin": "measured_usage",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-7812",
             "source": "nflverse play-by-play",
@@ -9832,7 +9832,7 @@
             "origin": "sleeper",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-7812",
             "source": "Sleeper depth chart",
@@ -11792,7 +11792,7 @@
             "origin": "measured_usage",
             "player_id": "13308",
             "player_name": "Bauer Sharp",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-13308",
             "source": "nflverse play-by-play",
@@ -11812,7 +11812,7 @@
             "origin": "sleeper",
             "player_id": "13308",
             "player_name": "Bauer Sharp",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-13308",
             "source": "Sleeper depth chart",
@@ -12795,7 +12795,7 @@
             "origin": "measured_usage",
             "player_id": "10235",
             "player_name": "Roschon Johnson",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-10235",
             "source": "nflverse play-by-play",
@@ -12815,7 +12815,7 @@
             "origin": "sleeper",
             "player_id": "10235",
             "player_name": "Roschon Johnson",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-10235",
             "source": "Sleeper depth chart",
@@ -18292,7 +18292,7 @@
             "origin": "sleeper",
             "player_id": "13420",
             "player_name": "Bryce Lance",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-13420",
             "source": "Sleeper depth chart",
@@ -18312,7 +18312,7 @@
             "origin": "measured_usage",
             "player_id": "13420",
             "player_name": "Bryce Lance",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-13420",
             "source": "nflverse play-by-play",
@@ -18653,7 +18653,7 @@
         "Recently dropped by NolanFarts; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.3,
+        "age_days": 5.4,
         "manager": "NolanFarts"
       },
       "status": "Active",
@@ -24868,7 +24868,7 @@
         "Recently dropped by nathanhoglund; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 5.5,
+        "age_days": 5.6,
         "manager": "nathanhoglund"
       },
       "status": "Active",
@@ -24929,7 +24929,7 @@
             "origin": "sleeper",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2359",
             "source": "Sleeper depth chart",
@@ -24949,7 +24949,7 @@
             "origin": "measured_usage",
             "player_id": "2359",
             "player_name": "Ameer Abdullah",
-            "published_at": "2026-12-21T15:11:30.549344+00:00",
+            "published_at": "2026-12-21T18:00:18.077659+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2359",
             "source": "nflverse play-by-play",
@@ -29786,7 +29786,7 @@
         "Recently dropped by Butler2142; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 3.7,
+        "age_days": 3.9,
         "manager": "Butler2142"
       },
       "status": "Active",
