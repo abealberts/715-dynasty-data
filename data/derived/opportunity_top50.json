@@ -1,11 +1,11 @@
 {
   "context_methodology": "Time-decayed, source-weighted context. Narrative effects are capped at ±8%, combined workload context at ±12%, and availability remains a separate guardrail. Every adjustment retains its source and explanation.",
-  "generated_at": "2026-12-23T11:40:47.001744+00:00",
+  "generated_at": "2026-12-23T13:44:23.408391+00:00",
   "methodology": "Signal score, not dynasty market value. Uses confirmed league availability, NFL roster status, depth chart, age, league format, Sleeper 24h add/drop trends, recent 715 drops, and injury/IR-slot context. Phase 4.6 adds Dynasty Dealer market value plus nflverse offensive snap share, opportunities, 715-scoring production, and current usage trend. Prior-season performance is deliberately discounted until current-season data exists.",
   "players": [
     {
       "age": 27,
-      "base_opportunity_score": 84.7,
+      "base_opportunity_score": 84.6,
       "context": {
         "actionable_signal_count": 2,
         "availability_probability": 1.0,
@@ -25,7 +25,7 @@
             "origin": "sleeper",
             "player_id": "6865",
             "player_name": "Colby Parkinson",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-6865",
             "source": "Sleeper depth chart",
@@ -45,7 +45,7 @@
             "origin": "measured_usage",
             "player_id": "6865",
             "player_name": "Colby Parkinson",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-6865",
             "source": "nflverse play-by-play",
@@ -94,7 +94,7 @@
       "market_rank": 274,
       "market_value": 1984,
       "name": "Colby Parkinson",
-      "opportunity_score": 87.2,
+      "opportunity_score": 87.1,
       "performance": {
         "air_yards_share": 5.4,
         "basis": "current",
@@ -405,13 +405,13 @@
         "current-season usage: 3.9 opportunities/game, 70% offensive snaps, 5.9 715 PPG.",
         "Currently on an NFL roster (LAR).",
         "Listed first on the Sleeper depth chart.",
-        "Sleeper market heat: 20,418 adds in the 24h trend window."
+        "Sleeper market heat: 19,794 adds in the 24h trend window."
       ],
       "recent_715_drop": null,
       "status": "Active",
       "team": "LAR",
       "tier": "Priority",
-      "trending_adds_24h": 20418,
+      "trending_adds_24h": 19794,
       "trending_drops_24h": 0,
       "years_exp": 6
     },
@@ -430,7 +430,7 @@
       "market_rank": 302,
       "market_value": 1880,
       "name": "David Njoku",
-      "opportunity_score": 74.2,
+      "opportunity_score": 74.3,
       "performance": {
         "air_yards_share": 6.4,
         "basis": "current",
@@ -647,19 +647,19 @@
         "current-season usage: 3.5 opportunities/game, 42% offensive snaps, 5.1 715 PPG.",
         "Currently on an NFL roster (LAC).",
         "Listed first on the Sleeper depth chart.",
-        "Sleeper market heat: 8,956 adds in the 24h trend window."
+        "Sleeper market heat: 9,740 adds in the 24h trend window."
       ],
       "recent_715_drop": null,
       "status": "Active",
       "team": "LAC",
       "tier": "Priority",
-      "trending_adds_24h": 8956,
+      "trending_adds_24h": 9740,
       "trending_drops_24h": 0,
       "years_exp": 9
     },
     {
       "age": 25,
-      "base_opportunity_score": 72.2,
+      "base_opportunity_score": 72.3,
       "context": {
         "actionable_signal_count": 2,
         "availability_probability": 1.0,
@@ -679,7 +679,7 @@
             "origin": "measured_usage",
             "player_id": "11762",
             "player_name": "Anthony Gould",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-11762",
             "source": "nflverse play-by-play",
@@ -699,7 +699,7 @@
             "origin": "sleeper",
             "player_id": "11762",
             "player_name": "Anthony Gould",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-11762",
             "source": "Sleeper depth chart",
@@ -748,7 +748,7 @@
       "market_rank": 280,
       "market_value": 1964,
       "name": "Anthony Gould",
-      "opportunity_score": 74.0,
+      "opportunity_score": 74.1,
       "performance": {
         "air_yards_share": 13.2,
         "basis": "current",
@@ -943,13 +943,13 @@
         "current-season usage: 3.1 opportunities/game, 44% offensive snaps, 5.4 715 PPG.",
         "Currently on an NFL roster (IND).",
         "Depth-chart No. 2: direct contingent path to usage.",
-        "Sleeper market heat: 8,568 adds in the 24h trend window."
+        "Sleeper market heat: 9,555 adds in the 24h trend window."
       ],
       "recent_715_drop": null,
       "status": "Active",
       "team": "IND",
       "tier": "Priority",
-      "trending_adds_24h": 8568,
+      "trending_adds_24h": 9555,
       "trending_drops_24h": 0,
       "years_exp": 2
     },
@@ -1326,7 +1326,7 @@
         "Recently dropped by nathanhoglund; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 7.3,
+        "age_days": 7.4,
         "manager": "nathanhoglund"
       },
       "status": "Active",
@@ -1358,7 +1358,7 @@
             "origin": "measured_usage",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-2307",
             "source": "nflverse play-by-play",
@@ -1378,7 +1378,7 @@
             "origin": "sleeper",
             "player_id": "2307",
             "player_name": "Marcus Mariota",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-2307",
             "source": "Sleeper depth chart",
@@ -1603,7 +1603,7 @@
       "market_rank": 312,
       "market_value": 1834,
       "name": "Jonnu Smith",
-      "opportunity_score": 63.2,
+      "opportunity_score": 63.4,
       "performance": {
         "air_yards_share": 1.8,
         "basis": "current",
@@ -1935,15 +1935,15 @@
         "current-season usage: 0.8 opportunities/game, 31% offensive snaps, 1.4 715 PPG.",
         "Currently on an NFL roster (GB).",
         "Listed first on the Sleeper depth chart.",
-        "Sleeper market heat: 7,630 adds in the 24h trend window.",
-        "Market headwind: 24,108 drops in the 24h trend window."
+        "Sleeper market heat: 8,722 adds in the 24h trend window.",
+        "Market headwind: 27,286 drops in the 24h trend window."
       ],
       "recent_715_drop": null,
       "status": "Active",
       "team": "GB",
       "tier": "Strong stash",
-      "trending_adds_24h": 7630,
-      "trending_drops_24h": 24108,
+      "trending_adds_24h": 8722,
+      "trending_drops_24h": 27286,
       "years_exp": 9
     },
     {
@@ -2095,7 +2095,7 @@
             "origin": "measured_usage",
             "player_id": "4177",
             "player_name": "Mack Hollins",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-4177",
             "source": "nflverse play-by-play",
@@ -2115,7 +2115,7 @@
             "origin": "sleeper",
             "player_id": "4177",
             "player_name": "Mack Hollins",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-4177",
             "source": "Sleeper depth chart",
@@ -5409,7 +5409,7 @@
             "origin": "measured_usage",
             "player_id": "9757",
             "player_name": "Kendre Miller",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-9757",
             "source": "nflverse play-by-play",
@@ -5637,7 +5637,7 @@
         "Recently dropped by Ebro51; worth checking for a league-specific market reset."
       ],
       "recent_715_drop": {
-        "age_days": 13.7,
+        "age_days": 13.8,
         "manager": "Ebro51"
       },
       "status": "Active",
@@ -6783,7 +6783,7 @@
             "origin": "sleeper",
             "player_id": "3155",
             "player_name": "Laquon Treadwell",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3155",
             "source": "Sleeper depth chart",
@@ -6803,7 +6803,7 @@
             "origin": "measured_usage",
             "player_id": "3155",
             "player_name": "Laquon Treadwell",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3155",
             "source": "nflverse play-by-play",
@@ -7210,7 +7210,7 @@
       "market_rank": 386,
       "market_value": 466,
       "name": "Charlie Kolar",
-      "opportunity_score": 55.0,
+      "opportunity_score": 55.1,
       "performance": {
         "air_yards_share": 8.4,
         "basis": "current",
@@ -7518,13 +7518,13 @@
         "current-season usage: 2.9 opportunities/game, 62% offensive snaps, 4.1 715 PPG.",
         "Currently on an NFL roster (LAC).",
         "Depth-chart No. 3: plausible contingent upside.",
-        "Sleeper market heat: 7,731 adds in the 24h trend window."
+        "Sleeper market heat: 8,349 adds in the 24h trend window."
       ],
       "recent_715_drop": null,
       "status": "Active",
       "team": "LAC",
       "tier": "Strong stash",
-      "trending_adds_24h": 7731,
+      "trending_adds_24h": 8349,
       "trending_drops_24h": 0,
       "years_exp": 4
     },
@@ -10007,7 +10007,7 @@
             "origin": "sleeper",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-7812",
             "source": "Sleeper depth chart",
@@ -10027,7 +10027,7 @@
             "origin": "measured_usage",
             "player_id": "7812",
             "player_name": "Simi Fehoko",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-7812",
             "source": "nflverse play-by-play",
@@ -14317,7 +14317,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.82,
             "signal_id": "sleeper-injury-3161",
             "source": "Sleeper player status",
@@ -14337,7 +14337,7 @@
             "origin": "measured_usage",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.9,
             "signal_id": "usage-trend-3161",
             "source": "nflverse play-by-play",
@@ -14357,7 +14357,7 @@
             "origin": "sleeper",
             "player_id": "3161",
             "player_name": "Carson Wentz",
-            "published_at": "2026-12-23T11:40:48.325833+00:00",
+            "published_at": "2026-12-23T13:44:25.022909+00:00",
             "reliability": 0.65,
             "signal_id": "sleeper-depth-3161",
             "source": "Sleeper depth chart",
