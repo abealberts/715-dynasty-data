@@ -1,7 +1,7 @@
 {
   "data_health": {
     "derived": {
-      "generated_at": "2026-12-23T00:35:05.212711+00:00",
+      "generated_at": "2026-12-23T05:57:50.875766+00:00",
       "status": "ok"
     },
     "dynasty_dealer": {
@@ -9,7 +9,7 @@
       "players": 964,
       "status": "ok"
     },
-    "generated_at": "2026-12-23T00:35:06.393855+00:00",
+    "generated_at": "2026-12-23T05:57:52.259469+00:00",
     "latest_completed_week": 15,
     "nflverse": {
       "current_season_snaps": "ok",
@@ -37,7 +37,7 @@
           "status": "ok"
         },
         "matchups.json": {
-          "bytes": 331306,
+          "bytes": 331309,
           "status": "ok"
         },
         "nfl_state.json": {
@@ -53,11 +53,11 @@
           "status": "ok"
         },
         "roster_index.json": {
-          "bytes": 12279,
+          "bytes": 12280,
           "status": "ok"
         },
         "rosters.json": {
-          "bytes": 12101,
+          "bytes": 12102,
           "status": "ok"
         },
         "transactions.json": {
@@ -69,7 +69,7 @@
     },
     "warnings": []
   },
-  "generated_at": "2026-12-23T00:35:06.663244+00:00",
+  "generated_at": "2026-12-23T05:57:52.563878+00:00",
   "history": {
     "first_date": "2026-08-31",
     "latest_date": "2026-12-23",
@@ -692,7 +692,7 @@
         "roster_id": 9,
         "roster_market_score": 75.7,
         "starter_market_score": 78.2,
-        "submitted_starter_market_value": 52876,
+        "submitted_starter_market_value": 52112,
         "team_name": "Matt Prater",
         "total_market_score": 80.4,
         "total_market_value": 102858
@@ -1302,7 +1302,7 @@
       "market_rank": 274,
       "market_value": 1984,
       "name": "Colby Parkinson",
-      "opportunity_score": 87.6,
+      "opportunity_score": 87.2,
       "performance": {
         "air_yards_share": 5.4,
         "basis": "current",
@@ -1329,7 +1329,81 @@
       ],
       "team": "LAR",
       "tier": "Priority",
-      "trending_adds_24h": 20460
+      "trending_adds_24h": 20418
+    },
+    {
+      "age": 30,
+      "depth": 1,
+      "injury_status": null,
+      "market_position_rank": 49,
+      "market_rank": 302,
+      "market_value": 1880,
+      "name": "David Njoku",
+      "opportunity_score": 74.2,
+      "performance": {
+        "air_yards_share": 6.4,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 8,
+        "last3_opportunities_per_game": 4.67,
+        "last3_ppg_715": 8.0,
+        "offense_snap_pct": 42.5,
+        "opportunities_per_game": 3.5,
+        "ppg_715": 5.1,
+        "target_share": 12.6,
+        "targets_per_game": 3.5,
+        "touches_per_game": 2.38
+      },
+      "player_id": "4033",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 1,880 adds insulation/upside signal.",
+        "current-season usage: 3.5 opportunities/game, 42% offensive snaps, 5.1 715 PPG.",
+        "Currently on an NFL roster (LAC).",
+        "Listed first on the Sleeper depth chart.",
+        "Sleeper market heat: 8,956 adds in the 24h trend window."
+      ],
+      "team": "LAC",
+      "tier": "Priority",
+      "trending_adds_24h": 8956
+    },
+    {
+      "age": 25,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 110,
+      "market_rank": 280,
+      "market_value": 1964,
+      "name": "Anthony Gould",
+      "opportunity_score": 74.0,
+      "performance": {
+        "air_yards_share": 13.2,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.14,
+        "games": 7,
+        "last3_opportunities_per_game": 4.67,
+        "last3_ppg_715": 7.83,
+        "offense_snap_pct": 44.4,
+        "opportunities_per_game": 3.14,
+        "ppg_715": 5.39,
+        "target_share": 11.3,
+        "targets_per_game": 3.0,
+        "touches_per_game": 1.71
+      },
+      "player_id": "11762",
+      "position": "WR",
+      "reasons": [
+        "Current context adjusts the opportunity score +1.8.",
+        "Dynasty Dealer market value 1,964 adds insulation/upside signal.",
+        "current-season usage: 3.1 opportunities/game, 44% offensive snaps, 5.4 715 PPG.",
+        "Currently on an NFL roster (IND).",
+        "Depth-chart No. 2: direct contingent path to usage."
+      ],
+      "team": "IND",
+      "tier": "Priority",
+      "trending_adds_24h": 8568
     },
     {
       "age": 26,
@@ -1366,117 +1440,6 @@
       ],
       "team": "MIA",
       "tier": "Priority",
-      "trending_adds_24h": 0
-    },
-    {
-      "age": 30,
-      "depth": 1,
-      "injury_status": null,
-      "market_position_rank": 49,
-      "market_rank": 302,
-      "market_value": 1880,
-      "name": "David Njoku",
-      "opportunity_score": 73.9,
-      "performance": {
-        "air_yards_share": 6.4,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 8,
-        "last3_opportunities_per_game": 4.67,
-        "last3_ppg_715": 8.0,
-        "offense_snap_pct": 42.5,
-        "opportunities_per_game": 3.5,
-        "ppg_715": 5.1,
-        "target_share": 12.6,
-        "targets_per_game": 3.5,
-        "touches_per_game": 2.38
-      },
-      "player_id": "4033",
-      "position": "TE",
-      "reasons": [
-        "Dynasty Dealer market value 1,880 adds insulation/upside signal.",
-        "current-season usage: 3.5 opportunities/game, 42% offensive snaps, 5.1 715 PPG.",
-        "Currently on an NFL roster (LAC).",
-        "Listed first on the Sleeper depth chart.",
-        "Sleeper market heat: 6,208 adds in the 24h trend window."
-      ],
-      "team": "LAC",
-      "tier": "Priority",
-      "trending_adds_24h": 6208
-    },
-    {
-      "age": 25,
-      "depth": 2,
-      "injury_status": null,
-      "market_position_rank": 110,
-      "market_rank": 280,
-      "market_value": 1964,
-      "name": "Anthony Gould",
-      "opportunity_score": 73.6,
-      "performance": {
-        "air_yards_share": 13.2,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.14,
-        "games": 7,
-        "last3_opportunities_per_game": 4.67,
-        "last3_ppg_715": 7.83,
-        "offense_snap_pct": 44.4,
-        "opportunities_per_game": 3.14,
-        "ppg_715": 5.39,
-        "target_share": 11.3,
-        "targets_per_game": 3.0,
-        "touches_per_game": 1.71
-      },
-      "player_id": "11762",
-      "position": "WR",
-      "reasons": [
-        "Current context adjusts the opportunity score +1.8.",
-        "Dynasty Dealer market value 1,964 adds insulation/upside signal.",
-        "current-season usage: 3.1 opportunities/game, 44% offensive snaps, 5.4 715 PPG.",
-        "Currently on an NFL roster (IND).",
-        "Depth-chart No. 2: direct contingent path to usage."
-      ],
-      "team": "IND",
-      "tier": "Priority",
-      "trending_adds_24h": 5803
-    },
-    {
-      "age": 33,
-      "depth": 2,
-      "injury_status": null,
-      "market_position_rank": 129,
-      "market_rank": 325,
-      "market_value": 1717,
-      "name": "Mack Hollins",
-      "opportunity_score": 69.8,
-      "performance": {
-        "air_yards_share": 23.1,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.1,
-        "games": 10,
-        "last3_opportunities_per_game": 7.33,
-        "last3_ppg_715": 6.93,
-        "offense_snap_pct": 74.5,
-        "opportunities_per_game": 5.7,
-        "ppg_715": 9.13,
-        "target_share": 19.0,
-        "targets_per_game": 5.6,
-        "touches_per_game": 3.9
-      },
-      "player_id": "4177",
-      "position": "WR",
-      "reasons": [
-        "Current context adjusts the opportunity score +1.8.",
-        "Dynasty Dealer market value 1,717 adds insulation/upside signal.",
-        "current-season usage: 5.7 opportunities/game, 74% offensive snaps, 9.1 715 PPG.",
-        "Currently on an NFL roster (NE).",
-        "Depth-chart No. 2: direct contingent path to usage."
-      ],
-      "team": "NE",
-      "tier": "Strong stash",
       "trending_adds_24h": 0
     },
     {
@@ -1517,6 +1480,43 @@
       "trending_adds_24h": 0
     },
     {
+      "age": 31,
+      "depth": 1,
+      "injury_status": null,
+      "market_position_rank": 50,
+      "market_rank": 312,
+      "market_value": 1834,
+      "name": "Jonnu Smith",
+      "opportunity_score": 63.2,
+      "performance": {
+        "air_yards_share": 1.8,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 13,
+        "last3_opportunities_per_game": 1.0,
+        "last3_ppg_715": 1.1,
+        "offense_snap_pct": 30.6,
+        "opportunities_per_game": 0.85,
+        "ppg_715": 1.44,
+        "target_share": 2.2,
+        "targets_per_game": 0.85,
+        "touches_per_game": 0.62
+      },
+      "player_id": "4144",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 1,834 adds insulation/upside signal.",
+        "current-season usage: 0.8 opportunities/game, 31% offensive snaps, 1.4 715 PPG.",
+        "Currently on an NFL roster (GB).",
+        "Listed first on the Sleeper depth chart.",
+        "Sleeper market heat: 7,630 adds in the 24h trend window."
+      ],
+      "team": "GB",
+      "tier": "Strong stash",
+      "trending_adds_24h": 7630
+    },
+    {
       "age": 27,
       "depth": 2,
       "injury_status": null,
@@ -1554,43 +1554,6 @@
       "trending_adds_24h": 0
     },
     {
-      "age": 31,
-      "depth": 1,
-      "injury_status": null,
-      "market_position_rank": 50,
-      "market_rank": 312,
-      "market_value": 1834,
-      "name": "Jonnu Smith",
-      "opportunity_score": 62.7,
-      "performance": {
-        "air_yards_share": 1.8,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 13,
-        "last3_opportunities_per_game": 1.0,
-        "last3_ppg_715": 1.1,
-        "offense_snap_pct": 30.6,
-        "opportunities_per_game": 0.85,
-        "ppg_715": 1.44,
-        "target_share": 2.2,
-        "targets_per_game": 0.85,
-        "touches_per_game": 0.62
-      },
-      "player_id": "4144",
-      "position": "TE",
-      "reasons": [
-        "Dynasty Dealer market value 1,834 adds insulation/upside signal.",
-        "current-season usage: 0.8 opportunities/game, 31% offensive snaps, 1.4 715 PPG.",
-        "Currently on an NFL roster (GB).",
-        "Listed first on the Sleeper depth chart.",
-        "Sleeper market heat: 4,963 adds in the 24h trend window."
-      ],
-      "team": "GB",
-      "tier": "Strong stash",
-      "trending_adds_24h": 4963
-    },
-    {
       "age": 26,
       "depth": 3,
       "injury_status": null,
@@ -1624,6 +1587,43 @@
         "Superflex format raises the value of any QB with a path to starts."
       ],
       "team": "CHI",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 33,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 129,
+      "market_rank": 325,
+      "market_value": 1717,
+      "name": "Mack Hollins",
+      "opportunity_score": 61.8,
+      "performance": {
+        "air_yards_share": 23.1,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.1,
+        "games": 10,
+        "last3_opportunities_per_game": 7.33,
+        "last3_ppg_715": 6.93,
+        "offense_snap_pct": 74.5,
+        "opportunities_per_game": 5.7,
+        "ppg_715": 9.13,
+        "target_share": 19.0,
+        "targets_per_game": 5.6,
+        "touches_per_game": 3.9
+      },
+      "player_id": "4177",
+      "position": "WR",
+      "reasons": [
+        "Current context adjusts the opportunity score +1.8.",
+        "Dynasty Dealer market value 1,717 adds insulation/upside signal.",
+        "current-season usage: 5.7 opportunities/game, 74% offensive snaps, 9.1 715 PPG.",
+        "Currently on an NFL roster (NE).",
+        "Depth-chart No. 2: direct contingent path to usage."
+      ],
+      "team": "NE",
       "tier": "Strong stash",
       "trending_adds_24h": 0
     },
