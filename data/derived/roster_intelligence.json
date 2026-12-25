@@ -1,6 +1,19 @@
 {
   "action_board": [
     {
+      "category": "Availability",
+      "confidence": "medium",
+      "cost_or_cut": "No transaction required unless the final designation changes roster-slot options.",
+      "priority": 7,
+      "projected_advantage": null,
+      "rationale": "Sleeper lists Jalen Coker as Questionable; no decision-grade current availability report is attached.",
+      "recommendation": "Confirm the official game designation and keep a legal pivot available.",
+      "risk": "Sleeper status alone does not establish expected availability or workload.",
+      "title": "Verify Jalen Coker before lock",
+      "upside": "A prepared pivot protects the lineup from a zero or limited role.",
+      "urgency": "Before lineup lock"
+    },
+    {
       "category": "Waiver review",
       "confidence": "medium",
       "cost_or_cut": "Likely cut: Elijah Arroyo; verify lineup, taxi and IR constraints first.",
@@ -80,6 +93,19 @@
       "urgency": "Before lineup lock"
     },
     {
+      "category": "Availability",
+      "confidence": "medium",
+      "cost_or_cut": "No transaction required unless the final designation changes roster-slot options.",
+      "priority": 5,
+      "projected_advantage": null,
+      "rationale": "Sleeper lists Woody Marks as Questionable; no decision-grade current availability report is attached.",
+      "recommendation": "Confirm the official game designation and keep a legal pivot available.",
+      "risk": "Sleeper status alone does not establish expected availability or workload.",
+      "title": "Verify Woody Marks before lock",
+      "upside": "A prepared pivot protects the lineup from a zero or limited role.",
+      "urgency": "Before lineup lock"
+    },
+    {
       "category": "Waiver review",
       "confidence": "medium",
       "cost_or_cut": "Likely cut: Taylen Green; verify lineup, taxi and IR constraints first.",
@@ -98,13 +124,13 @@
     "actionable_context_reports": 5,
     "coach_beat_reporter_players": 0,
     "context_signal_players": 27,
-    "curated_context_reports": 254,
+    "curated_context_reports": 252,
     "current_season_performance_samples": 26,
     "market_values": 27,
     "news_players": 27,
-    "objective_context_signals": 43,
+    "objective_context_signals": 45,
     "performance_samples": 26,
-    "research_mentions": 249,
+    "research_mentions": 247,
     "research_status": "available",
     "roster_players": 27
   },
@@ -121,11 +147,11 @@
     "performance_basis": [
       "2026"
     ],
-    "player_context_generated_at": "2026-12-25T13:42:07.444833+00:00",
-    "research_generated_at": "2026-12-25T13:42:07.444833+00:00",
-    "sleeper_data_checked_at": "2026-12-25T13:42:07.679023+00:00"
+    "player_context_generated_at": "2026-12-25T15:57:06.114926+00:00",
+    "research_generated_at": "2026-12-25T15:57:06.114926+00:00",
+    "sleeper_data_checked_at": "2026-12-25T15:57:06.394478+00:00"
   },
-  "generated_at": "2026-12-25T13:42:08.144118+00:00",
+  "generated_at": "2026-12-25T15:57:06.931638+00:00",
   "lineup": {
     "actionable_projected_advantage": 0,
     "changes": [],
@@ -193,14 +219,14 @@
       {
         "confidence": "high",
         "current_decision_evidence": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "name": "Jalen Coker",
         "player_id": "11646",
         "position": "WR",
-        "projected_ceiling": 15.9,
-        "projected_floor": 3.8,
-        "projected_points": 10.36,
-        "projection_basis": "2026 715 PPG blended with recent form; current context multiplier 1.013 applied",
+        "projected_ceiling": 13.5,
+        "projected_floor": 3.3,
+        "projected_points": 8.8,
+        "projection_basis": "2026 715 PPG blended with recent form; current context multiplier 0.861 applied",
         "slot": "WR",
         "slot_label": "WR2",
         "team": "CAR"
@@ -266,7 +292,7 @@
         "team": "TB"
       }
     ],
-    "current_projected_points": 122.66,
+    "current_projected_points": 121.1,
     "decision_thresholds": {
       "availability_guardrail": true,
       "close_call_below": 3,
@@ -339,21 +365,6 @@
         "confidence": "high",
         "current_decision_evidence": true,
         "injury_status": null,
-        "name": "Jalen Coker",
-        "player_id": "11646",
-        "position": "WR",
-        "projected_ceiling": 15.9,
-        "projected_floor": 3.8,
-        "projected_points": 10.36,
-        "projection_basis": "2026 715 PPG blended with recent form; current context multiplier 1.013 applied",
-        "slot": "WR",
-        "slot_label": "WR2",
-        "team": "CAR"
-      },
-      {
-        "confidence": "high",
-        "current_decision_evidence": true,
-        "injury_status": null,
         "name": "Jaylen Waddle",
         "player_id": "7526",
         "position": "WR",
@@ -362,8 +373,23 @@
         "projected_points": 9.84,
         "projection_basis": "2026 715 PPG blended with recent form; current context multiplier 1.013 applied",
         "slot": "WR",
-        "slot_label": "WR3",
+        "slot_label": "WR2",
         "team": "DEN"
+      },
+      {
+        "confidence": "high",
+        "current_decision_evidence": true,
+        "injury_status": "Questionable",
+        "name": "Jalen Coker",
+        "player_id": "11646",
+        "position": "WR",
+        "projected_ceiling": 13.5,
+        "projected_floor": 3.3,
+        "projected_points": 8.8,
+        "projection_basis": "2026 715 PPG blended with recent form; current context multiplier 0.861 applied",
+        "slot": "WR",
+        "slot_label": "WR3",
+        "team": "CAR"
       },
       {
         "confidence": "high",
@@ -411,7 +437,7 @@
         "team": "TB"
       }
     ],
-    "optimized_projected_points": 122.66,
+    "optimized_projected_points": 121.1,
     "projected_advantage": 0.0,
     "status": "provisional"
   },
@@ -751,8 +777,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "negative",
-                "research_mention_count": 13,
-                "signal_count": 15,
+                "research_mention_count": 12,
+                "signal_count": 14,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -763,7 +789,7 @@
                     "origin": "measured_usage",
                     "player_id": "11566",
                     "player_name": "Jayden Daniels",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11566",
                     "source": "nflverse play-by-play",
@@ -783,7 +809,7 @@
                     "origin": "sleeper",
                     "player_id": "11566",
                     "player_name": "Jayden Daniels",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11566",
                     "source": "Sleeper depth chart",
@@ -960,27 +986,6 @@
                     "ttl_days": 7,
                     "type": "news",
                     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMDdSS1ZmMEhBaXFSVjRFclVnNDh3QW1lMWdHX0tNNER0bVVpRENid1dhSV9zd3N0VXdtNGZPOEMxQ2NQQlplcE5UczVodzBNMWN1ajZJc2kwbzhTaTVUQXRiX1EzN0gyVHk0MDNCVDVmQ0tWMkFJamk1cktIalhib0pTdUVKRXVQaXhUNmMyall6bVY0YUJPM2ZNYUd5b3dwaWVGNWEwVS1zVS01OUQxQ0dWcW9vRUpLUW5uMWxabTM5blpYRDdZZWxhTnBOdFZLbXpfYU1vYw?oc=5",
-                    "weighted_score": 0.0
-                  },
-                  {
-                    "corroboration_count": 1,
-                    "direction": 0.0,
-                    "event_date": null,
-                    "impact": "context",
-                    "magnitude": 0.0,
-                    "origin": "curated_report",
-                    "player_id": "11566",
-                    "player_name": "Jayden Daniels",
-                    "published_at": "2026-12-18T14:19:24+00:00",
-                    "reliability": 0.45,
-                    "scored": false,
-                    "signal_id": "b5d27ec286b1d9499654",
-                    "source": "Sports Illustrated",
-                    "source_type": "aggregator",
-                    "summary": "Commanders Daily: Jayden Daniels Is Two Home Games From Joining Brady and Rodgers - Sports Illustrated",
-                    "ttl_days": 7,
-                    "type": "news",
-                    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWXgtZ3ZXd25HLXpqLW9IUzVUelh6elM3Y0RfdHFpam44ZmNtZFZsNG9QZGxiRUFPQWlhYmo3NjZGLVpJYzVDRGJVZkZ1UlljcUplVlRBQzJmd3BrSDRxaXd2cjRtQVVJMzVhNlJfa3JfVjJGOTNBQUhYd2hUdzM4Z1hSMVYwNHVtNTEwV2R6cWdGNms?oc=5",
                     "weighted_score": 0.0
                   },
                   {
@@ -1196,15 +1201,6 @@
                 },
                 {
                   "event_date": null,
-                  "published_at": "2026-12-18T14:19:24+00:00",
-                  "signal_type": "news",
-                  "source": "Sports Illustrated",
-                  "text": "Commanders Daily: Jayden Daniels Is Two Home Games From Joining Brady and Rodgers - Sports Illustrated",
-                  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWXgtZ3ZXd25HLXpqLW9IUzVUelh6elM3Y0RfdHFpam44ZmNtZFZsNG9QZGxiRUFPQWlhYmo3NjZGLVpJYzVDRGJVZkZ1UlljcUplVlRBQzJmd3BrSDRxaXd2cjRtQVVJMzVhNlJfa3JfVjJGOTNBQUhYd2hUdzM4Z1hSMVYwNHVtNTEwV2R6cWdGNms?oc=5",
-                  "weighted_score": 0.0
-                },
-                {
-                  "event_date": null,
                   "published_at": "2026-12-23T14:53:38+00:00",
                   "signal_type": "news",
                   "source": "Yahoo Sports",
@@ -1319,7 +1315,7 @@
                     "origin": "measured_usage",
                     "player_id": "4892",
                     "player_name": "Baker Mayfield",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-4892",
                     "source": "nflverse play-by-play",
@@ -1339,7 +1335,7 @@
                     "origin": "sleeper",
                     "player_id": "4892",
                     "player_name": "Baker Mayfield",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-4892",
                     "source": "Sleeper depth chart",
@@ -1830,8 +1826,8 @@
                 "availability_probability": 1.0,
                 "confidence": "high",
                 "net_direction": "positive",
-                "research_mention_count": 15,
-                "signal_count": 17,
+                "research_mention_count": 14,
+                "signal_count": 16,
                 "signals": [
                   {
                     "corroboration_count": 1,
@@ -1842,7 +1838,7 @@
                     "origin": "measured_usage",
                     "player_id": "12524",
                     "player_name": "Shedeur Sanders",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-12524",
                     "source": "nflverse play-by-play",
@@ -1862,7 +1858,7 @@
                     "origin": "sleeper",
                     "player_id": "12524",
                     "player_name": "Shedeur Sanders",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12524",
                     "source": "Sleeper depth chart",
@@ -1872,27 +1868,6 @@
                     "type": "depth_chart",
                     "url": null,
                     "weighted_score": 0.26
-                  },
-                  {
-                    "corroboration_count": 1,
-                    "direction": 0.0,
-                    "event_date": null,
-                    "impact": "context",
-                    "magnitude": 0.0,
-                    "origin": "curated_report",
-                    "player_id": "12524",
-                    "player_name": "Shedeur Sanders",
-                    "published_at": "2026-12-18T14:29:59+00:00",
-                    "reliability": 0.7,
-                    "scored": false,
-                    "signal_id": "0649c5c2e9b8998b7926",
-                    "source": "Garrett Podell",
-                    "source_type": "established_media",
-                    "summary": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
-                    "ttl_days": 7,
-                    "type": "news",
-                    "url": "\n                                                https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/\n                    ",
-                    "weighted_score": 0.0
                   },
                   {
                     "corroboration_count": 1,
@@ -2245,15 +2220,6 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-18T14:29:59+00:00",
-                  "signal_type": "news",
-                  "source": "Garrett Podell",
-                  "text": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
-                  "url": "\n                                                https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/\n                    ",
-                  "weighted_score": 0.0
-                },
-                {
-                  "event_date": null,
                   "published_at": "2026-12-21T16:33:18+00:00",
                   "signal_type": "news",
                   "source": "Garrett Podell",
@@ -2449,7 +2415,7 @@
                     "origin": "measured_usage",
                     "player_id": "8161",
                     "player_name": "Malik Willis",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-8161",
                     "source": "nflverse play-by-play",
@@ -2469,7 +2435,7 @@
                     "origin": "sleeper",
                     "player_id": "8161",
                     "player_name": "Malik Willis",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8161",
                     "source": "Sleeper depth chart",
@@ -2499,7 +2465,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "\n                                                https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/\n                    ",
-                    "weighted_score": -0.1482
+                    "weighted_score": -0.1388
                   },
                   {
                     "corroboration_count": 1,
@@ -2899,7 +2865,7 @@
                   "source": "Shanna McCarriston-Zukswert",
                   "text": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
                   "url": "\n                                                https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/\n                    ",
-                  "weighted_score": -0.1482
+                  "weighted_score": -0.1388
                 },
                 {
                   "event_date": null,
@@ -3122,7 +3088,7 @@
                     "origin": "sleeper",
                     "player_id": "13306",
                     "player_name": "Taylen Green",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13306",
                     "source": "Sleeper depth chart",
@@ -3366,7 +3332,7 @@
                     "origin": "measured_usage",
                     "player_id": "8138",
                     "player_name": "James Cook III",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-8138",
                     "source": "nflverse play-by-play",
@@ -3386,7 +3352,7 @@
                     "origin": "sleeper",
                     "player_id": "8138",
                     "player_name": "James Cook III",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8138",
                     "source": "Sleeper depth chart",
@@ -3706,7 +3672,7 @@
                     "origin": "sleeper",
                     "player_id": "13345",
                     "player_name": "Jonah Coleman",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13345",
                     "source": "Sleeper depth chart",
@@ -4121,7 +4087,7 @@
                     "origin": "sleeper",
                     "player_id": "8228",
                     "player_name": "Jaylen Warren",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8228",
                     "source": "Sleeper depth chart",
@@ -4664,13 +4630,33 @@
               ],
               "coach_beat_reporter_information": [],
               "context": {
-                "actionable_signal_count": 1,
-                "availability_probability": 1.0,
+                "actionable_signal_count": 2,
+                "availability_probability": 0.85,
                 "confidence": "medium",
-                "net_direction": "positive",
+                "net_direction": "negative",
                 "research_mention_count": 12,
-                "signal_count": 13,
+                "signal_count": 14,
                 "signals": [
+                  {
+                    "corroboration_count": 1,
+                    "direction": -1,
+                    "event_date": null,
+                    "impact": "availability",
+                    "magnitude": 2,
+                    "origin": "sleeper",
+                    "player_id": "12474",
+                    "player_name": "Woody Marks",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
+                    "reliability": 0.82,
+                    "signal_id": "sleeper-injury-12474",
+                    "source": "Sleeper player status",
+                    "source_type": "official",
+                    "summary": "Sleeper lists Woody Marks as Questionable.",
+                    "ttl_days": 2,
+                    "type": "injury",
+                    "url": null,
+                    "weighted_score": -0.328
+                  },
                   {
                     "corroboration_count": 1,
                     "direction": 1,
@@ -4680,7 +4666,7 @@
                     "origin": "sleeper",
                     "player_id": "12474",
                     "player_name": "Woody Marks",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12474",
                     "source": "Sleeper depth chart",
@@ -4944,7 +4930,7 @@
                     "weighted_score": 0.0
                   }
                 ],
-                "weekly_multiplier": 1.026
+                "weekly_multiplier": 0.872
               },
               "current_fantasy_value": {
                 "market_position_rank": 40,
@@ -4952,16 +4938,16 @@
                 "market_value": 3115,
                 "projection": {
                   "baseline_points": 7.86,
-                  "basis": "2026 715 PPG blended with recent form; current context multiplier 1.026 applied",
-                  "ceiling": 9.3,
+                  "basis": "2026 715 PPG blended with recent form; current context multiplier 0.872 applied",
+                  "ceiling": 7.9,
                   "confidence": "high",
-                  "context_adjustment_points": 0.2,
-                  "context_multiplier": 1.026,
+                  "context_adjustment_points": -1.01,
+                  "context_multiplier": 0.872,
                   "current_decision_evidence": true,
-                  "floor": 8.06,
+                  "floor": 6.85,
                   "model_type": "evidence_estimate",
                   "performance_basis": "current",
-                  "points": 8.06
+                  "points": 6.85
                 }
               },
               "current_starter": false,
@@ -4970,23 +4956,24 @@
                   "label": "Flexible depth asset",
                   "summary": "Market value 3,115 and position rank #40; age 25 shapes the liquidity and time-horizon risk."
                 },
-                "recommended_stance": "Hold / monitor role",
+                "recommended_stance": "Monitor availability",
                 "rest_of_season": {
                   "label": "Role sensitive",
                   "summary": "The 2026 sample shows 14.08 opportunities/game and 57.5% snaps."
                 },
                 "weekly": {
-                  "label": "Depth",
-                  "summary": "Evidence range 8.06–9.3 with high confidence; current matchup research is unavailable."
+                  "label": "Availability watch",
+                  "summary": "Evidence range 6.85–7.9 with high confidence; current matchup research is unavailable."
                 }
               },
               "depth_chart_order": 1,
-              "injury_body_part": null,
-              "injury_status": null,
+              "injury_body_part": "Ankle",
+              "injury_status": "Questionable",
               "key_evidence": [
                 "Dynasty Dealer value 3,115; position rank #40.",
                 "2026 sample: 8.32 PPG, 14.08 opportunities/game, 57.5% snaps.",
-                "Sleeper depth-chart order: 1."
+                "Sleeper depth-chart order: 1.",
+                "Sleeper availability: Questionable (Ankle)."
               ],
               "movement": {
                 "has_previous": true,
@@ -4998,6 +4985,15 @@
               },
               "name": "Woody Marks",
               "news": [
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
+                  "signal_type": "injury",
+                  "source": "Sleeper player status",
+                  "text": "Sleeper lists Woody Marks as Questionable.",
+                  "url": null,
+                  "weighted_score": -0.328
+                },
                 {
                   "event_date": null,
                   "published_at": "2026-12-22T01:15:00+00:00",
@@ -5111,15 +5107,17 @@
               "player_id": "12474",
               "position": "RB",
               "position_rank_on_roster": 4,
-              "recommended_stance": "Hold / monitor role",
+              "recommended_stance": "Monitor availability",
               "research_coverage": {
                 "coach_beat_reporter": false,
                 "news": true
               },
-              "risk_factors": [],
+              "risk_factors": [
+                "Current Questionable designation creates availability risk."
+              ],
               "speculative_outlook": {
-                "label": "Speculative",
-                "summary": "Depth-chart movement, usage growth or a market catalyst is needed for a meaningful value jump."
+                "label": "Monitor",
+                "summary": "Availability is the immediate swing factor (Questionable); recheck status before lineup lock."
               },
               "status": "Active",
               "team": "HOU",
@@ -5183,7 +5181,7 @@
                     "origin": "measured_usage",
                     "player_id": "7021",
                     "player_name": "Rico Dowdle",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-7021",
                     "source": "nflverse play-by-play",
@@ -5203,7 +5201,7 @@
                     "origin": "sleeper",
                     "player_id": "7021",
                     "player_name": "Rico Dowdle",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7021",
                     "source": "Sleeper depth chart",
@@ -5550,7 +5548,7 @@
                     "origin": "sleeper",
                     "player_id": "8205",
                     "player_name": "Isiah Pacheco",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-8205",
                     "source": "Sleeper player status",
@@ -5570,7 +5568,7 @@
                     "origin": "sleeper",
                     "player_id": "8205",
                     "player_name": "Isiah Pacheco",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-8205",
                     "source": "Sleeper depth chart",
@@ -5600,7 +5598,7 @@
                     "ttl_days": 4,
                     "type": "practice",
                     "url": "https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php",
-                    "weighted_score": -0.1686
+                    "weighted_score": -0.1644
                   },
                   {
                     "corroboration_count": 1,
@@ -5870,7 +5868,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-25T13:42:07.444833+00:00",
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Isiah Pacheco as Questionable.",
@@ -5884,7 +5882,7 @@
                   "source": "FantasyPros",
                   "text": "Isiah Pacheco (ankle) limited in practice Thursday",
                   "url": "https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php",
-                  "weighted_score": -0.1686
+                  "weighted_score": -0.1644
                 },
                 {
                   "event_date": null,
@@ -6048,7 +6046,7 @@
                     "origin": "measured_usage",
                     "player_id": "11581",
                     "player_name": "MarShawn Lloyd",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11581",
                     "source": "nflverse play-by-play",
@@ -6068,7 +6066,7 @@
                     "origin": "sleeper",
                     "player_id": "11581",
                     "player_name": "MarShawn Lloyd",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11581",
                     "source": "Sleeper depth chart",
@@ -6449,7 +6447,7 @@
                     "origin": "measured_usage",
                     "player_id": "11655",
                     "player_name": "Tyrone Tracy Jr.",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-11655",
                     "source": "nflverse play-by-play",
@@ -6469,7 +6467,7 @@
                     "origin": "sleeper",
                     "player_id": "11655",
                     "player_name": "Tyrone Tracy Jr.",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11655",
                     "source": "Sleeper depth chart",
@@ -6908,7 +6906,7 @@
                     "origin": "sleeper",
                     "player_id": "6039",
                     "player_name": "Ty Johnson",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-6039",
                     "source": "Sleeper depth chart",
@@ -7329,7 +7327,7 @@
                     "origin": "sleeper",
                     "player_id": "7569",
                     "player_name": "Nico Collins",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7569",
                     "source": "Sleeper depth chart",
@@ -7745,7 +7743,7 @@
                     "origin": "sleeper",
                     "player_id": "13346",
                     "player_name": "Denzel Boston",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-13346",
                     "source": "Sleeper depth chart",
@@ -7765,7 +7763,7 @@
                     "origin": "measured_usage",
                     "player_id": "13346",
                     "player_name": "Denzel Boston",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-13346",
                     "source": "nflverse play-by-play",
@@ -7795,7 +7793,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
-                    "weighted_score": 0.0714
+                    "weighted_score": 0.0639
                   },
                   {
                     "corroboration_count": 1,
@@ -8069,7 +8067,7 @@
                   "source": "RotoWire NFL Player News",
                   "text": "Denzel Boston: Clears protocol, still questionable",
                   "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
-                  "weighted_score": 0.0714
+                  "weighted_score": 0.0639
                 },
                 {
                   "event_date": null,
@@ -8216,13 +8214,33 @@
               ],
               "coach_beat_reporter_information": [],
               "context": {
-                "actionable_signal_count": 1,
-                "availability_probability": 1.0,
+                "actionable_signal_count": 2,
+                "availability_probability": 0.85,
                 "confidence": "medium",
-                "net_direction": "neutral",
+                "net_direction": "negative",
                 "research_mention_count": 9,
-                "signal_count": 10,
+                "signal_count": 11,
                 "signals": [
+                  {
+                    "corroboration_count": 1,
+                    "direction": -1,
+                    "event_date": null,
+                    "impact": "availability",
+                    "magnitude": 2,
+                    "origin": "sleeper",
+                    "player_id": "11646",
+                    "player_name": "Jalen Coker",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
+                    "reliability": 0.82,
+                    "signal_id": "sleeper-injury-11646",
+                    "source": "Sleeper player status",
+                    "source_type": "official",
+                    "summary": "Sleeper lists Jalen Coker as Questionable.",
+                    "ttl_days": 2,
+                    "type": "injury",
+                    "url": null,
+                    "weighted_score": -0.328
+                  },
                   {
                     "corroboration_count": 1,
                     "direction": 1,
@@ -8232,7 +8250,7 @@
                     "origin": "sleeper",
                     "player_id": "11646",
                     "player_name": "Jalen Coker",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-11646",
                     "source": "Sleeper depth chart",
@@ -8433,7 +8451,7 @@
                     "weighted_score": 0.0
                   }
                 ],
-                "weekly_multiplier": 1.013
+                "weekly_multiplier": 0.861
               },
               "current_fantasy_value": {
                 "market_position_rank": 35,
@@ -8441,16 +8459,16 @@
                 "market_value": 3833,
                 "projection": {
                   "baseline_points": 10.22,
-                  "basis": "2026 715 PPG blended with recent form; current context multiplier 1.013 applied",
-                  "ceiling": 15.9,
+                  "basis": "2026 715 PPG blended with recent form; current context multiplier 0.861 applied",
+                  "ceiling": 13.5,
                   "confidence": "high",
-                  "context_adjustment_points": 0.13,
-                  "context_multiplier": 1.013,
+                  "context_adjustment_points": -1.42,
+                  "context_multiplier": 0.861,
                   "current_decision_evidence": true,
-                  "floor": 3.8,
+                  "floor": 3.3,
                   "model_type": "evidence_estimate",
                   "performance_basis": "current",
-                  "points": 10.36
+                  "points": 8.8
                 }
               },
               "current_starter": true,
@@ -8459,23 +8477,24 @@
                   "label": "Flexible depth asset",
                   "summary": "Market value 3,833 and position rank #35; age 25 shapes the liquidity and time-horizon risk."
                 },
-                "recommended_stance": "Start / hold",
+                "recommended_stance": "Monitor availability",
                 "rest_of_season": {
                   "label": "Role supported",
                   "summary": "The 2026 sample shows 6.69 opportunities/game and 77.2% snaps."
                 },
                 "weekly": {
-                  "label": "Starter",
-                  "summary": "Evidence range 3.8–15.9 with high confidence; current matchup research is unavailable."
+                  "label": "Availability watch",
+                  "summary": "Evidence range 3.3–13.5 with high confidence; current matchup research is unavailable."
                 }
               },
               "depth_chart_order": 2,
-              "injury_body_part": null,
-              "injury_status": null,
+              "injury_body_part": "Quadriceps",
+              "injury_status": "Questionable",
               "key_evidence": [
                 "Dynasty Dealer value 3,833; position rank #35.",
                 "2026 sample: 11.46 PPG, 6.69 opportunities/game, 77.2% snaps.",
-                "Sleeper depth-chart order: 2."
+                "Sleeper depth-chart order: 2.",
+                "Sleeper availability: Questionable (Quadriceps)."
               ],
               "movement": {
                 "has_previous": true,
@@ -8487,6 +8506,15 @@
               },
               "name": "Jalen Coker",
               "news": [
+                {
+                  "event_date": null,
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
+                  "signal_type": "injury",
+                  "source": "Sleeper player status",
+                  "text": "Sleeper lists Jalen Coker as Questionable.",
+                  "url": null,
+                  "weighted_score": -0.328
+                },
                 {
                   "event_date": null,
                   "published_at": "2026-12-21T00:23:00+00:00",
@@ -8575,15 +8603,17 @@
               "player_id": "11646",
               "position": "WR",
               "position_rank_on_roster": 3,
-              "recommended_stance": "Start / hold",
+              "recommended_stance": "Monitor availability",
               "research_coverage": {
                 "coach_beat_reporter": false,
                 "news": true
               },
-              "risk_factors": [],
+              "risk_factors": [
+                "Current Questionable designation creates availability risk."
+              ],
               "speculative_outlook": {
-                "label": "Speculative",
-                "summary": "Depth-chart movement, usage growth or a market catalyst is needed for a meaningful value jump."
+                "label": "Monitor",
+                "summary": "Availability is the immediate swing factor (Questionable); recheck status before lineup lock."
               },
               "status": "Active",
               "team": "CAR",
@@ -8641,7 +8671,7 @@
                     "origin": "sleeper",
                     "player_id": "7526",
                     "player_name": "Jaylen Waddle",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7526",
                     "source": "Sleeper depth chart",
@@ -8962,7 +8992,7 @@
                 {
                   "label": "Role",
                   "source": "Sleeper",
-                  "value": "Depth 6 · WAS"
+                  "value": "Depth 5 · WAS"
                 },
                 {
                   "label": "Market",
@@ -8994,7 +9024,7 @@
                     "origin": "sleeper",
                     "player_id": "5927",
                     "player_name": "Terry McLaurin",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-5927",
                     "source": "Sleeper player status",
@@ -9014,12 +9044,12 @@
                     "origin": "sleeper",
                     "player_id": "5927",
                     "player_name": "Terry McLaurin",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-5927",
                     "source": "Sleeper depth chart",
                     "source_type": "team",
-                    "summary": "Current Sleeper depth-chart order is 6.",
+                    "summary": "Current Sleeper depth-chart order is 5.",
                     "ttl_days": 3,
                     "type": "depth_chart",
                     "url": null,
@@ -9251,13 +9281,13 @@
                   "summary": "Evidence range 0.0–0.0 with high confidence; current matchup research is unavailable."
                 }
               },
-              "depth_chart_order": 6,
+              "depth_chart_order": 5,
               "injury_body_part": "Knee",
               "injury_status": "IR",
               "key_evidence": [
                 "Dynasty Dealer value 2,507; position rank #65.",
                 "2026 sample: 9.2 PPG, 5.4 opportunities/game, 60.0% snaps.",
-                "Sleeper depth-chart order: 6.",
+                "Sleeper depth-chart order: 5.",
                 "Sleeper availability: IR (Knee)."
               ],
               "movement": {
@@ -9272,7 +9302,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-25T13:42:07.444833+00:00",
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Terry McLaurin as IR.",
@@ -9433,7 +9463,7 @@
                     "origin": "sleeper",
                     "player_id": "10222",
                     "player_name": "Jayden Reed",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-10222",
                     "source": "Sleeper player status",
@@ -9453,7 +9483,7 @@
                     "origin": "sleeper",
                     "player_id": "10222",
                     "player_name": "Jayden Reed",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10222",
                     "source": "Sleeper depth chart",
@@ -9753,7 +9783,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-25T13:42:07.444833+00:00",
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Jayden Reed as IR.",
@@ -9932,7 +9962,7 @@
                     "origin": "sleeper",
                     "player_id": "7571",
                     "player_name": "Rashod Bateman",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-7571",
                     "source": "Sleeper depth chart",
@@ -9952,7 +9982,7 @@
                     "origin": "sleeper",
                     "player_id": "7571",
                     "player_name": "Rashod Bateman",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-7571",
                     "source": "Sleeper player status",
@@ -10231,7 +10261,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-25T13:42:07.444833+00:00",
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Rashod Bateman as NA.",
@@ -10400,7 +10430,7 @@
                     "origin": "sleeper",
                     "player_id": "5045",
                     "player_name": "Courtland Sutton",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-5045",
                     "source": "Sleeper depth chart",
@@ -10420,7 +10450,7 @@
                     "origin": "measured_usage",
                     "player_id": "5045",
                     "player_name": "Courtland Sutton",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-5045",
                     "source": "nflverse play-by-play",
@@ -10450,7 +10480,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-                    "weighted_score": -0.1254
+                    "weighted_score": -0.116
                   },
                   {
                     "corroboration_count": 1,
@@ -10619,7 +10649,7 @@
                   "source": "Dan Graziano",
                   "text": "↔️ Veterans who could unexpectedly change teams this offseason",
                   "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-                  "weighted_score": -0.1254
+                  "weighted_score": -0.116
                 },
                 {
                   "event_date": null,
@@ -10738,7 +10768,7 @@
                     "origin": "sleeper",
                     "player_id": "10226",
                     "player_name": "Andrei Iosivas",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10226",
                     "source": "Sleeper depth chart",
@@ -11118,7 +11148,7 @@
                     "origin": "sleeper",
                     "player_id": "12520",
                     "player_name": "Xavier Restrepo",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12520",
                     "source": "Sleeper depth chart",
@@ -11138,7 +11168,7 @@
                     "origin": "measured_usage",
                     "player_id": "12520",
                     "player_name": "Xavier Restrepo",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.9,
                     "signal_id": "usage-trend-12520",
                     "source": "nflverse play-by-play",
@@ -11600,7 +11630,7 @@
                     "ttl_days": 7,
                     "type": "injury",
                     "url": "https://www.pff.com/news/nfl-pff-grades-week-15/",
-                    "weighted_score": -0.3172
+                    "weighted_score": -0.3078
                   },
                   {
                     "corroboration_count": 1,
@@ -11611,7 +11641,7 @@
                     "origin": "sleeper",
                     "player_id": "12506",
                     "player_name": "Harold Fannin Jr.",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12506",
                     "source": "Sleeper depth chart",
@@ -11873,7 +11903,7 @@
                   "source": "Mark Chichester",
                   "text": "PFF grades are LIVE: NFL Week 15",
                   "url": "https://www.pff.com/news/nfl-pff-grades-week-15/",
-                  "weighted_score": -0.3172
+                  "weighted_score": -0.3078
                 },
                 {
                   "event_date": null,
@@ -12029,7 +12059,7 @@
                     "origin": "sleeper",
                     "player_id": "10859",
                     "player_name": "Sam LaPorta",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-10859",
                     "source": "Sleeper depth chart",
@@ -12322,7 +12352,7 @@
                     "origin": "sleeper",
                     "player_id": "12521",
                     "player_name": "Elijah Arroyo",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.82,
                     "signal_id": "sleeper-injury-12521",
                     "source": "Sleeper player status",
@@ -12342,7 +12372,7 @@
                     "origin": "sleeper",
                     "player_id": "12521",
                     "player_name": "Elijah Arroyo",
-                    "published_at": "2026-12-25T13:42:07.444833+00:00",
+                    "published_at": "2026-12-25T15:57:06.114926+00:00",
                     "reliability": 0.65,
                     "signal_id": "sleeper-depth-12521",
                     "source": "Sleeper depth chart",
@@ -12474,7 +12504,7 @@
               "news": [
                 {
                   "event_date": null,
-                  "published_at": "2026-12-25T13:42:07.444833+00:00",
+                  "published_at": "2026-12-25T15:57:06.114926+00:00",
                   "signal_type": "injury",
                   "source": "Sleeper player status",
                   "text": "Sleeper lists Elijah Arroyo as IR.",
@@ -12572,7 +12602,7 @@
   ],
   "sources": [
     {
-      "checked_at": "2026-12-25T13:42:07.679023+00:00",
+      "checked_at": "2026-12-25T15:57:06.394478+00:00",
       "name": "Sleeper",
       "status": "ok",
       "type": "authoritative_roster_data",
@@ -12596,14 +12626,14 @@
       "url": "https://nflverse.com/"
     },
     {
-      "checked_at": "2026-12-25T13:42:07.444833+00:00",
+      "checked_at": "2026-12-25T15:57:06.114926+00:00",
       "name": "Player context signals",
       "status": "available",
       "type": "availability_depth_usage_and_reporting",
       "url": null
     },
     {
-      "checked_at": "2026-12-25T13:42:07.444833+00:00",
+      "checked_at": "2026-12-25T15:57:06.114926+00:00",
       "name": "Roster research",
       "status": "available",
       "type": "news_matchup_coach_reporting",
