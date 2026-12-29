@@ -1,7 +1,7 @@
 {
   "data_health": {
     "derived": {
-      "generated_at": "2026-12-29T12:52:32.310456+00:00",
+      "generated_at": "2026-12-29T16:45:19.567320+00:00",
       "status": "ok"
     },
     "dynasty_dealer": {
@@ -9,7 +9,7 @@
       "players": 964,
       "status": "ok"
     },
-    "generated_at": "2026-12-29T12:52:33.624513+00:00",
+    "generated_at": "2026-12-29T16:45:21.448252+00:00",
     "latest_completed_week": 16,
     "nflverse": {
       "current_season_snaps": "ok",
@@ -29,7 +29,7 @@
       "authoritative": true,
       "files": {
         "free_agents.json": {
-          "bytes": 1234599,
+          "bytes": 1234657,
           "status": "ok"
         },
         "league.json": {
@@ -49,7 +49,7 @@
           "status": "ok"
         },
         "players_active.json": {
-          "bytes": 1377332,
+          "bytes": 1377425,
           "status": "ok"
         },
         "roster_index.json": {
@@ -69,7 +69,7 @@
     },
     "warnings": []
   },
-  "generated_at": "2026-12-29T12:52:33.923289+00:00",
+  "generated_at": "2026-12-29T16:45:21.871117+00:00",
   "history": {
     "first_date": "2026-09-01",
     "latest_date": "2026-12-29",
@@ -1260,7 +1260,7 @@
       "average_roster_age": 26.3,
       "early_picks": 7,
       "first_round_picks": 3,
-      "franchise_score": 60.6,
+      "franchise_score": 59.8,
       "manager": "abewav",
       "metrics": {
         "draft_capital": 30.8,
@@ -1269,7 +1269,7 @@
         "performance_prior": 72.9,
         "roster_balance": 100.0,
         "stability": 76.8,
-        "youth": 27.6
+        "youth": 20.2
       },
       "model_mean": 122.06,
       "model_sd": 25.14,
@@ -1288,58 +1288,21 @@
       "team_name": "Beef Cylinder",
       "title_odds": 0.0,
       "window": "Retool Needed",
-      "young_player_share": 40.7
+      "young_player_share": 37.0
     },
     "team_name": "Beef Cylinder"
   },
   "purpose": "Compact first-pass context for ChatGPT. Authoritative ownership/roster/pick/free-agent facts still come from data/current.",
   "top_opportunities": [
     {
-      "age": 27,
-      "depth": 1,
-      "injury_status": null,
-      "market_position_rank": 45,
-      "market_rank": 276,
-      "market_value": 1880,
-      "name": "Colby Parkinson",
-      "opportunity_score": 85.8,
-      "performance": {
-        "air_yards_share": 5.1,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 13,
-        "last3_opportunities_per_game": 7.0,
-        "last3_ppg_715": 10.13,
-        "offense_snap_pct": 70.8,
-        "opportunities_per_game": 4.0,
-        "ppg_715": 5.99,
-        "target_share": 13.2,
-        "targets_per_game": 4.0,
-        "touches_per_game": 3.23
-      },
-      "player_id": "6865",
-      "position": "TE",
-      "reasons": [
-        "Current context adjusts the opportunity score +2.7.",
-        "Dynasty Dealer market value 1,880 adds insulation/upside signal.",
-        "Recent opportunity volume is running above the season baseline.",
-        "current-season usage: 4.0 opportunities/game, 71% offensive snaps, 6.0 715 PPG.",
-        "Currently on an NFL roster (LAR)."
-      ],
-      "team": "LAR",
-      "tier": "Priority",
-      "trending_adds_24h": 2106
-    },
-    {
       "age": 25,
-      "depth": 2,
+      "depth": 1,
       "injury_status": null,
       "market_position_rank": 116,
       "market_rank": 296,
       "market_value": 1759,
       "name": "Anthony Gould",
-      "opportunity_score": 81.8,
+      "opportunity_score": 87.3,
       "performance": {
         "air_yards_share": 14.5,
         "basis": "current",
@@ -1366,7 +1329,44 @@
       ],
       "team": "IND",
       "tier": "Priority",
-      "trending_adds_24h": 3934
+      "trending_adds_24h": 6538
+    },
+    {
+      "age": 27,
+      "depth": 1,
+      "injury_status": "Questionable",
+      "market_position_rank": 45,
+      "market_rank": 276,
+      "market_value": 1880,
+      "name": "Colby Parkinson",
+      "opportunity_score": 84.9,
+      "performance": {
+        "air_yards_share": 5.1,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 13,
+        "last3_opportunities_per_game": 7.0,
+        "last3_ppg_715": 10.13,
+        "offense_snap_pct": 70.8,
+        "opportunities_per_game": 4.0,
+        "ppg_715": 5.99,
+        "target_share": 13.2,
+        "targets_per_game": 4.0,
+        "touches_per_game": 3.23
+      },
+      "player_id": "6865",
+      "position": "TE",
+      "reasons": [
+        "Current context adjusts the opportunity score +2.7.",
+        "Dynasty Dealer market value 1,880 adds insulation/upside signal.",
+        "Recent opportunity volume is running above the season baseline.",
+        "current-season usage: 4.0 opportunities/game, 71% offensive snaps, 6.0 715 PPG.",
+        "Currently on an NFL roster (LAR)."
+      ],
+      "team": "LAR",
+      "tier": "Priority",
+      "trending_adds_24h": 4530
     },
     {
       "age": 31,
@@ -1376,7 +1376,7 @@
       "market_rank": 310,
       "market_value": 1661,
       "name": "Jonnu Smith",
-      "opportunity_score": 77.0,
+      "opportunity_score": 77.9,
       "performance": {
         "air_yards_share": 2.2,
         "basis": "current",
@@ -1403,44 +1403,7 @@
       ],
       "team": "GB",
       "tier": "Priority",
-      "trending_adds_24h": 3591
-    },
-    {
-      "age": 28,
-      "depth": 2,
-      "injury_status": null,
-      "market_position_rank": 102,
-      "market_rank": 389,
-      "market_value": 155,
-      "name": "A.J. Dillon",
-      "opportunity_score": 74.6,
-      "performance": {
-        "air_yards_share": -0.2,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 5.17,
-        "games": 6,
-        "last3_opportunities_per_game": 8.67,
-        "last3_ppg_715": 4.03,
-        "offense_snap_pct": 20.8,
-        "opportunities_per_game": 6.5,
-        "ppg_715": 2.83,
-        "target_share": 4.9,
-        "targets_per_game": 1.33,
-        "touches_per_game": 6.0
-      },
-      "player_id": "6828",
-      "position": "RB",
-      "reasons": [
-        "Current context adjusts the opportunity score +2.0.",
-        "Recent opportunity volume is running above the season baseline.",
-        "current-season usage: 6.5 opportunities/game, 21% offensive snaps, 2.8 715 PPG.",
-        "Currently on an NFL roster (PHI).",
-        "Depth-chart No. 2: direct contingent path to usage."
-      ],
-      "team": "PHI",
-      "tier": "Priority",
-      "trending_adds_24h": 2736
+      "trending_adds_24h": 6909
     },
     {
       "age": 26,
@@ -1517,77 +1480,41 @@
       "trending_adds_24h": 0
     },
     {
-      "age": 32,
-      "depth": 2,
+      "age": 28,
+      "depth": 3,
       "injury_status": null,
-      "market_position_rank": 159,
-      "market_rank": 417,
-      "market_value": 36,
-      "name": "Calvin Ridley",
-      "opportunity_score": 64.6,
+      "market_position_rank": 102,
+      "market_rank": 389,
+      "market_value": 155,
+      "name": "A.J. Dillon",
+      "opportunity_score": 66.9,
       "performance": {
-        "air_yards_share": 9.7,
+        "air_yards_share": -0.2,
         "basis": "current",
         "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 14,
-        "last3_opportunities_per_game": 4.0,
-        "last3_ppg_715": 6.1,
-        "offense_snap_pct": 47.4,
-        "opportunities_per_game": 2.29,
-        "ppg_715": 3.79,
-        "target_share": 7.6,
-        "targets_per_game": 2.29,
-        "touches_per_game": 1.36
+        "carries_per_game": 5.17,
+        "games": 6,
+        "last3_opportunities_per_game": 8.67,
+        "last3_ppg_715": 4.03,
+        "offense_snap_pct": 20.8,
+        "opportunities_per_game": 6.5,
+        "ppg_715": 2.83,
+        "target_share": 4.9,
+        "targets_per_game": 1.33,
+        "touches_per_game": 6.0
       },
-      "player_id": "4981",
-      "position": "WR",
+      "player_id": "6828",
+      "position": "RB",
       "reasons": [
-        "Current context adjusts the opportunity score +1.8.",
-        "current-season usage: 2.3 opportunities/game, 47% offensive snaps, 3.8 715 PPG.",
-        "Currently on an NFL roster (TEN).",
-        "Depth-chart No. 2: direct contingent path to usage.",
-        "Sleeper market heat: 7,696 adds in the 24h trend window."
+        "Current context adjusts the opportunity score +2.0.",
+        "Recent opportunity volume is running above the season baseline.",
+        "current-season usage: 6.5 opportunities/game, 21% offensive snaps, 2.8 715 PPG.",
+        "Currently on an NFL roster (PHI).",
+        "Depth-chart No. 3: plausible contingent upside."
       ],
-      "team": "TEN",
+      "team": "PHI",
       "tier": "Strong stash",
-      "trending_adds_24h": 7696
-    },
-    {
-      "age": 25,
-      "depth": 1,
-      "injury_status": null,
-      "market_position_rank": 37,
-      "market_rank": 257,
-      "market_value": 1979,
-      "name": "Darnell Washington",
-      "opportunity_score": 64.0,
-      "performance": {
-        "air_yards_share": 6.5,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 15,
-        "last3_opportunities_per_game": 2.33,
-        "last3_ppg_715": 3.17,
-        "offense_snap_pct": 63.7,
-        "opportunities_per_game": 2.87,
-        "ppg_715": 5.67,
-        "target_share": 8.9,
-        "targets_per_game": 2.87,
-        "touches_per_game": 1.93
-      },
-      "player_id": "9479",
-      "position": "TE",
-      "reasons": [
-        "Dynasty Dealer market value 1,979 adds insulation/upside signal.",
-        "current-season usage: 2.9 opportunities/game, 64% offensive snaps, 5.7 715 PPG.",
-        "Currently on an NFL roster (PIT).",
-        "Listed first on the Sleeper depth chart."
-      ],
-      "team": "PIT",
-      "tier": "Strong stash",
-      "trending_adds_24h": 0
+      "trending_adds_24h": 3912
     },
     {
       "age": 40,
@@ -1623,79 +1550,6 @@
         "Superflex format raises the value of any QB with a path to starts."
       ],
       "team": "ARI",
-      "tier": "Strong stash",
-      "trending_adds_24h": 0
-    },
-    {
-      "age": 28,
-      "depth": 2,
-      "injury_status": null,
-      "market_position_rank": 84,
-      "market_rank": 483,
-      "market_value": 4,
-      "name": "Brock Wright",
-      "opportunity_score": 62.8,
-      "performance": {
-        "air_yards_share": 1.3,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 14,
-        "last3_opportunities_per_game": 0.33,
-        "last3_ppg_715": 0.4,
-        "offense_snap_pct": 56.4,
-        "opportunities_per_game": 0.86,
-        "ppg_715": 1.33,
-        "target_share": 2.6,
-        "targets_per_game": 0.86,
-        "touches_per_game": 0.71
-      },
-      "player_id": "7891",
-      "position": "TE",
-      "reasons": [
-        "current-season usage: 0.9 opportunities/game, 56% offensive snaps, 1.3 715 PPG.",
-        "Currently on an NFL roster (DET).",
-        "Depth-chart No. 2: direct contingent path to usage.",
-        "Sleeper market heat: 1,880 adds in the 24h trend window."
-      ],
-      "team": "DET",
-      "tier": "Strong stash",
-      "trending_adds_24h": 1880
-    },
-    {
-      "age": 24,
-      "depth": 2,
-      "injury_status": null,
-      "market_position_rank": 89,
-      "market_rank": 344,
-      "market_value": 1107,
-      "name": "Tahj Brooks",
-      "opportunity_score": 62.0,
-      "performance": {
-        "air_yards_share": 0.5,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 2.43,
-        "games": 7,
-        "last3_opportunities_per_game": 4.0,
-        "last3_ppg_715": 1.87,
-        "offense_snap_pct": 7.9,
-        "opportunities_per_game": 2.57,
-        "ppg_715": 1.06,
-        "target_share": 0.6,
-        "targets_per_game": 0.14,
-        "touches_per_game": 2.57
-      },
-      "player_id": "12543",
-      "position": "RB",
-      "reasons": [
-        "Dynasty Dealer market value 1,107 adds insulation/upside signal.",
-        "current-season usage: 2.6 opportunities/game, 8% offensive snaps, 1.1 715 PPG.",
-        "Currently on an NFL roster (CIN).",
-        "Depth-chart No. 2: direct contingent path to usage.",
-        "Age supports long-term value growth."
-      ],
-      "team": "CIN",
       "tier": "Strong stash",
       "trending_adds_24h": 0
     },
@@ -1772,43 +1626,6 @@
       "team": "DAL",
       "tier": "Strong stash",
       "trending_adds_24h": 0
-    },
-    {
-      "age": 32,
-      "depth": 3,
-      "injury_status": null,
-      "market_position_rank": 134,
-      "market_rank": 343,
-      "market_value": 1155,
-      "name": "Demarcus Robinson",
-      "opportunity_score": 61.3,
-      "performance": {
-        "air_yards_share": 16.0,
-        "basis": "current",
-        "basis_label": "2026",
-        "carries_per_game": 0.0,
-        "games": 9,
-        "last3_opportunities_per_game": 3.67,
-        "last3_ppg_715": 5.0,
-        "offense_snap_pct": 41.4,
-        "opportunities_per_game": 2.33,
-        "ppg_715": 4.4,
-        "target_share": 8.5,
-        "targets_per_game": 2.33,
-        "touches_per_game": 1.56
-      },
-      "player_id": "3286",
-      "position": "WR",
-      "reasons": [
-        "Dynasty Dealer market value 1,155 adds insulation/upside signal.",
-        "current-season usage: 2.3 opportunities/game, 41% offensive snaps, 4.4 715 PPG.",
-        "Currently on an NFL roster (SF).",
-        "Depth-chart No. 3: plausible contingent upside.",
-        "Sleeper market heat: 9,642 adds in the 24h trend window."
-      ],
-      "team": "SF",
-      "tier": "Strong stash",
-      "trending_adds_24h": 9642
     },
     {
       "age": 27,
@@ -1922,6 +1739,42 @@
       "age": 25,
       "depth": 2,
       "injury_status": null,
+      "market_position_rank": 37,
+      "market_rank": 257,
+      "market_value": 1979,
+      "name": "Darnell Washington",
+      "opportunity_score": 59.0,
+      "performance": {
+        "air_yards_share": 6.5,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 15,
+        "last3_opportunities_per_game": 2.33,
+        "last3_ppg_715": 3.17,
+        "offense_snap_pct": 63.7,
+        "opportunities_per_game": 2.87,
+        "ppg_715": 5.67,
+        "target_share": 8.9,
+        "targets_per_game": 2.87,
+        "touches_per_game": 1.93
+      },
+      "player_id": "9479",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 1,979 adds insulation/upside signal.",
+        "current-season usage: 2.9 opportunities/game, 64% offensive snaps, 5.7 715 PPG.",
+        "Currently on an NFL roster (PIT).",
+        "Depth-chart No. 2: direct contingent path to usage."
+      ],
+      "team": "PIT",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 25,
+      "depth": 2,
+      "injury_status": null,
       "market_position_rank": 54,
       "market_rank": 320,
       "market_value": 1524,
@@ -2024,6 +1877,153 @@
         "Listed first on the Sleeper depth chart."
       ],
       "team": "LAC",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 29,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 20,
+      "market_rank": 147,
+      "market_value": 2803,
+      "name": "Noah Fant",
+      "opportunity_score": 57.2,
+      "performance": {
+        "air_yards_share": 4.2,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 14,
+        "last3_opportunities_per_game": 1.0,
+        "last3_ppg_715": 2.43,
+        "offense_snap_pct": 52.7,
+        "opportunities_per_game": 2.5,
+        "ppg_715": 4.55,
+        "target_share": 7.1,
+        "targets_per_game": 2.5,
+        "touches_per_game": 1.5
+      },
+      "player_id": "5857",
+      "position": "TE",
+      "reasons": [
+        "Current context adjusts the opportunity score -1.8.",
+        "Dynasty Dealer market value 2,803 adds insulation/upside signal.",
+        "current-season usage: 2.5 opportunities/game, 53% offensive snaps, 4.5 715 PPG.",
+        "Currently on an NFL roster (NO).",
+        "Depth-chart No. 2: direct contingent path to usage."
+      ],
+      "team": "NO",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 24,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 60,
+      "market_rank": 351,
+      "market_value": 941,
+      "name": "Ben Sinnott",
+      "opportunity_score": 57.0,
+      "performance": {
+        "air_yards_share": 2.6,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 15,
+        "last3_opportunities_per_game": 1.33,
+        "last3_ppg_715": 1.67,
+        "offense_snap_pct": 41.6,
+        "opportunities_per_game": 0.8,
+        "ppg_715": 1.71,
+        "target_share": 3.1,
+        "targets_per_game": 0.8,
+        "touches_per_game": 0.6
+      },
+      "player_id": "11596",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 941 adds insulation/upside signal.",
+        "current-season usage: 0.8 opportunities/game, 42% offensive snaps, 1.7 715 PPG.",
+        "Currently on an NFL roster (WAS).",
+        "Depth-chart No. 2: direct contingent path to usage.",
+        "Age supports long-term value growth."
+      ],
+      "team": "WAS",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 23,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 38,
+      "market_rank": 259,
+      "market_value": 1977,
+      "name": "Josh Cuevas",
+      "opportunity_score": 57.0,
+      "performance": {
+        "air_yards_share": 3.5,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 15,
+        "last3_opportunities_per_game": 1.33,
+        "last3_ppg_715": 6.17,
+        "offense_snap_pct": 22.1,
+        "opportunities_per_game": 1.53,
+        "ppg_715": 3.76,
+        "target_share": 4.8,
+        "targets_per_game": 1.53,
+        "touches_per_game": 1.2
+      },
+      "player_id": "13273",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 1,977 adds insulation/upside signal.",
+        "current-season usage: 1.5 opportunities/game, 22% offensive snaps, 3.8 715 PPG.",
+        "Currently on an NFL roster (BAL).",
+        "Depth-chart No. 2: direct contingent path to usage.",
+        "Age supports long-term value growth."
+      ],
+      "team": "BAL",
+      "tier": "Strong stash",
+      "trending_adds_24h": 0
+    },
+    {
+      "age": 27,
+      "depth": 2,
+      "injury_status": null,
+      "market_position_rank": 53,
+      "market_rank": 318,
+      "market_value": 1538,
+      "name": "Noah Gray",
+      "opportunity_score": 56.0,
+      "performance": {
+        "air_yards_share": 5.4,
+        "basis": "current",
+        "basis_label": "2026",
+        "carries_per_game": 0.0,
+        "games": 15,
+        "last3_opportunities_per_game": 2.0,
+        "last3_ppg_715": 3.33,
+        "offense_snap_pct": 60.3,
+        "opportunities_per_game": 2.47,
+        "ppg_715": 4.37,
+        "target_share": 8.1,
+        "targets_per_game": 2.47,
+        "touches_per_game": 1.93
+      },
+      "player_id": "7828",
+      "position": "TE",
+      "reasons": [
+        "Dynasty Dealer market value 1,538 adds insulation/upside signal.",
+        "current-season usage: 2.5 opportunities/game, 60% offensive snaps, 4.4 715 PPG.",
+        "Currently on an NFL roster (KC).",
+        "Depth-chart No. 2: direct contingent path to usage."
+      ],
+      "team": "KC",
       "tier": "Strong stash",
       "trending_adds_24h": 0
     }
