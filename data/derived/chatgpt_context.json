@@ -1,6 +1,6 @@
 {
   "draft_capital": {
-    "generated_at": "2026-12-30T17:57:46.067185+00:00",
+    "generated_at": "2026-12-30T19:28:50.761899+00:00",
     "teams": [
       {
         "manager": "Amelse",
@@ -1850,8 +1850,83 @@
       "2029"
     ]
   },
-  "generated_at": "2026-12-30T17:57:46.155359+00:00",
-  "latest_detected_changes": [],
+  "generated_at": "2026-12-30T19:28:50.876063+00:00",
+  "latest_detected_changes": [
+    {
+      "detected_at": "2026-12-30T19:28:50.704539+00:00",
+      "manager": "ryansorensen8",
+      "player": {
+        "age": 23,
+        "depth_chart_order": 2,
+        "depth_chart_position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "name": "Josh Cuevas",
+        "player_id": "13273",
+        "position": "TE",
+        "status": "Active",
+        "team": "BAL",
+        "years_exp": 0
+      },
+      "roster_id": 9,
+      "type": "roster_add"
+    },
+    {
+      "detected_at": "2026-12-30T19:28:50.704539+00:00",
+      "manager": "ryansorensen8",
+      "player": {
+        "age": 31,
+        "depth_chart_order": 3,
+        "depth_chart_position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "injury_body_part": "Hamstring",
+        "injury_notes": "Strain",
+        "injury_status": "Out",
+        "name": "Mason Rudolph",
+        "player_id": "4972",
+        "position": "QB",
+        "status": "Active",
+        "team": "PIT",
+        "years_exp": 8
+      },
+      "roster_id": 9,
+      "type": "roster_drop"
+    },
+    {
+      "detected_at": "2026-12-30T19:28:50.704539+00:00",
+      "manager": "Butler2142",
+      "new_starters": [
+        "3294",
+        "6790",
+        "5850",
+        "8167",
+        "7564",
+        "7547",
+        "1466",
+        "8134",
+        "11560"
+      ],
+      "old_starters": [
+        "3294",
+        "6790",
+        "5850",
+        "8167",
+        "7564",
+        "7547",
+        "1466",
+        "7611",
+        "7523"
+      ],
+      "roster_id": 12,
+      "type": "starter_change"
+    }
+  ],
   "latest_weekly_recap": {
     "awards": [
       {
@@ -1918,7 +1993,7 @@
         "title": "Benchwarmer of the Week"
       }
     ],
-    "generated_at": "2026-12-30T17:57:46.066759+00:00",
+    "generated_at": "2026-12-30T19:28:50.761325+00:00",
     "season": "2026",
     "status": "live",
     "week": 13,
@@ -2620,7 +2695,7 @@
     "draft_rounds": 5,
     "faab_budget": 100,
     "full_ppr": true,
-    "generated_at": "2026-12-30T17:57:46.024889+00:00",
+    "generated_at": "2026-12-30T19:28:50.707176+00:00",
     "league_id": "1312115903088852992",
     "league_median_match": true,
     "name": "715 Dynasty",
@@ -2865,9 +2940,9 @@
         "manager": "ryansorensen8",
         "pick_count": 1,
         "position_counts": {
-          "QB": 6,
+          "QB": 5,
           "RB": 7,
-          "TE": 3,
+          "TE": 4,
           "WR": 11
         },
         "record": {
@@ -2885,7 +2960,7 @@
   },
   "lineup_efficiency": {
     "all_time": {
-      "generated_at": "2026-12-30T17:57:46.065460+00:00",
+      "generated_at": "2026-12-30T19:28:50.759644+00:00",
       "latest_completed_week": 13,
       "latest_season": "2026",
       "latest_week": {
@@ -4029,7 +4104,7 @@
       "status": "live"
     },
     "current": {
-      "generated_at": "2026-12-30T17:57:46.062447+00:00",
+      "generated_at": "2026-12-30T19:28:50.755878+00:00",
       "latest_completed_week": 13,
       "latest_season": "2026",
       "latest_week": {
@@ -5219,12 +5294,12 @@
     "needs": [
       {
         "label": "below avg",
-        "position": "WR",
-        "strength": 0.75
+        "position": "TE",
+        "strength": 0.83
       },
       {
         "label": "below avg",
-        "position": "TE",
+        "position": "WR",
         "strength": 0.75
       }
     ],
@@ -5250,15 +5325,15 @@
     "positions": {
       "QB": {
         "count": 5,
-        "delta_vs_average": 0.0,
+        "delta_vs_average": 0.08,
         "label": "balanced",
-        "league_average": 5.0,
+        "league_average": 4.92,
         "market_score": 48.7,
         "market_value": 18894,
         "need_strength": 0.0,
         "quality_label": "market-balanced",
         "starters": 2,
-        "surplus_strength": 0.0,
+        "surplus_strength": 0.08,
         "target": 4
       },
       "RB": {
@@ -5276,12 +5351,12 @@
       },
       "TE": {
         "count": 3,
-        "delta_vs_average": -0.75,
+        "delta_vs_average": -0.83,
         "label": "below avg",
-        "league_average": 3.75,
+        "league_average": 3.83,
         "market_score": 52.0,
         "market_value": 12467,
-        "need_strength": 0.75,
+        "need_strength": 0.83,
         "quality_label": "market-balanced",
         "starters": 1,
         "surplus_strength": 0.0,
@@ -28926,7 +29001,7 @@
           },
           {
             "faab_spent": 191,
-            "failed_waiver_attempts": 70,
+            "failed_waiver_attempts": 71,
             "firsts_acquired": 2,
             "firsts_sent": 6,
             "free_agent_moves": 10,
@@ -28936,11 +29011,11 @@
             "picks_acquired": 10,
             "picks_sent": 29,
             "players_acquired_trade": 30,
-            "players_added": 40,
-            "players_dropped": 42,
+            "players_added": 41,
+            "players_dropped": 43,
             "players_sent_trade": 27,
             "primary_tendency": "Trade Machine",
-            "roster_moves": 50,
+            "roster_moves": 51,
             "seasons": [
               "2025",
               "2026"
@@ -28967,9 +29042,9 @@
             ],
             "trades": 19,
             "trades_initiated": 10,
-            "waiver_attempts": 110,
-            "waiver_success_rate": 36.4,
-            "waiver_successes": 40
+            "waiver_attempts": 112,
+            "waiver_success_rate": 36.6,
+            "waiver_successes": 41
           },
           {
             "faab_spent": 230,
@@ -29428,7 +29503,7 @@
         "managers": [
           {
             "faab_spent": 91,
-            "failed_waiver_attempts": 47,
+            "failed_waiver_attempts": 48,
             "firsts_acquired": 2,
             "firsts_sent": 3,
             "free_agent_moves": 6,
@@ -29438,11 +29513,11 @@
             "picks_acquired": 8,
             "picks_sent": 15,
             "players_acquired_trade": 21,
-            "players_added": 27,
-            "players_dropped": 26,
+            "players_added": 28,
+            "players_dropped": 27,
             "players_sent_trade": 22,
             "primary_tendency": "Trade Machine",
-            "roster_moves": 33,
+            "roster_moves": 34,
             "seasons": [
               "2026"
             ],
@@ -29467,9 +29542,9 @@
             ],
             "trades": 13,
             "trades_initiated": 7,
-            "waiver_attempts": 74,
-            "waiver_success_rate": 36.5,
-            "waiver_successes": 27
+            "waiver_attempts": 76,
+            "waiver_success_rate": 36.8,
+            "waiver_successes": 28
           },
           {
             "faab_spent": 95,
@@ -30040,8 +30115,8 @@
           "current_sd": 23.26,
           "current_weeks": 16,
           "manager": "ryansorensen8",
-          "market_model_mean": 122.86,
-          "market_strength": 76.2,
+          "market_model_mean": 122.83,
+          "market_strength": 76.1,
           "market_weight": 0.15,
           "model_mean": 139.48,
           "model_sd": 23.26,
@@ -30397,19 +30472,19 @@
         "young_player_share": 44.4
       },
       {
-        "average_roster_age": 27.6,
+        "average_roster_age": 27.3,
         "early_picks": 0,
         "first_round_picks": 0,
-        "franchise_score": 68.0,
+        "franchise_score": 68.7,
         "manager": "ryansorensen8",
         "metrics": {
           "draft_capital": 0.0,
           "lineup_management": 95.1,
-          "market_value": 76.2,
+          "market_value": 76.1,
           "performance_prior": 88.6,
           "roster_balance": 100.0,
           "stability": 81.9,
-          "youth": 35.0
+          "youth": 42.5
         },
         "model_mean": 139.48,
         "model_sd": 23.26,
@@ -30428,7 +30503,7 @@
         "team_name": "Matt Prater",
         "title_odds": 13.9,
         "window": "Contender",
-        "young_player_share": 44.4
+        "young_player_share": 48.1
       },
       {
         "average_roster_age": 27.1,
@@ -30724,7 +30799,7 @@
   },
   "power_rankings": {
     "all_time": {
-      "generated_at": "2026-12-30T17:57:46.062981+00:00",
+      "generated_at": "2026-12-30T19:28:50.756585+00:00",
       "latest_completed_week": 13,
       "latest_season": "2026",
       "methodology": "35% career average scoring, 25% all-play, 15% median record, 15% lineup efficiency, 10% head-to-head record. Career scoring is normalized across all loaded regular-season weeks.",
@@ -31310,7 +31385,7 @@
     },
     "current": {
       "basis": "inseason_enriched",
-      "generated_at": "2026-12-30T17:57:46.155277+00:00",
+      "generated_at": "2026-12-30T19:28:50.875978+00:00",
       "latest_completed_week": 16,
       "latest_season": "2026",
       "market_attribution": "Values by Dynasty Dealer — https://www.dynastydealer.com/",
@@ -31477,7 +31552,7 @@
           "components": {
             "current_performance": 74.9,
             "historical_prior": 83.1,
-            "roster_market": 76.2
+            "roster_market": 76.1
           },
           "h2h": {
             "losses": 4,
@@ -31492,7 +31567,7 @@
           "live_performance_score": 74.9,
           "luck_index": 1.4,
           "manager": "ryansorensen8",
-          "market_strength": 76.2,
+          "market_strength": 76.1,
           "median": {
             "losses": 3,
             "pct": 0.7692,
@@ -31513,7 +31588,7 @@
           ],
           "starter_market_value": 54076,
           "team_name": "Matt Prater",
-          "total_market_value": 100609,
+          "total_market_value": 100552,
           "weeks": 13
         },
         {
@@ -31921,6 +31996,100 @@
     }
   },
   "recent_transactions": [
+    {
+      "adds": [
+        {
+          "manager": "ryansorensen8",
+          "player": {
+            "age": 26,
+            "depth_chart_order": 1,
+            "depth_chart_position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "injury_body_part": null,
+            "injury_notes": null,
+            "injury_status": null,
+            "name": "Greg Dulcich",
+            "player_id": "8172",
+            "position": "TE",
+            "status": "Active",
+            "team": "MIA",
+            "years_exp": 4
+          },
+          "roster_id": 9
+        }
+      ],
+      "created": 1798602643968,
+      "draft_picks": [],
+      "drops": [],
+      "roster_ids": [
+        9
+      ],
+      "status": "failed",
+      "transaction_id": "1443847773794336768",
+      "type": "waiver",
+      "waiver_budget": 0,
+      "week": 16
+    },
+    {
+      "adds": [
+        {
+          "manager": "ryansorensen8",
+          "player": {
+            "age": 23,
+            "depth_chart_order": 2,
+            "depth_chart_position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "injury_body_part": null,
+            "injury_notes": null,
+            "injury_status": null,
+            "name": "Josh Cuevas",
+            "player_id": "13273",
+            "position": "TE",
+            "status": "Active",
+            "team": "BAL",
+            "years_exp": 0
+          },
+          "roster_id": 9
+        }
+      ],
+      "created": 1798602622568,
+      "draft_picks": [],
+      "drops": [
+        {
+          "manager": "ryansorensen8",
+          "player": {
+            "age": 31,
+            "depth_chart_order": 3,
+            "depth_chart_position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "injury_body_part": "Hamstring",
+            "injury_notes": "Strain",
+            "injury_status": "Out",
+            "name": "Mason Rudolph",
+            "player_id": "4972",
+            "position": "QB",
+            "status": "Active",
+            "team": "PIT",
+            "years_exp": 8
+          },
+          "roster_id": 9
+        }
+      ],
+      "roster_ids": [
+        9
+      ],
+      "status": "complete",
+      "transaction_id": "1443847684032057344",
+      "type": "waiver",
+      "waiver_budget": 0,
+      "week": 16
+    },
     {
       "adds": [
         {
@@ -33638,127 +33807,11 @@
       "type": "free_agent",
       "waiver_budget": null,
       "week": 13
-    },
-    {
-      "adds": [
-        {
-          "manager": "Waldo23",
-          "player": {
-            "age": 33,
-            "depth_chart_order": 2,
-            "depth_chart_position": "RWR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "injury_body_part": null,
-            "injury_notes": null,
-            "injury_status": null,
-            "name": "Mack Hollins",
-            "player_id": "4177",
-            "position": "WR",
-            "status": "Active",
-            "team": "NE",
-            "years_exp": 9
-          },
-          "roster_id": 11
-        }
-      ],
-      "created": 1796575126295,
-      "draft_picks": [],
-      "drops": [
-        {
-          "manager": "Waldo23",
-          "player": {
-            "age": 39,
-            "depth_chart_order": 1,
-            "depth_chart_position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "injury_body_part": null,
-            "injury_notes": null,
-            "injury_status": null,
-            "name": "Andy Dalton",
-            "player_id": "829",
-            "position": "QB",
-            "status": "Active",
-            "team": "ATL",
-            "years_exp": 15
-          },
-          "roster_id": 11
-        }
-      ],
-      "roster_ids": [
-        11
-      ],
-      "status": "complete",
-      "transaction_id": "1435343748304236544",
-      "type": "waiver",
-      "waiver_budget": 1,
-      "week": 13
-    },
-    {
-      "adds": [
-        {
-          "manager": "ryansorensen8",
-          "player": {
-            "age": 25,
-            "depth_chart_order": 4,
-            "depth_chart_position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "injury_body_part": "Abdomen",
-            "injury_notes": null,
-            "injury_status": "Questionable",
-            "name": "Kedon Slovis",
-            "player_id": "11648",
-            "position": "QB",
-            "status": "Active",
-            "team": "ARI",
-            "years_exp": 2
-          },
-          "roster_id": 9
-        }
-      ],
-      "created": 1796536643302,
-      "draft_picks": [],
-      "drops": [
-        {
-          "manager": "ryansorensen8",
-          "player": {
-            "age": 30,
-            "depth_chart_order": 2,
-            "depth_chart_position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "injury_body_part": null,
-            "injury_notes": null,
-            "injury_status": null,
-            "name": "Kyle Allen",
-            "player_id": "5127",
-            "position": "QB",
-            "status": "Active",
-            "team": "BUF",
-            "years_exp": 8
-          },
-          "roster_id": 9
-        }
-      ],
-      "roster_ids": [
-        9
-      ],
-      "status": "complete",
-      "transaction_id": "1435182338932756480",
-      "type": "waiver",
-      "waiver_budget": 0,
-      "week": 13
     }
   ],
   "standings_plus": {
     "all_time": {
-      "generated_at": "2026-12-30T17:57:46.064697+00:00",
+      "generated_at": "2026-12-30T19:28:50.758656+00:00",
       "latest_completed_week": 13,
       "latest_season": "2026",
       "status": "live",
@@ -34210,7 +34263,7 @@
       ]
     },
     "current": {
-      "generated_at": "2026-12-30T17:57:46.061337+00:00",
+      "generated_at": "2026-12-30T19:28:50.754470+00:00",
       "latest_completed_week": 13,
       "latest_season": "2026",
       "status": "live",
@@ -35349,6 +35402,254 @@
         "trending_adds_24h": 0,
         "trending_drops_24h": 0,
         "years_exp": 18
+      },
+      {
+        "age": 31,
+        "depth": 3,
+        "depth_chart_order": 3,
+        "depth_chart_position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "injury_body_part": "Hamstring",
+        "injury_notes": "Strain",
+        "injury_status": "Out",
+        "market_position_rank": 47,
+        "market_rank": 233,
+        "market_value": 2105,
+        "name": "Mason Rudolph",
+        "opportunity_score": 61.0,
+        "performance": {
+          "air_yards_share": 0.0,
+          "basis": "current",
+          "basis_label": "2026",
+          "carries_per_game": 2.12,
+          "fantasy_points_715": 57.2,
+          "games": 8,
+          "gsis_id": "00-0034771",
+          "last3_opportunities_per_game": 38.33,
+          "last3_ppg_715": 15.0,
+          "name": "Mason Rudolph",
+          "offense_snap_pct": 53.8,
+          "opportunities": 138.0,
+          "opportunities_per_game": 17.25,
+          "pfr_id": "RudoMa00",
+          "position": "QB",
+          "ppg_715": 7.15,
+          "season": 2026,
+          "sleeper_id": "4972",
+          "target_share": 0.0,
+          "targets_per_game": 0.0,
+          "touches_per_game": 2.12,
+          "weekly": [
+            {
+              "air_yards_share": 0.0,
+              "attempts": 1.0,
+              "carries": 1.0,
+              "fantasy_points_715": 0.3,
+              "offense_snap_pct": 4.0,
+              "offense_snaps": 3.0,
+              "opponent": "NE",
+              "opportunities": 2.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 3.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 1.0,
+              "week": 2
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 2.0,
+              "fantasy_points_715": -0.2,
+              "offense_snap_pct": 3.0,
+              "offense_snaps": 2.0,
+              "opponent": "IND",
+              "opportunities": 2.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": -2.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 2.0,
+              "week": 5
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 5.0,
+              "offense_snaps": 3.0,
+              "opponent": "CLE",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 0.0,
+              "week": 8
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 3.0,
+              "carries": 1.0,
+              "fantasy_points_715": 1.0,
+              "offense_snap_pct": 18.0,
+              "offense_snaps": 11.0,
+              "opponent": "CIN",
+              "opportunities": 4.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 2.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 9.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 1.0,
+              "week": 10
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 15.0,
+              "carries": 0.0,
+              "fantasy_points_715": 11.1,
+              "offense_snap_pct": 100.0,
+              "offense_snaps": 48.0,
+              "opponent": "DEN",
+              "opportunities": 15.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 1.0,
+              "passing_yards": 142.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 0.0,
+              "week": 12
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 29.0,
+              "carries": 5.0,
+              "fantasy_points_715": 16.5,
+              "offense_snap_pct": 100.0,
+              "offense_snaps": 61.0,
+              "opponent": "HOU",
+              "opportunities": 34.0,
+              "passing_interceptions": 1.0,
+              "passing_tds": 1.0,
+              "passing_yards": 286.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 2.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 5.0,
+              "week": 13
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 30.0,
+              "carries": 2.0,
+              "fantasy_points_715": 10.15,
+              "offense_snap_pct": 100.0,
+              "offense_snaps": 57.0,
+              "opponent": "JAX",
+              "opportunities": 32.0,
+              "passing_interceptions": 1.0,
+              "passing_tds": 0.0,
+              "passing_yards": 231.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 6.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 2.0,
+              "week": 14
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 43.0,
+              "carries": 6.0,
+              "fantasy_points_715": 18.35,
+              "offense_snap_pct": 100.0,
+              "offense_snaps": 81.0,
+              "opponent": "BAL",
+              "opportunities": 49.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 209.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 1.0,
+              "rushing_yards": 19.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "PIT",
+              "touches": 6.0,
+              "week": 15
+            }
+          ]
+        },
+        "player_id": "4972",
+        "position": "QB",
+        "reasons": [
+          "Dynasty Dealer market value 2,105 adds insulation/upside signal.",
+          "Recent opportunity volume is running above the season baseline.",
+          "current-season usage: 17.2 opportunities/game, 54% offensive snaps, 7.2 715 PPG.",
+          "Currently on an NFL roster (PIT).",
+          "Depth-chart No. 3: plausible contingent upside.",
+          "Superflex format raises the value of any QB with a path to starts.",
+          "Recently dropped by ryansorensen8; worth checking for a league-specific market reset.",
+          "Unavailable/injured status is costly because this league has no IR slots."
+        ],
+        "recent_715_drop": {
+          "age_days": 0.7,
+          "manager": "ryansorensen8"
+        },
+        "status": "Active",
+        "team": "PIT",
+        "tier": "Strong stash",
+        "trending_adds_24h": 0,
+        "trending_drops_24h": 0,
+        "years_exp": 8
       },
       {
         "age": 38,
@@ -36800,13 +37101,13 @@
           "Currently on an NFL roster (PHI).",
           "Age supports long-term value growth.",
           "Superflex format raises the value of any QB with a path to starts.",
-          "Sleeper market heat: 5,964 adds in the 24h trend window."
+          "Sleeper market heat: 5,940 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "PHI",
         "tier": "Watch",
-        "trending_adds_24h": 5964,
+        "trending_adds_24h": 5940,
         "trending_drops_24h": 0,
         "years_exp": 0
       },
@@ -36994,35 +37295,6 @@
         "trending_adds_24h": 0,
         "trending_drops_24h": 0,
         "years_exp": 1
-      },
-      {
-        "age": 31,
-        "depth": 2,
-        "depth_chart_order": 2,
-        "depth_chart_position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "name": "Easton Stick",
-        "opportunity_score": 46.0,
-        "performance": null,
-        "player_id": "6185",
-        "position": "QB",
-        "reasons": [
-          "Currently on an NFL roster (TB).",
-          "Depth-chart No. 2: direct contingent path to usage.",
-          "Superflex format raises the value of any QB with a path to starts."
-        ],
-        "recent_715_drop": null,
-        "status": "Active",
-        "team": "TB",
-        "tier": "Watch",
-        "trending_adds_24h": 0,
-        "trending_drops_24h": 0,
-        "years_exp": 7
       }
     ],
     "RB": [
@@ -37259,13 +37531,13 @@
           "Currently on an NFL roster (DAL).",
           "Depth-chart No. 2: direct contingent path to usage.",
           "RB contingent value can rise quickly with one depth-chart change.",
-          "Sleeper market heat: 6,009 adds in the 24h trend window."
+          "Sleeper market heat: 6,066 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "DAL",
         "tier": "Priority",
-        "trending_adds_24h": 6009,
+        "trending_adds_24h": 6066,
         "trending_drops_24h": 0,
         "years_exp": 4
       },
@@ -37284,7 +37556,7 @@
         "market_rank": 389,
         "market_value": 113,
         "name": "A.J. Dillon",
-        "opportunity_score": 66.6,
+        "opportunity_score": 66.7,
         "performance": {
           "air_yards_share": -0.2,
           "basis": "current",
@@ -37456,13 +37728,13 @@
           "Currently on an NFL roster (PHI).",
           "Depth-chart No. 3: plausible contingent upside.",
           "RB contingent value can rise quickly with one depth-chart change.",
-          "Sleeper market heat: 17,608 adds in the 24h trend window."
+          "Sleeper market heat: 18,928 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "PHI",
         "tier": "Strong stash",
-        "trending_adds_24h": 17608,
+        "trending_adds_24h": 18928,
         "trending_drops_24h": 0,
         "years_exp": 6
       },
@@ -37629,13 +37901,13 @@
           "Currently on an NFL roster (CHI).",
           "Depth-chart No. 2: direct contingent path to usage.",
           "RB contingent value can rise quickly with one depth-chart change.",
-          "Sleeper market heat: 5,838 adds in the 24h trend window."
+          "Sleeper market heat: 5,789 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "CHI",
         "tier": "Strong stash",
-        "trending_adds_24h": 5838,
+        "trending_adds_24h": 5789,
         "trending_drops_24h": 0,
         "years_exp": 6
       },
@@ -41196,7 +41468,7 @@
         "market_rank": 271,
         "market_value": 1894,
         "name": "Colby Parkinson",
-        "opportunity_score": 82.7,
+        "opportunity_score": 82.6,
         "performance": {
           "air_yards_share": 5.1,
           "basis": "current",
@@ -41529,13 +41801,13 @@
           "current-season usage: 4.0 opportunities/game, 71% offensive snaps, 6.0 715 PPG.",
           "Currently on an NFL roster (LAR).",
           "Listed first on the Sleeper depth chart.",
-          "Sleeper market heat: 10,878 adds in the 24h trend window."
+          "Sleeper market heat: 10,608 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "LAR",
         "tier": "Priority",
-        "trending_adds_24h": 10878,
+        "trending_adds_24h": 10608,
         "trending_drops_24h": 0,
         "years_exp": 6
       },
@@ -41554,7 +41826,7 @@
         "market_rank": 301,
         "market_value": 1690,
         "name": "Jonnu Smith",
-        "opportunity_score": 77.3,
+        "opportunity_score": 77.5,
         "performance": {
           "air_yards_share": 2.2,
           "basis": "current",
@@ -41909,13 +42181,13 @@
           "current-season usage: 1.2 opportunities/game, 34% offensive snaps, 1.9 715 PPG.",
           "Currently on an NFL roster (GB).",
           "Listed first on the Sleeper depth chart.",
-          "Sleeper market heat: 25,942 adds in the 24h trend window."
+          "Sleeper market heat: 28,714 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "GB",
         "tier": "Priority",
-        "trending_adds_24h": 25942,
+        "trending_adds_24h": 28714,
         "trending_drops_24h": 0,
         "years_exp": 9
       },
@@ -44597,409 +44869,6 @@
         "years_exp": 2
       },
       {
-        "age": 23,
-        "depth": 2,
-        "depth_chart_order": 2,
-        "depth_chart_position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "market_position_rank": 35,
-        "market_rank": 242,
-        "market_value": 2048,
-        "name": "Josh Cuevas",
-        "opportunity_score": 57.0,
-        "performance": {
-          "air_yards_share": 3.5,
-          "basis": "current",
-          "basis_label": "2026",
-          "carries_per_game": 0.0,
-          "fantasy_points_715": 56.4,
-          "games": 15,
-          "gsis_id": "00-0040887",
-          "last3_opportunities_per_game": 1.33,
-          "last3_ppg_715": 6.17,
-          "name": "Josh Cuevas",
-          "offense_snap_pct": 22.1,
-          "opportunities": 23.0,
-          "opportunities_per_game": 1.53,
-          "pfr_id": "CuevJo00",
-          "position": "TE",
-          "ppg_715": 3.76,
-          "season": 2026,
-          "sleeper_id": "13273",
-          "target_share": 4.8,
-          "targets_per_game": 1.53,
-          "touches_per_game": 1.2,
-          "weekly": [
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 9.0,
-              "offense_snaps": 6.0,
-              "opponent": "IND",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 1
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 9.0,
-              "offense_snaps": 5.0,
-              "opponent": "NO",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 2
-            },
-            {
-              "air_yards_share": 0.0165745856353591,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 2.4,
-              "offense_snap_pct": 25.0,
-              "offense_snaps": 16.0,
-              "opponent": "DAL",
-              "opportunities": 1.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 14.0,
-              "receptions": 1.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.05,
-              "targets": 1.0,
-              "team": "BAL",
-              "touches": 1.0,
-              "week": 3
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 28.0,
-              "offense_snaps": 18.0,
-              "opponent": "TEN",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 4
-            },
-            {
-              "air_yards_share": 0.027027027027027,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 4.6,
-              "offense_snap_pct": 25.0,
-              "offense_snaps": 19.0,
-              "opponent": "ATL",
-              "opportunities": 2.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 26.0,
-              "receptions": 2.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0645161290322581,
-              "targets": 2.0,
-              "team": "BAL",
-              "touches": 2.0,
-              "week": 5
-            },
-            {
-              "air_yards_share": 0.15018315018315,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 14.4,
-              "offense_snap_pct": 40.0,
-              "offense_snaps": 23.0,
-              "opponent": "CLE",
-              "opportunities": 5.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 1.0,
-              "receiving_yards": 44.0,
-              "receptions": 4.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.161290322580645,
-              "targets": 5.0,
-              "team": "BAL",
-              "touches": 4.0,
-              "week": 6
-            },
-            {
-              "air_yards_share": 0.00836820083682008,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 5.5,
-              "offense_snap_pct": 22.0,
-              "offense_snaps": 15.0,
-              "opponent": "CIN",
-              "opportunities": 3.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 35.0,
-              "receptions": 2.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0882352941176471,
-              "targets": 3.0,
-              "team": "BAL",
-              "touches": 2.0,
-              "week": 7
-            },
-            {
-              "air_yards_share": 0.184873949579832,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 2.5,
-              "offense_snap_pct": 25.0,
-              "offense_snaps": 13.0,
-              "opponent": "BUF",
-              "opportunities": 2.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 15.0,
-              "receptions": 1.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0769230769230769,
-              "targets": 2.0,
-              "team": "BAL",
-              "touches": 1.0,
-              "week": 8
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 16.0,
-              "offense_snaps": 9.0,
-              "opponent": "JAX",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 9
-            },
-            {
-              "air_yards_share": 0.0298507462686567,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 6.7,
-              "offense_snap_pct": 16.0,
-              "offense_snaps": 11.0,
-              "opponent": "LAC",
-              "opportunities": 3.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 37.0,
-              "receptions": 3.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0638297872340426,
-              "targets": 3.0,
-              "team": "BAL",
-              "touches": 3.0,
-              "week": 10
-            },
-            {
-              "air_yards_share": 0.0428015564202335,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 1.8,
-              "offense_snap_pct": 23.0,
-              "offense_snaps": 15.0,
-              "opponent": "CAR",
-              "opportunities": 3.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 8.0,
-              "receptions": 1.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0833333333333333,
-              "targets": 3.0,
-              "team": "BAL",
-              "touches": 1.0,
-              "week": 11
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 23.0,
-              "offense_snaps": 14.0,
-              "opponent": "HOU",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 12
-            },
-            {
-              "air_yards_share": 0.0695970695970696,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 18.5,
-              "offense_snap_pct": 26.0,
-              "offense_snaps": 15.0,
-              "opponent": "TB",
-              "opportunities": 4.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 2.0,
-              "receiving_yards": 25.0,
-              "receptions": 4.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.137931034482759,
-              "targets": 4.0,
-              "team": "BAL",
-              "touches": 4.0,
-              "week": 14
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 19.0,
-              "offense_snaps": 12.0,
-              "opponent": "PIT",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 15
-            },
-            {
-              "air_yards_share": 0.0,
-              "attempts": 0.0,
-              "carries": 0.0,
-              "fantasy_points_715": 0.0,
-              "offense_snap_pct": 25.0,
-              "offense_snaps": 20.0,
-              "opponent": "CLE",
-              "opportunities": 0.0,
-              "passing_interceptions": 0.0,
-              "passing_tds": 0.0,
-              "passing_yards": 0.0,
-              "receiving_tds": 0.0,
-              "receiving_yards": 0.0,
-              "receptions": 0.0,
-              "rushing_tds": 0.0,
-              "rushing_yards": 0.0,
-              "target_share": 0.0,
-              "targets": 0.0,
-              "team": "BAL",
-              "touches": 0.0,
-              "week": 16
-            }
-          ]
-        },
-        "player_id": "13273",
-        "position": "TE",
-        "reasons": [
-          "Dynasty Dealer market value 2,048 adds insulation/upside signal.",
-          "current-season usage: 1.5 opportunities/game, 22% offensive snaps, 3.8 715 PPG.",
-          "Currently on an NFL roster (BAL).",
-          "Depth-chart No. 2: direct contingent path to usage.",
-          "Age supports long-term value growth."
-        ],
-        "recent_715_drop": null,
-        "status": "Active",
-        "team": "BAL",
-        "tier": "Strong stash",
-        "trending_adds_24h": 0,
-        "trending_drops_24h": 0,
-        "years_exp": 0
-      },
-      {
         "age": 29,
         "depth": 2,
         "depth_chart_order": 2,
@@ -46793,18 +46662,18 @@
           "current-season usage: 4.0 opportunities/game, 51% offensive snaps, 8.6 715 PPG.",
           "Currently on an NFL roster (CAR).",
           "Depth-chart No. 2: direct contingent path to usage.",
-          "Market headwind: 41,913 drops in the 24h trend window.",
+          "Market headwind: 41,625 drops in the 24h trend window.",
           "Recently dropped by Amelse; worth checking for a league-specific market reset."
         ],
         "recent_715_drop": {
-          "age_days": 12.5,
+          "age_days": 12.6,
           "manager": "Amelse"
         },
         "status": "Active",
         "team": "CAR",
         "tier": "Watch",
         "trending_adds_24h": 0,
-        "trending_drops_24h": 41913,
+        "trending_drops_24h": 41625,
         "years_exp": 11
       },
       {
@@ -48714,6 +48583,404 @@
         "trending_adds_24h": 0,
         "trending_drops_24h": 0,
         "years_exp": 6
+      },
+      {
+        "age": 26,
+        "depth": 2,
+        "depth_chart_order": 2,
+        "depth_chart_position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "name": "Blake Whiteheart",
+        "opportunity_score": 47.0,
+        "performance": {
+          "air_yards_share": 1.6,
+          "basis": "current",
+          "basis_label": "2026",
+          "carries_per_game": 0.0,
+          "fantasy_points_715": 16.3,
+          "games": 15,
+          "gsis_id": "00-0038710",
+          "last3_opportunities_per_game": 0.33,
+          "last3_ppg_715": 0.5,
+          "name": "Blake Whiteheart",
+          "offense_snap_pct": 37.7,
+          "opportunities": 9.0,
+          "opportunities_per_game": 0.6,
+          "pfr_id": "WhitBl01",
+          "position": "TE",
+          "ppg_715": 1.09,
+          "season": 2026,
+          "sleeper_id": "11201",
+          "target_share": 1.9,
+          "targets_per_game": 0.6,
+          "touches_per_game": 0.33,
+          "weekly": [
+            {
+              "air_yards_share": 0.0263157894736842,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 2.4,
+              "offense_snap_pct": 39.0,
+              "offense_snaps": 20.0,
+              "opponent": "JAX",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 14.0,
+              "receptions": 1.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0454545454545455,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 1.0,
+              "week": 1
+            },
+            {
+              "air_yards_share": 0.0555555555555556,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 8.7,
+              "offense_snap_pct": 47.0,
+              "offense_snaps": 27.0,
+              "opponent": "TB",
+              "opportunities": 2.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 1.0,
+              "receiving_yards": 17.0,
+              "receptions": 1.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0666666666666667,
+              "targets": 2.0,
+              "team": "CLE",
+              "touches": 1.0,
+              "week": 2
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 39.0,
+              "offense_snaps": 27.0,
+              "opponent": "CAR",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 3
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 34.0,
+              "offense_snaps": 22.0,
+              "opponent": "PIT",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 4
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 19.0,
+              "offense_snaps": 13.0,
+              "opponent": "NYJ",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 5
+            },
+            {
+              "air_yards_share": 0.0334928229665072,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 1.8,
+              "offense_snap_pct": 27.0,
+              "offense_snaps": 17.0,
+              "opponent": "BAL",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 8.0,
+              "receptions": 1.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.04,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 1.0,
+              "week": 6
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 31.0,
+              "offense_snaps": 22.0,
+              "opponent": "TEN",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 7
+            },
+            {
+              "air_yards_share": 0.027027027027027,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 1.9,
+              "offense_snap_pct": 36.0,
+              "offense_snaps": 25.0,
+              "opponent": "PIT",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 9.0,
+              "receptions": 1.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.025,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 1.0,
+              "week": 8
+            },
+            {
+              "air_yards_share": 0.0362694300518135,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 26.0,
+              "offense_snaps": 19.0,
+              "opponent": "NO",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0344827586206897,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 9
+            },
+            {
+              "air_yards_share": 0.0182481751824818,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 38.0,
+              "offense_snaps": 26.0,
+              "opponent": "HOU",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.025,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 10
+            },
+            {
+              "air_yards_share": 0.0306406685236769,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 45.0,
+              "offense_snaps": 30.0,
+              "opponent": "LV",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.027027027027027,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 12
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 46.0,
+              "offense_snaps": 26.0,
+              "opponent": "CIN",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 13
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 56.0,
+              "offense_snaps": 41.0,
+              "opponent": "ATL",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 14
+            },
+            {
+              "air_yards_share": 0.0,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 0.0,
+              "offense_snap_pct": 52.0,
+              "offense_snaps": 31.0,
+              "opponent": "NYG",
+              "opportunities": 0.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 0.0,
+              "receptions": 0.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0,
+              "targets": 0.0,
+              "team": "CLE",
+              "touches": 0.0,
+              "week": 15
+            },
+            {
+              "air_yards_share": 0.00854700854700855,
+              "attempts": 0.0,
+              "carries": 0.0,
+              "fantasy_points_715": 1.5,
+              "offense_snap_pct": 31.0,
+              "offense_snaps": 21.0,
+              "opponent": "BAL",
+              "opportunities": 1.0,
+              "passing_interceptions": 0.0,
+              "passing_tds": 0.0,
+              "passing_yards": 0.0,
+              "receiving_tds": 0.0,
+              "receiving_yards": 5.0,
+              "receptions": 1.0,
+              "rushing_tds": 0.0,
+              "rushing_yards": 0.0,
+              "target_share": 0.0285714285714286,
+              "targets": 1.0,
+              "team": "CLE",
+              "touches": 1.0,
+              "week": 16
+            }
+          ]
+        },
+        "player_id": "11201",
+        "position": "TE",
+        "reasons": [
+          "current-season usage: 0.6 opportunities/game, 38% offensive snaps, 1.1 715 PPG.",
+          "Currently on an NFL roster (CLE).",
+          "Depth-chart No. 2: direct contingent path to usage."
+        ],
+        "recent_715_drop": null,
+        "status": "Active",
+        "team": "CLE",
+        "tier": "Watch",
+        "trending_adds_24h": 0,
+        "trending_drops_24h": 0,
+        "years_exp": 3
       }
     ],
     "WR": [
@@ -48732,7 +48999,7 @@
         "market_rank": 284,
         "market_value": 1809,
         "name": "Anthony Gould",
-        "opportunity_score": 80.0,
+        "opportunity_score": 79.9,
         "performance": {
           "air_yards_share": 14.5,
           "basis": "current",
@@ -48950,13 +49217,13 @@
           "current-season usage: 3.6 opportunities/game, 48% offensive snaps, 6.0 715 PPG.",
           "Currently on an NFL roster (IND).",
           "Depth-chart No. 2: direct contingent path to usage.",
-          "Sleeper market heat: 12,544 adds in the 24h trend window."
+          "Sleeper market heat: 12,397 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "IND",
         "tier": "Priority",
-        "trending_adds_24h": 12544,
+        "trending_adds_24h": 12397,
         "trending_drops_24h": 0,
         "years_exp": 2
       },
@@ -49686,7 +49953,7 @@
         "market_rank": 339,
         "market_value": 1032,
         "name": "Demarcus Robinson",
-        "opportunity_score": 48.4,
+        "opportunity_score": 48.2,
         "performance": {
           "air_yards_share": 16.0,
           "basis": "current",
@@ -49925,13 +50192,13 @@
           "Dynasty Dealer market value 1,032 adds insulation/upside signal.",
           "current-season usage: 2.3 opportunities/game, 41% offensive snaps, 4.4 715 PPG.",
           "Currently on an NFL roster (SF).",
-          "Sleeper market heat: 26,520 adds in the 24h trend window."
+          "Sleeper market heat: 24,738 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "SF",
         "tier": "Watch",
-        "trending_adds_24h": 26520,
+        "trending_adds_24h": 24738,
         "trending_drops_24h": 0,
         "years_exp": 10
       },
@@ -50304,13 +50571,13 @@
           "current-season usage: 2.3 opportunities/game, 47% offensive snaps, 3.8 715 PPG.",
           "Currently on an NFL roster (TEN).",
           "Depth-chart No. 4: deeper path to touches.",
-          "Sleeper market heat: 8,516 adds in the 24h trend window."
+          "Sleeper market heat: 8,660 adds in the 24h trend window."
         ],
         "recent_715_drop": null,
         "status": "Active",
         "team": "TEN",
         "tier": "Watch",
-        "trending_adds_24h": 8516,
+        "trending_adds_24h": 8660,
         "trending_drops_24h": 0,
         "years_exp": 8
       },
@@ -54840,9 +55107,9 @@
           "strength": 3.33
         },
         {
-          "label": "thin",
+          "label": "below avg",
           "position": "QB",
-          "strength": 1.0
+          "strength": 0.92
         }
       ],
       "their_surpluses": [
@@ -54854,8 +55121,8 @@
       ]
     },
     {
-      "count_fit_score": 5.5,
-      "fit_score": 5.0,
+      "count_fit_score": 5.7,
+      "fit_score": 5.2,
       "manager": "nathanhoglund",
       "market": {
         "position_scores": {
@@ -54906,9 +55173,9 @@
       ],
       "their_surpluses": [
         {
-          "label": "deep",
+          "label": "above avg",
           "position": "TE",
-          "strength": 1.25
+          "strength": 1.17
         }
       ]
     },
@@ -55017,12 +55284,12 @@
         {
           "label": "thin",
           "position": "QB",
-          "strength": 2.0
+          "strength": 1.92
         },
         {
           "label": "below avg",
           "position": "TE",
-          "strength": 0.75
+          "strength": 0.83
         }
       ],
       "their_surpluses": [
@@ -55078,12 +55345,12 @@
         {
           "label": "thin",
           "position": "QB",
-          "strength": 2.0
+          "strength": 1.92
         },
         {
           "label": "below avg",
           "position": "TE",
-          "strength": 0.75
+          "strength": 0.83
         }
       ],
       "their_surpluses": [
@@ -55100,8 +55367,8 @@
       ]
     },
     {
-      "count_fit_score": 1.9,
-      "fit_score": 2.5,
+      "count_fit_score": 2.1,
+      "fit_score": 2.6,
       "manager": "NolanFarts",
       "market": {
         "position_scores": {
@@ -55149,9 +55416,9 @@
       ],
       "their_surpluses": [
         {
-          "label": "deep",
+          "label": "above avg",
           "position": "TE",
-          "strength": 1.25
+          "strength": 1.17
         }
       ]
     },
@@ -55200,20 +55467,20 @@
         {
           "label": "below avg",
           "position": "TE",
-          "strength": 0.75
+          "strength": 0.83
         }
       ],
       "their_surpluses": [
         {
           "label": "above avg",
           "position": "QB",
-          "strength": 1.0
+          "strength": 1.08
         }
       ]
     },
     {
-      "count_fit_score": 2.2,
-      "fit_score": 1.5,
+      "count_fit_score": 2.4,
+      "fit_score": 1.6,
       "manager": "austinamelse",
       "market": {
         "position_scores": {
@@ -55266,9 +55533,9 @@
           "strength": 2.67
         },
         {
-          "label": "deep",
+          "label": "above avg",
           "position": "TE",
-          "strength": 1.25
+          "strength": 1.17
         }
       ]
     },
@@ -55278,14 +55545,14 @@
       "manager": "ryansorensen8",
       "market": {
         "position_scores": {
-          "QB": 68.1,
+          "QB": 53.1,
           "RB": 87.7,
-          "TE": 6.7,
+          "TE": 28.0,
           "WR": 68.3
         },
         "their_market_rank": 4,
         "their_starter_value": 54076,
-        "their_total_value": 100609
+        "their_total_value": 100552
       },
       "market_fit_score": 3.4,
       "pick_summary": {
@@ -55310,20 +55577,8 @@
       ],
       "roster_id": 9,
       "team_name": "Matt Prater",
-      "their_needs": [
-        {
-          "label": "below avg",
-          "position": "TE",
-          "strength": 0.75
-        }
-      ],
-      "their_surpluses": [
-        {
-          "label": "above avg",
-          "position": "QB",
-          "strength": 1.0
-        }
-      ]
+      "their_needs": [],
+      "their_surpluses": []
     },
     {
       "count_fit_score": 0.9,
@@ -55377,7 +55632,7 @@
         {
           "label": "deep",
           "position": "QB",
-          "strength": 2.0
+          "strength": 2.08
         },
         {
           "label": "deep",
@@ -55428,12 +55683,12 @@
       "their_needs": [
         {
           "label": "below avg",
-          "position": "WR",
-          "strength": 0.75
+          "position": "TE",
+          "strength": 0.83
         },
         {
           "label": "below avg",
-          "position": "TE",
+          "position": "WR",
           "strength": 0.75
         }
       ],
@@ -55441,7 +55696,7 @@
         {
           "label": "above avg",
           "position": "QB",
-          "strength": 1.0
+          "strength": 1.08
         }
       ]
     }
